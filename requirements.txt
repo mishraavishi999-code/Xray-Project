@@ -1,0 +1,25 @@
+# Heart Disease Risk Prediction — Python Dependencies
+#
+# Install with:  pip install -r requirements.txt
+#
+# These are the exact versions used during development and testing.
+# Using different versions may produce slightly different model results
+# due to changes in random number generation or algorithm implementation.
+
+# ── Core data science stack ──────────────────────────────────────────────────
+pandas==2.3.3
+numpy==2.3.3
+scikit-learn==1.7.2
+
+# ── Models ───────────────────────────────────────────────────────────────────
+xgboost==3.2.0
+
+# ── Explainability ───────────────────────────────────────────────────────────
+shap==0.51.0
+
+# ── Visualisation ────────────────────────────────────────────────────────────
+matplotlib==3.10.6
+seaborn==0.13.2
+
+# ── Web application ──────────────────────────────────────────────────────────
+streamlit==1.50.0
