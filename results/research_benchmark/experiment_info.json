@@ -1,0 +1,10 @@
+{
+  "dataset": "UCI Cleveland",
+  "samples": 303,
+  "seed": 42,
+  "outer_cv": "5-fold stratified",
+  "inner_cv": "3-fold stratified",
+  "hyperparameter_search": "randomized 8 candidates per model per outer fold",
+  "threshold": 0.5,
+  "note": "Not external validation; no clinical deployment."
+}

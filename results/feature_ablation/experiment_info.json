@@ -1,0 +1,103 @@
+{
+  "created_utc": "2026-11-23T03:28:53.886566+00:00",
+  "train_site": "Cleveland",
+  "external_sites": [
+    "Hungary",
+    "Switzerland",
+    "VA Long Beach"
+  ],
+  "feature_sets": {
+    "A0_All13": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope",
+      "ca",
+      "thal"
+    ],
+    "A1_No_ca": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope",
+      "thal"
+    ],
+    "A2_No_thal": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope",
+      "ca"
+    ],
+    "A3_No_ca_thal": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope"
+    ],
+    "A4_No_ca_thal_slope": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak"
+    ],
+    "A5_Shared9": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak"
+    ]
+  },
+  "models": [
+    "Logistic Regression",
+    "Random Forest"
+  ],
+  "decision_threshold": 0.5,
+  "limitations": [
+    "Exploratory comparison: external-site availability informed selected feature sets.",
+    "No hyperparameter retuning; uses original external_validation fixed settings.",
+    "Preprocessing is fitted only on Cleveland.",
+    "Clinically implausible zero values have not been recoded.",
+    "External test results must not be used to choose a final model and then claimed as independent validation.",
+    "These are not estimates of prospective clinical risk."
+  ]
+}
