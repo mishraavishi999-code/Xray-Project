@@ -35,40 +35,9 @@ preprocess = ColumnTransformer([
                       ('onehot', OneHotEncoder(handle_unknown='ignore'))]), CATEGORICAL),
 ])
 
-models = {
-    'Logistic Regression': (LogisticRegression(max_iter=3000, random_state=SEED),
-                            {'model__C': [0.01, 0.1, 1, 10]}),
-    'SVM RBF': (SVC(kernel='rbf', probability=True, random_state=SEED),
-                {'model__C': [0.1, 1, 10], 'model__gamma': ['scale', 0.01, 0.1]}),
-    'Random Forest': (RandomForestClassifier(random_state=SEED, n_jobs=1),
-                       {'model__n_estimators': [100, 300], 'model__max_depth': [None, 3, 5],
-                        'model__min_samples_leaf': [1, 3, 5]}),
-    'Extra Trees': (ExtraTreesClassifier(random_state=SEED, n_jobs=1),
-                     {'model__n_estimators': [100, 300], 'model__max_depth': [None, 3, 5],
-                      'model__min_samples_leaf': [1, 3, 5]}),
-}
-try:
-    from xgboost import XGBClassifier
-    models['XGBoost'] = (XGBClassifier(random_state=SEED, eval_metric='logloss', n_jobs=1),
-                         {'model__n_estimators': [100, 250], 'model__max_depth': [2, 3],
-                          'model__learning_rate': [0.03, 0.1]})
-except ImportError:
-    print('XGBoost not installed; skipping.')
-try:
-    from catboost import CatBoostClassifier
-    models['CatBoost'] = (CatBoostClassifier(random_seed=SEED, verbose=False, thread_count=1,
-                                             allow_writing_files=False),
-                           {'model__iterations': [150, 300], 'model__depth': [3, 5],
-                            'model__learning_rate': [0.03, 0.1]})
-except ImportError:
-    print('CatBoost not installed; skipping.')
-try:
-    from lightgbm import LGBMClassifier
-    models['LightGBM'] = (LGBMClassifier(random_state=SEED, n_jobs=1, verbosity=-1),
-                          {'model__n_estimators': [100, 200], 'model__num_leaves': [7, 15],
-                           'model__learning_rate': [0.03, 0.1], 'model__min_child_samples': [10, 20]})
-except ImportError:
-    print('LightGBM not installed; skipping.')
+from src.models.research.registry import get_models
+
+models = get_models(seed=SEED)
 
 frame = load_raw_dataframe()
 X = frame.drop(columns='target')
