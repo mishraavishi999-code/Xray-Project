@@ -30,7 +30,7 @@ from xgboost import XGBClassifier
 from sklearn.model_selection import GridSearchCV
 
 from src.data_loader import load_raw_dataframe
-from src.preprocessing import impute_missing
+
 from src.split import (
     create_train_test_split,
     prepare_transformed_data,
@@ -189,7 +189,7 @@ if __name__ == "__main__":
     print("=" * 60)
 
     # 1. Load, impute, split, transform
-    df = impute_missing(load_raw_dataframe())
+    df = load_raw_dataframe()
     split = create_train_test_split(df)
     data = prepare_transformed_data(split)
 
