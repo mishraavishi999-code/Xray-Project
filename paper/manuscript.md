@@ -96,6 +96,232 @@ The study seeks to characterize the trade-offs among discrimination, sensitivity
 
 Because related work already investigates cross-hospital validation and missingness in these datasets, this contribution is framed as comparative empirical evidence rather than a claim of a previously unexplored research problem.
 
+# 4. Results
+
+## 4.1 Internal Model Performance
+
+Seven machine learning classifiers were evaluated on the Cleveland cohort using five-fold outer and three-fold inner nested cross-validation.
+
+Logistic Regression achieved the highest mean ROC-AUC of 0.9193, followed by Random Forest (0.9136), CatBoost (0.9088), SVM RBF (0.9069), Extra Trees (0.9027), XGBoost (0.8944) and LightGBM (0.8919).
+
+| Model | ROC-AUC (mean ± SD) | Sensitivity | F1-score | Brier score |
+|---|---|---:|---:|---:|
+| Logistic Regression | 0.9193 ± 0.0240 | 0.7981 | 0.8366 | 0.1149 |
+| Random Forest | 0.9136 ± 0.0212 | 0.7696 | 0.8129 | 0.1247 |
+| CatBoost | 0.9088 ± 0.0208 | 0.7622 | 0.7997 | 0.1243 |
+| SVM RBF | 0.9069 ± 0.0392 | 0.8127 | 0.8341 | 0.1183 |
+| Extra Trees | 0.9027 ± 0.0258 | 0.7839 | 0.7991 | 0.1291 |
+| XGBoost | 0.8944 ± 0.0192 | 0.7693 | 0.8010 | 0.1309 |
+| LightGBM | 0.8919 ± 0.0229 | 0.7550 | 0.7771 | 0.1407 |
+
+Logistic Regression also achieved the lowest mean Brier score, indicating the lowest overall probabilistic prediction error among the evaluated algorithms.
+
+SVM RBF demonstrated the highest mean sensitivity of 0.8127, compared with 0.7981 for Logistic Regression.
+
+Although Logistic Regression ranked first in several metrics, the differences between the leading classifiers were relatively small. These descriptive results do not establish statistically significant superiority.
+
+**Figure 1:** Nested cross-validation ROC-AUC comparison.
+
+## 4.2 Ensemble Learning Results
+
+Soft Voting and Stacking were compared against the leading individual classifiers.
+
+Stacking achieved a mean ROC-AUC of 0.9163, while Soft Voting achieved 0.9161. Both remained slightly below Logistic Regression (0.9193).
+
+| Model | ROC-AUC | Sensitivity | Brier score |
+|---|---:|---:|---:|
+| Logistic Regression | 0.9193 | 0.7981 | 0.1149 |
+| Stacking | 0.9163 | 0.7839 | 0.1152 |
+| Soft Voting | 0.9161 | 0.7765 | 0.1156 |
+
+Neither ensemble demonstrated an improvement over Logistic Regression in mean ROC-AUC or Brier score.
+
+However, the ensemble configurations and individual models did not receive identical hyperparameter-search budgets. Consequently, these findings should be interpreted as an exploratory comparison rather than evidence that ensemble learning is inherently inferior.
+
+**Figure 2:** Ensemble and individual-model comparison.
+
+## 4.3 Cross-Hospital External Validation
+
+The Cleveland-trained models exhibited substantial differences in predictive performance across the three external hospital datasets.
+
+For Logistic Regression using all thirteen predictors, ROC-AUC decreased from its internal cross-validation mean of 0.9193 to 0.8735 in Hungary, 0.7217 in Switzerland and 0.6855 in VA Long Beach.
+
+Random Forest achieved external ROC-AUC values of 0.8917, 0.7837 and 0.7381, respectively.
+
+These results indicate that internal performance did not consistently transfer to external cohorts.
+
+### Effect of Feature Reduction
+
+Removing `ca`, `thal`, `slope` and `fbs` improved sensitivity in all three external hospital cohorts for both Logistic Regression and Random Forest.
+
+For Logistic Regression, the reduction in false-negative classifications was particularly pronounced:
+
+| Hospital | False negatives: All13 | False negatives: Shared9 |
+|---|---:|---:|
+| Hungary | 35 | 23 |
+| Switzerland | 67 | 46 |
+| VA Long Beach | 71 | 35 |
+
+However, the improvements in sensitivity were accompanied by decreases in specificity.
+
+For example, in VA Long Beach, Shared9 Logistic Regression increased sensitivity from 0.5235 to 0.7651, while specificity decreased from 0.7647 to 0.5294.
+
+Thus, reduced-feature modeling changed the balance between disease-positive detection and false-positive classifications rather than uniformly improving all evaluation metrics.
+
+## 4.4 Feature-Ablation Analysis
+
+Feature ablation was performed using six configurations, ranging from all thirteen predictors to nine shared predictors.
+
+The experiments indicated that excluding `ca` was associated with improvements in Logistic Regression ROC-AUC across the external cohorts.
+
+For example, removing `ca` alone increased Logistic Regression ROC-AUC from 0.7217 to approximately 0.767 in Switzerland, and from 0.6855 to approximately 0.712 in VA Long Beach.
+
+Excluding both `ca` and `thal` produced additional improvements in some Random Forest evaluations. The eleven-feature configuration achieved ROC-AUC values of approximately 0.897 in Hungary, 0.775 in Switzerland and 0.750 in VA Long Beach.
+
+No configuration consistently maximized discrimination, sensitivity, specificity and probability accuracy across all hospitals.
+
+These findings suggest that a smaller set of consistently available measurements may improve aspects of external performance, although the optimal feature configuration depends on the hospital, algorithm and evaluation metric.
+
+**Figure 3:** Feature-ablation comparison across external hospitals.
+
+## 4.5 Missingness-Augmented Training
+
+Simulated feature masking was evaluated as an alternative to excluding poorly available predictors.
+
+For Random Forest, missingness augmentation reduced the Brier score relative to the standard thirteen-feature model in all three external cohorts.
+
+| Hospital | Standard All13 | Mask-augmented All13 | Standard Shared9 |
+|---|---:|---:|---:|
+| Hungary | 0.139 | 0.127 | 0.132 |
+| Switzerland | 0.280 | 0.198 | 0.195 |
+| VA Long Beach | 0.257 | 0.189 | 0.185 |
+
+The augmented model achieved the lowest reported Random Forest Brier score in Hungary, whereas Shared9 remained slightly better in Switzerland and VA Long Beach.
+
+These results suggest that simulated missingness can improve robustness relative to conventional full-feature training. However, the masking strategy did not consistently outperform feature reduction.
+
+The augmentation probabilities were exploratory and informed by external feature-availability patterns, limiting claims of independent generalization.
+
+**Figure 4:** External Brier-score comparison for missingness-robust training.
+
+## 4.6 Effect of Invalid-Zero Correction
+
+Data auditing identified 123 zero-coded cholesterol measurements in Switzerland and 49 in VA Long Beach, together with one zero-coded resting blood pressure measurement in VA Long Beach.
+
+These measurements were treated as missing in a separate sensitivity analysis.
+
+The correction reduced the Brier score for all eight affected hospital/model/feature-set configurations.
+
+The largest reduction was observed for thirteen-feature Logistic Regression in Switzerland, where the Brier score decreased by 0.1402.
+
+For nine-feature Logistic Regression, sensitivity increased by 0.1739 in Switzerland and 0.0872 in VA Long Beach after correction.
+
+However, some corrections reduced specificity, while ROC-AUC changes were generally smaller.
+
+This indicates that correcting invalid measurements can change predicted probabilities and classification outcomes without necessarily producing large improvements in ranking discrimination.
+
+These findings emphasize the importance of distinguishing genuinely observed measurements from invalid or unavailable clinical values.
+
+## 4.7 Model Interpretability
+
+Permutation importance was used to investigate feature reliance in Logistic Regression and Random Forest.
+
+In Logistic Regression, `ca` produced the largest approximate mean decrease in held-out ROC-AUC when permuted, followed by chest pain type (`cp`).
+
+For Random Forest, `cp` ranked first, followed by `ca`.
+
+The importance of `ca` is noteworthy because it was missing for approximately 99% of patients in Hungary, 96% in Switzerland and 99% in VA Long Beach.
+
+This provides a plausible mechanism for the observed differences between full-feature and reduced-feature external evaluations.
+
+Nevertheless, permutation importance is not a causal analysis. The reported results are derived from repeated feature permutations on a fixed Cleveland holdout sample and do not establish population-level feature importance.
+
+**Figure 5:** Permutation importance for Logistic Regression and Random Forest.
+
+# 5. Discussion
+
+## 5.1 Main Findings
+
+The central finding of this study is that predictive performance within a development cohort does not guarantee comparable performance across hospital datasets.
+
+Although Logistic Regression achieved the highest mean internal ROC-AUC, externally evaluated models experienced substantial variation in discrimination, sensitivity and probability accuracy.
+
+The results also suggest that increasing model complexity does not necessarily improve predictive performance in small tabular clinical datasets.
+
+Feature availability emerged as an important practical consideration. The strong reliance of the full-feature models on `ca`, combined with its extensive missingness in external hospitals, provides a plausible explanation for some of the observed performance differences.
+
+## 5.2 Feature Reduction Versus Missingness Augmentation
+
+Feature reduction and simulated missingness augmentation offered different advantages.
+
+Reduced-feature models frequently improved disease-positive detection, but these gains often occurred alongside lower specificity.
+
+Missingness augmentation improved Brier scores compared with full-feature training in several evaluations, but it did not consistently surpass reduced-feature approaches.
+
+Therefore, neither strategy can be considered universally superior based on the present experiments.
+
+The choice between retaining, removing or masking clinical features should consider measurement availability, expected clinical workflow, false-negative and false-positive consequences, and external probability reliability.
+
+## 5.3 Importance of Data Quality
+
+The invalid-zero correction experiment demonstrated that preprocessing decisions can materially affect predicted probabilities.
+
+In particular, treating physiologically implausible zero cholesterol measurements as missing improved Brier scores in several evaluations.
+
+This reinforces the importance of auditing dataset encoding conventions before model development or external validation.
+
+However, correction through imputation cannot recover unavailable measurements, and improvements observed in these historical cohorts may not generalize to contemporary clinical settings.
+
+## 5.4 Clinical Interpretation
+
+Sensitivity and specificity reflect different consequences of classification errors.
+
+Greater sensitivity reduces the proportion of disease-positive patients classified as negative, while greater specificity reduces false-positive classifications.
+
+The reduced-feature models often improved sensitivity at the cost of specificity. Whether this trade-off is desirable depends on the intended clinical application, disease prevalence, subsequent testing pathways and the harms associated with each type of error.
+
+The present study does not establish a clinically appropriate decision threshold or demonstrate clinical utility.
+
+The models should therefore be considered research classifiers rather than diagnostic systems suitable for patient care.
+
+## 5.5 Study Limitations
+
+Several limitations should be acknowledged.
+
+First, the datasets are relatively small, particularly the Switzerland cohort, which contains only eight disease-negative records.
+
+Second, the cohorts are historical and may not reflect modern diagnostic practices or contemporary patient populations.
+
+Third, the external datasets were examined repeatedly while developing feature-reduction, augmentation and cleaning experiments. As a result, these analyses are exploratory rather than independent confirmation of an optimized methodology.
+
+Fourth, the bootstrap confidence intervals are conditional on fitted models and do not fully capture training-sample or model-selection uncertainty.
+
+Fifth, model configurations differed in their hyperparameter tuning procedures, limiting some direct comparisons.
+
+Finally, although permutation importance provides information about model reliance, it cannot identify causal relationships between clinical features and disease.
+
+## 5.6 Future Research
+
+Future work should evaluate a prespecified feature-selection and missing-data strategy on independent clinical datasets.
+
+Additional investigations could examine calibration under distribution shift, training-time missingness simulation selected exclusively through internal validation, and decision-threshold selection based on clearly defined clinical objectives.
+
+Independent prospective evaluation and collaboration with clinical experts would be necessary before investigating practical clinical deployment.
+
+# 6. Conclusion
+
+This study investigated the robustness of heart disease classification models across four historical clinical datasets, with particular attention to feature availability, missing-data handling and preprocessing choices.
+
+Logistic Regression achieved the highest mean internal ROC-AUC among seven evaluated classifiers, while the tested voting and stacking ensembles provided no clear additional benefit.
+
+External hospital evaluations revealed substantial performance variation. Reduced-feature models generally improved sensitivity but frequently decreased specificity, while missingness-augmented learning improved probability error relative to standard full-feature training in several evaluations.
+
+Correcting invalid zero-coded clinical measurements further demonstrated that data-quality decisions can influence predictive behavior.
+
+Overall, the results highlight the importance of external validation, consistent clinical measurements and careful preprocessing in evaluating machine learning systems for heart disease classification.
+
+The study provides exploratory comparative evidence, but further independently designed validation is required before drawing conclusions about clinical applicability.
+
 # References (Preliminary)
 
 [1] Riley, R. D., et al. (2024). Evaluation of clinical prediction models (part 1): From development to external validation. *BMJ*, 384, e074819. https://doi.org/10.1136/bmj-2023-074819
