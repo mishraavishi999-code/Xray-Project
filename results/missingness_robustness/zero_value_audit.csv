@@ -1,0 +1,17 @@
+hospital,feature,zero_count,missing_count,n
+Cleveland,trestbps,0,0,303
+Cleveland,chol,0,0,303
+Cleveland,thalach,0,0,303
+Cleveland,oldpeak,99,0,303
+Hungary,trestbps,0,1,294
+Hungary,chol,0,23,294
+Hungary,thalach,0,1,294
+Hungary,oldpeak,189,0,294
+Switzerland,trestbps,0,2,123
+Switzerland,chol,123,0,123
+Switzerland,thalach,0,1,123
+Switzerland,oldpeak,42,6,123
+VA Long Beach,trestbps,1,56,200
+VA Long Beach,chol,49,7,200
+VA Long Beach,thalach,0,53,200
+VA Long Beach,oldpeak,40,56,200

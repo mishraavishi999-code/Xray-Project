@@ -1,0 +1,53 @@
+hospital,feature,missing_n,missing_pct
+Cleveland,age,0,0.0
+Cleveland,sex,0,0.0
+Cleveland,cp,0,0.0
+Cleveland,trestbps,0,0.0
+Cleveland,chol,0,0.0
+Cleveland,fbs,0,0.0
+Cleveland,restecg,0,0.0
+Cleveland,thalach,0,0.0
+Cleveland,exang,0,0.0
+Cleveland,oldpeak,0,0.0
+Cleveland,slope,0,0.0
+Cleveland,ca,4,1.32
+Cleveland,thal,2,0.66
+Hungary,age,0,0.0
+Hungary,sex,0,0.0
+Hungary,cp,0,0.0
+Hungary,trestbps,1,0.34
+Hungary,chol,23,7.82
+Hungary,fbs,8,2.72
+Hungary,restecg,1,0.34
+Hungary,thalach,1,0.34
+Hungary,exang,1,0.34
+Hungary,oldpeak,0,0.0
+Hungary,slope,190,64.63
+Hungary,ca,291,98.98
+Hungary,thal,266,90.48
+Switzerland,age,0,0.0
+Switzerland,sex,0,0.0
+Switzerland,cp,0,0.0
+Switzerland,trestbps,2,1.63
+Switzerland,chol,0,0.0
+Switzerland,fbs,75,60.98
+Switzerland,restecg,1,0.81
+Switzerland,thalach,1,0.81
+Switzerland,exang,1,0.81
+Switzerland,oldpeak,6,4.88
+Switzerland,slope,17,13.82
+Switzerland,ca,118,95.93
+Switzerland,thal,52,42.28
+VA Long Beach,age,0,0.0
+VA Long Beach,sex,0,0.0
+VA Long Beach,cp,0,0.0
+VA Long Beach,trestbps,56,28.0
+VA Long Beach,chol,7,3.5
+VA Long Beach,fbs,7,3.5
+VA Long Beach,restecg,0,0.0
+VA Long Beach,thalach,53,26.5
+VA Long Beach,exang,53,26.5
+VA Long Beach,oldpeak,56,28.0
+VA Long Beach,slope,102,51.0
+VA Long Beach,ca,198,99.0
+VA Long Beach,thal,166,83.0

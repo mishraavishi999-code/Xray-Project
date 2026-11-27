@@ -1,0 +1,50 @@
+{
+  "generated_utc": "2026-11-27T09:32:09.899328+00:00",
+  "training_data": "Cleveland (all 303 records)",
+  "external_sites": [
+    "Hungary",
+    "Switzerland",
+    "VA Long Beach"
+  ],
+  "zero_coded_fields_reinterpreted_as_missing": [
+    "chol",
+    "trestbps"
+  ],
+  "external_records_are_never_used_to_fit_models_or_preprocessing": true,
+  "model_threshold": 0.5,
+  "feature_sets": {
+    "All 13": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope",
+      "ca",
+      "thal"
+    ],
+    "Shared 9": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak"
+    ]
+  },
+  "limitations": [
+    "Exploratory protocol: site characteristics previously informed analysis choices.",
+    "Rows are paired across scenarios; reported deltas have no confidence intervals.",
+    "Only zero codes in cholesterol and resting blood pressure are corrected.",
+    "For Switzerland, every cholesterol observation is unavailable after correction.",
+    "Models and imputers are fitted on Cleveland only; no claim of clinical validation."
+  ]
+}

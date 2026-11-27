@@ -1,0 +1,36 @@
+{
+  "timestamp_utc": "2026-11-23T03:36:51.247621+00:00",
+  "seed": 42,
+  "mask_probabilities": {
+    "ca": 0.8,
+    "thal": 0.7,
+    "slope": 0.5,
+    "fbs": 0.2
+  },
+  "training_copies": 4,
+  "training_site": "Cleveland",
+  "evaluation_sites": [
+    "Hungary",
+    "Switzerland",
+    "VA Long Beach"
+  ],
+  "models": [
+    "Logistic Regression",
+    "Random Forest"
+  ],
+  "strategies": [
+    "All13_standard",
+    "Shared9_standard",
+    "All13_mask_augmented"
+  ],
+  "threshold": 0.5,
+  "caveats": [
+    "Masking rates are exploratory hypotheses, not optimized using external labels.",
+    "No real missing entries are replaced by zero; recorded zeros remain untouched.",
+    "Augmented copies of each patient stay entirely in the training fold.",
+    "Internal CV estimates are not nested hyperparameter tuning.",
+    "External datasets have informed earlier feature ablations; not independent model-selection evidence.",
+    "Cleveland-trained imputation may fail under severe external missingness.",
+    "Research-only, not a clinical decision tool."
+  ]
+}

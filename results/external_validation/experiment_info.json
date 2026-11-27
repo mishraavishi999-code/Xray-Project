@@ -1,0 +1,45 @@
+{
+  "timestamp_utc": "2026-11-23T03:17:07.984412+00:00",
+  "training_site": "Cleveland",
+  "test_sites": [
+    "Hungary",
+    "Switzerland",
+    "VA Long Beach"
+  ],
+  "all_features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "shared_features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak"
+  ],
+  "random_state": 42,
+  "threshold": 0.5,
+  "notes": [
+    "Models trained on all Cleveland records only. External sites are test-only.",
+    "All preprocessing statistics fitted exclusively on Cleveland.",
+    "Training size differs from prior nested-CV fold training sizes; no direct paired inference.",
+    "Zero values were retained as recorded; their missingness semantics require a separate audit.",
+    "Fixed selected hyperparameters are exploratory and not independently tuned for shared-9.",
+    "Research-only classification; not clinically validated."
+  ]
+}

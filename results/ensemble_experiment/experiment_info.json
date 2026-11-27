@@ -1,0 +1,8 @@
+{
+  "dataset": "UCI Cleveland (303 records)",
+  "outer_cv": "5-fold StratifiedKFold(shuffle=True, random_state=42)",
+  "stacking_internal_cv": "3-fold StratifiedKFold on outer training fold only",
+  "ensemble_model_parameters": "fixed/prespecified in script, not tuned",
+  "baseline_parameters": "nested tuning from prior benchmark",
+  "caveat": "Exploratory, not external validation; prior model selection was informed by same dataset. Fold SD is not CI. No clinical use."
+}

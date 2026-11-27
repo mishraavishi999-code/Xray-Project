@@ -1,0 +1,2469 @@
+hospital,feature_set,model,record_index,actual,predicted_probability,predicted
+Hungary,All 13,Logistic Regression,0,0,0.09956741171762201,0
+Hungary,All 13,Logistic Regression,1,0,0.12521673629220545,0
+Hungary,All 13,Logistic Regression,2,0,0.14880879368529407,0
+Hungary,All 13,Logistic Regression,3,0,0.08213985534933237,0
+Hungary,All 13,Logistic Regression,4,0,0.04604007203986204,0
+Hungary,All 13,Logistic Regression,5,0,0.0243094189635611,0
+Hungary,All 13,Logistic Regression,6,0,0.06220940284140904,0
+Hungary,All 13,Logistic Regression,7,0,0.14944770879867236,0
+Hungary,All 13,Logistic Regression,8,0,0.05257447440659021,0
+Hungary,All 13,Logistic Regression,9,0,0.020920817963599608,0
+Hungary,All 13,Logistic Regression,10,0,0.2144761890933004,0
+Hungary,All 13,Logistic Regression,11,0,0.08749745463503626,0
+Hungary,All 13,Logistic Regression,12,0,0.013882365014435771,0
+Hungary,All 13,Logistic Regression,13,0,0.13868692386215192,0
+Hungary,All 13,Logistic Regression,14,0,0.15775298898268778,0
+Hungary,All 13,Logistic Regression,15,0,0.18490781838238055,0
+Hungary,All 13,Logistic Regression,16,0,0.06162566929937025,0
+Hungary,All 13,Logistic Regression,17,0,0.07195568802877084,0
+Hungary,All 13,Logistic Regression,18,0,0.0495546409211526,0
+Hungary,All 13,Logistic Regression,19,0,0.06675989467137934,0
+Hungary,All 13,Logistic Regression,20,0,0.0738864056761479,0
+Hungary,All 13,Logistic Regression,21,0,0.032260222116036734,0
+Hungary,All 13,Logistic Regression,22,0,0.09098150133885025,0
+Hungary,All 13,Logistic Regression,23,0,0.4723899388791097,0
+Hungary,All 13,Logistic Regression,24,0,0.07661257056203692,0
+Hungary,All 13,Logistic Regression,25,0,0.22551852272424633,0
+Hungary,All 13,Logistic Regression,26,0,0.3849257760320468,0
+Hungary,All 13,Logistic Regression,27,0,0.07868996084351806,0
+Hungary,All 13,Logistic Regression,28,0,0.2244853969556851,0
+Hungary,All 13,Logistic Regression,29,0,0.19468829122665637,0
+Hungary,All 13,Logistic Regression,30,0,0.013448847558283098,0
+Hungary,All 13,Logistic Regression,31,0,0.21066821997841775,0
+Hungary,All 13,Logistic Regression,32,0,0.2355275351916477,0
+Hungary,All 13,Logistic Regression,33,0,0.12643239937450224,0
+Hungary,All 13,Logistic Regression,34,0,0.24916261969661851,0
+Hungary,All 13,Logistic Regression,35,0,0.5903508970540686,1
+Hungary,All 13,Logistic Regression,36,0,0.07526519581865934,0
+Hungary,All 13,Logistic Regression,37,0,0.07072997904307166,0
+Hungary,All 13,Logistic Regression,38,0,0.36265743775655845,0
+Hungary,All 13,Logistic Regression,39,0,0.4552533601332051,0
+Hungary,All 13,Logistic Regression,40,0,0.1747029419993945,0
+Hungary,All 13,Logistic Regression,41,0,0.15212532330573011,0
+Hungary,All 13,Logistic Regression,42,0,0.09890979897352631,0
+Hungary,All 13,Logistic Regression,43,0,0.07599117480054407,0
+Hungary,All 13,Logistic Regression,44,0,0.053994708840100866,0
+Hungary,All 13,Logistic Regression,45,0,0.06474188188555026,0
+Hungary,All 13,Logistic Regression,46,0,0.023120352290763046,0
+Hungary,All 13,Logistic Regression,47,0,0.05622450542133193,0
+Hungary,All 13,Logistic Regression,48,0,0.18017250244489355,0
+Hungary,All 13,Logistic Regression,49,0,0.11233401262326216,0
+Hungary,All 13,Logistic Regression,50,0,0.17168798741967445,0
+Hungary,All 13,Logistic Regression,51,0,0.30306224623524547,0
+Hungary,All 13,Logistic Regression,52,0,0.03598011651433436,0
+Hungary,All 13,Logistic Regression,53,0,0.10940417819387192,0
+Hungary,All 13,Logistic Regression,54,0,0.10113560234146736,0
+Hungary,All 13,Logistic Regression,55,0,0.2816738844904374,0
+Hungary,All 13,Logistic Regression,56,0,0.19479008546965523,0
+Hungary,All 13,Logistic Regression,57,0,0.11278979011988638,0
+Hungary,All 13,Logistic Regression,58,0,0.4052093102457321,0
+Hungary,All 13,Logistic Regression,59,0,0.017064445394475082,0
+Hungary,All 13,Logistic Regression,60,0,0.02901339829577561,0
+Hungary,All 13,Logistic Regression,61,0,0.03663743179211316,0
+Hungary,All 13,Logistic Regression,62,0,0.04106716412417426,0
+Hungary,All 13,Logistic Regression,63,0,0.0874642159537394,0
+Hungary,All 13,Logistic Regression,64,0,0.05950167502550702,0
+Hungary,All 13,Logistic Regression,65,0,0.027019174378954233,0
+Hungary,All 13,Logistic Regression,66,0,0.1987921928986573,0
+Hungary,All 13,Logistic Regression,67,0,0.2538639551582924,0
+Hungary,All 13,Logistic Regression,68,0,0.1577226408229122,0
+Hungary,All 13,Logistic Regression,69,0,0.17426925520374456,0
+Hungary,All 13,Logistic Regression,70,0,0.5028836108541066,1
+Hungary,All 13,Logistic Regression,71,0,0.03611786027139411,0
+Hungary,All 13,Logistic Regression,72,0,0.07871368356977534,0
+Hungary,All 13,Logistic Regression,73,0,0.18812454060621525,0
+Hungary,All 13,Logistic Regression,74,0,0.20399900833688075,0
+Hungary,All 13,Logistic Regression,75,0,0.1785901035884599,0
+Hungary,All 13,Logistic Regression,76,0,0.31362106591423156,0
+Hungary,All 13,Logistic Regression,77,0,0.3860133229501075,0
+Hungary,All 13,Logistic Regression,78,0,0.32799298036142693,0
+Hungary,All 13,Logistic Regression,79,0,0.27041435614955756,0
+Hungary,All 13,Logistic Regression,80,0,0.06599432963120962,0
+Hungary,All 13,Logistic Regression,81,0,0.15850547000631587,0
+Hungary,All 13,Logistic Regression,82,0,0.6209353742618495,1
+Hungary,All 13,Logistic Regression,83,0,0.36402429034844497,0
+Hungary,All 13,Logistic Regression,84,0,0.8002638917107213,1
+Hungary,All 13,Logistic Regression,85,0,0.06972874679265859,0
+Hungary,All 13,Logistic Regression,86,0,0.058710830556380524,0
+Hungary,All 13,Logistic Regression,87,0,0.056534826628479654,0
+Hungary,All 13,Logistic Regression,88,0,0.17582128615306236,0
+Hungary,All 13,Logistic Regression,89,0,0.6287701104172578,1
+Hungary,All 13,Logistic Regression,90,0,0.09757673137051186,0
+Hungary,All 13,Logistic Regression,91,0,0.04810951847944933,0
+Hungary,All 13,Logistic Regression,92,0,0.0855183304823537,0
+Hungary,All 13,Logistic Regression,93,0,0.030171486372534636,0
+Hungary,All 13,Logistic Regression,94,0,0.04691129370634024,0
+Hungary,All 13,Logistic Regression,95,0,0.29244488854444795,0
+Hungary,All 13,Logistic Regression,96,0,0.47661116621667876,0
+Hungary,All 13,Logistic Regression,97,0,0.19373148818879254,0
+Hungary,All 13,Logistic Regression,98,0,0.12334892369474705,0
+Hungary,All 13,Logistic Regression,99,0,0.2721782535243402,0
+Hungary,All 13,Logistic Regression,100,0,0.07376395572975586,0
+Hungary,All 13,Logistic Regression,101,0,0.028652467652989223,0
+Hungary,All 13,Logistic Regression,102,0,0.028652467652989223,0
+Hungary,All 13,Logistic Regression,103,0,0.029814045337315073,0
+Hungary,All 13,Logistic Regression,104,0,0.045259853845361186,0
+Hungary,All 13,Logistic Regression,105,0,0.05683651094851095,0
+Hungary,All 13,Logistic Regression,106,0,0.05304454871375509,0
+Hungary,All 13,Logistic Regression,107,0,0.48885119018009326,0
+Hungary,All 13,Logistic Regression,108,0,0.45663003474055375,0
+Hungary,All 13,Logistic Regression,109,0,0.03211799133349846,0
+Hungary,All 13,Logistic Regression,110,0,0.5190542334248514,1
+Hungary,All 13,Logistic Regression,111,0,0.0760572785971896,0
+Hungary,All 13,Logistic Regression,112,0,0.1096460810030075,0
+Hungary,All 13,Logistic Regression,113,0,0.4724353899758548,0
+Hungary,All 13,Logistic Regression,114,0,0.3238595516228432,0
+Hungary,All 13,Logistic Regression,115,0,0.6072952678424332,1
+Hungary,All 13,Logistic Regression,116,0,0.05069843960714311,0
+Hungary,All 13,Logistic Regression,117,0,0.025828534157726655,0
+Hungary,All 13,Logistic Regression,118,0,0.04512725138254486,0
+Hungary,All 13,Logistic Regression,119,0,0.03933385890224908,0
+Hungary,All 13,Logistic Regression,120,0,0.11506010932524866,0
+Hungary,All 13,Logistic Regression,121,0,0.13124797250515693,0
+Hungary,All 13,Logistic Regression,122,0,0.7799500682512769,1
+Hungary,All 13,Logistic Regression,123,0,0.03716417552948536,0
+Hungary,All 13,Logistic Regression,124,0,0.07074433405132818,0
+Hungary,All 13,Logistic Regression,125,0,0.03312088005079241,0
+Hungary,All 13,Logistic Regression,126,0,0.3200959536024548,0
+Hungary,All 13,Logistic Regression,127,0,0.22367876198685935,0
+Hungary,All 13,Logistic Regression,128,0,0.22174454072126729,0
+Hungary,All 13,Logistic Regression,129,0,0.15403283151815675,0
+Hungary,All 13,Logistic Regression,130,0,0.09877350036245035,0
+Hungary,All 13,Logistic Regression,131,0,0.12382124482435061,0
+Hungary,All 13,Logistic Regression,132,0,0.20966658017508982,0
+Hungary,All 13,Logistic Regression,133,0,0.03540198452458613,0
+Hungary,All 13,Logistic Regression,134,0,0.1545570842745188,0
+Hungary,All 13,Logistic Regression,135,0,0.1744374109320236,0
+Hungary,All 13,Logistic Regression,136,0,0.06398339139180961,0
+Hungary,All 13,Logistic Regression,137,0,0.8805808858576553,1
+Hungary,All 13,Logistic Regression,138,0,0.26775037861678846,0
+Hungary,All 13,Logistic Regression,139,0,0.33338032258774963,0
+Hungary,All 13,Logistic Regression,140,0,0.036353992315917016,0
+Hungary,All 13,Logistic Regression,141,0,0.03477360737153553,0
+Hungary,All 13,Logistic Regression,142,0,0.07240273963322046,0
+Hungary,All 13,Logistic Regression,143,0,0.06526179631111713,0
+Hungary,All 13,Logistic Regression,144,0,0.12489527496727378,0
+Hungary,All 13,Logistic Regression,145,0,0.09519541599883133,0
+Hungary,All 13,Logistic Regression,146,0,0.15198172205696053,0
+Hungary,All 13,Logistic Regression,147,0,0.06537961507952858,0
+Hungary,All 13,Logistic Regression,148,0,0.09648609442868127,0
+Hungary,All 13,Logistic Regression,149,0,0.10475537912996755,0
+Hungary,All 13,Logistic Regression,150,0,0.21947607899071034,0
+Hungary,All 13,Logistic Regression,151,0,0.28518487244645835,0
+Hungary,All 13,Logistic Regression,152,0,0.18592570699355346,0
+Hungary,All 13,Logistic Regression,153,0,0.0725577819963543,0
+Hungary,All 13,Logistic Regression,154,0,0.17322752736217203,0
+Hungary,All 13,Logistic Regression,155,0,0.6303431978294198,1
+Hungary,All 13,Logistic Regression,156,0,0.05730092945296464,0
+Hungary,All 13,Logistic Regression,157,0,0.050298852585700445,0
+Hungary,All 13,Logistic Regression,158,0,0.1276453246453225,0
+Hungary,All 13,Logistic Regression,159,0,0.3320026123944943,0
+Hungary,All 13,Logistic Regression,160,0,0.3746892735613071,0
+Hungary,All 13,Logistic Regression,161,0,0.21089138194174234,0
+Hungary,All 13,Logistic Regression,162,0,0.04936925581872261,0
+Hungary,All 13,Logistic Regression,163,0,0.1160808496759664,0
+Hungary,All 13,Logistic Regression,164,0,0.32756113413473714,0
+Hungary,All 13,Logistic Regression,165,0,0.726985558485908,1
+Hungary,All 13,Logistic Regression,166,0,0.09104581957039454,0
+Hungary,All 13,Logistic Regression,167,0,0.2401054628876307,0
+Hungary,All 13,Logistic Regression,168,0,0.13787169112714248,0
+Hungary,All 13,Logistic Regression,169,0,0.21650883909233826,0
+Hungary,All 13,Logistic Regression,170,0,0.18518220992532358,0
+Hungary,All 13,Logistic Regression,171,0,0.11007217877840876,0
+Hungary,All 13,Logistic Regression,172,0,0.7809798308775778,1
+Hungary,All 13,Logistic Regression,173,0,0.18050501578327596,0
+Hungary,All 13,Logistic Regression,174,0,0.12470440191025577,0
+Hungary,All 13,Logistic Regression,175,0,0.25051223827065044,0
+Hungary,All 13,Logistic Regression,176,0,0.05781176892274725,0
+Hungary,All 13,Logistic Regression,177,0,0.5294577503644801,1
+Hungary,All 13,Logistic Regression,178,0,0.08122473774546847,0
+Hungary,All 13,Logistic Regression,179,0,0.17810360401524,0
+Hungary,All 13,Logistic Regression,180,0,0.3516441844724251,0
+Hungary,All 13,Logistic Regression,181,0,0.3287777456392006,0
+Hungary,All 13,Logistic Regression,182,0,0.38122419737399965,0
+Hungary,All 13,Logistic Regression,183,0,0.11888160704373153,0
+Hungary,All 13,Logistic Regression,184,0,0.5479234671802538,1
+Hungary,All 13,Logistic Regression,185,0,0.7259127264163099,1
+Hungary,All 13,Logistic Regression,186,0,0.06287039041560168,0
+Hungary,All 13,Logistic Regression,187,0,0.12968067017795476,0
+Hungary,All 13,Logistic Regression,188,1,0.6331247748906552,1
+Hungary,All 13,Logistic Regression,189,1,0.22752066719053482,0
+Hungary,All 13,Logistic Regression,190,1,0.04681525283672598,0
+Hungary,All 13,Logistic Regression,191,1,0.14498689745503687,0
+Hungary,All 13,Logistic Regression,192,1,0.28737215519936327,0
+Hungary,All 13,Logistic Regression,193,1,0.7427315442843468,1
+Hungary,All 13,Logistic Regression,194,1,0.1799355804552151,0
+Hungary,All 13,Logistic Regression,195,1,0.2602509273665373,0
+Hungary,All 13,Logistic Regression,196,1,0.49676236015006187,0
+Hungary,All 13,Logistic Regression,197,1,0.7812949341167293,1
+Hungary,All 13,Logistic Regression,198,1,0.25699493615907415,0
+Hungary,All 13,Logistic Regression,199,1,0.6012823778035042,1
+Hungary,All 13,Logistic Regression,200,1,0.8207687686692583,1
+Hungary,All 13,Logistic Regression,201,1,0.3632806397951966,0
+Hungary,All 13,Logistic Regression,202,1,0.6575862347872558,1
+Hungary,All 13,Logistic Regression,203,1,0.6820613638313263,1
+Hungary,All 13,Logistic Regression,204,1,0.22159325999431842,0
+Hungary,All 13,Logistic Regression,205,1,0.9597516588470915,1
+Hungary,All 13,Logistic Regression,206,1,0.3432457455140159,0
+Hungary,All 13,Logistic Regression,207,1,0.6186463390704982,1
+Hungary,All 13,Logistic Regression,208,1,0.8727051052660075,1
+Hungary,All 13,Logistic Regression,209,1,0.04754307222657881,0
+Hungary,All 13,Logistic Regression,210,1,0.04216089023508588,0
+Hungary,All 13,Logistic Regression,211,1,0.21696792574242277,0
+Hungary,All 13,Logistic Regression,212,1,0.2795817279177328,0
+Hungary,All 13,Logistic Regression,213,1,0.4070332837469403,0
+Hungary,All 13,Logistic Regression,214,1,0.49883624061103277,0
+Hungary,All 13,Logistic Regression,215,1,0.7535329091281922,1
+Hungary,All 13,Logistic Regression,216,1,0.30439262978835663,0
+Hungary,All 13,Logistic Regression,217,1,0.5578137521637955,1
+Hungary,All 13,Logistic Regression,218,1,0.7913629941772017,1
+Hungary,All 13,Logistic Regression,219,1,0.48425732222184414,0
+Hungary,All 13,Logistic Regression,220,1,0.1297874629839736,0
+Hungary,All 13,Logistic Regression,221,1,0.5232188266446358,1
+Hungary,All 13,Logistic Regression,222,1,0.34537396094214967,0
+Hungary,All 13,Logistic Regression,223,1,0.518712807747536,1
+Hungary,All 13,Logistic Regression,224,1,0.8422547130143287,1
+Hungary,All 13,Logistic Regression,225,1,0.6805003422338385,1
+Hungary,All 13,Logistic Regression,226,1,0.508091032932264,1
+Hungary,All 13,Logistic Regression,227,1,0.33388199945183994,0
+Hungary,All 13,Logistic Regression,228,1,0.6182473401751998,1
+Hungary,All 13,Logistic Regression,229,1,0.10749648793526347,0
+Hungary,All 13,Logistic Regression,230,1,0.7349983475564802,1
+Hungary,All 13,Logistic Regression,231,1,0.6054127224385543,1
+Hungary,All 13,Logistic Regression,232,1,0.4825028203017664,0
+Hungary,All 13,Logistic Regression,233,1,0.7866245515649558,1
+Hungary,All 13,Logistic Regression,234,1,0.9105951419107281,1
+Hungary,All 13,Logistic Regression,235,1,0.9278327658064565,1
+Hungary,All 13,Logistic Regression,236,1,0.9367460639691285,1
+Hungary,All 13,Logistic Regression,237,1,0.9236763236049764,1
+Hungary,All 13,Logistic Regression,238,1,0.22573285730065862,0
+Hungary,All 13,Logistic Regression,239,1,0.845142982396697,1
+Hungary,All 13,Logistic Regression,240,1,0.5954995477787532,1
+Hungary,All 13,Logistic Regression,241,1,0.4631420847076795,0
+Hungary,All 13,Logistic Regression,242,1,0.798799708418822,1
+Hungary,All 13,Logistic Regression,243,1,0.8711373895595121,1
+Hungary,All 13,Logistic Regression,244,1,0.6717662836935756,1
+Hungary,All 13,Logistic Regression,245,1,0.8767480088080617,1
+Hungary,All 13,Logistic Regression,246,1,0.7563307536650968,1
+Hungary,All 13,Logistic Regression,247,1,0.6693158750871061,1
+Hungary,All 13,Logistic Regression,248,1,0.9211199601463477,1
+Hungary,All 13,Logistic Regression,249,1,0.29733061295401725,0
+Hungary,All 13,Logistic Regression,250,1,0.6935579946621435,1
+Hungary,All 13,Logistic Regression,251,1,0.6220403614501392,1
+Hungary,All 13,Logistic Regression,252,1,0.8605444203597711,1
+Hungary,All 13,Logistic Regression,253,1,0.6440768828859388,1
+Hungary,All 13,Logistic Regression,254,1,0.8652802623400292,1
+Hungary,All 13,Logistic Regression,255,1,0.10080550031272416,0
+Hungary,All 13,Logistic Regression,256,1,0.01651610154724659,0
+Hungary,All 13,Logistic Regression,257,1,0.5513280716204111,1
+Hungary,All 13,Logistic Regression,258,1,0.7830038069112029,1
+Hungary,All 13,Logistic Regression,259,1,0.6604665642553517,1
+Hungary,All 13,Logistic Regression,260,1,0.117917838937874,0
+Hungary,All 13,Logistic Regression,261,1,0.8492327010044242,1
+Hungary,All 13,Logistic Regression,262,1,0.7799075856387401,1
+Hungary,All 13,Logistic Regression,263,1,0.8772840066248672,1
+Hungary,All 13,Logistic Regression,264,1,0.9731174569938761,1
+Hungary,All 13,Logistic Regression,265,1,0.3360840861674022,0
+Hungary,All 13,Logistic Regression,266,1,0.9279116220441171,1
+Hungary,All 13,Logistic Regression,267,1,0.6583115590404618,1
+Hungary,All 13,Logistic Regression,268,1,0.13536201440402104,0
+Hungary,All 13,Logistic Regression,269,1,0.5480659015688663,1
+Hungary,All 13,Logistic Regression,270,1,0.8738872909144396,1
+Hungary,All 13,Logistic Regression,271,1,0.06180630163661149,0
+Hungary,All 13,Logistic Regression,272,1,0.8347484825736619,1
+Hungary,All 13,Logistic Regression,273,1,0.9463035255125869,1
+Hungary,All 13,Logistic Regression,274,1,0.6589317468493724,1
+Hungary,All 13,Logistic Regression,275,1,0.40215219607510816,0
+Hungary,All 13,Logistic Regression,276,1,0.7132486634615286,1
+Hungary,All 13,Logistic Regression,277,1,0.8570621751071236,1
+Hungary,All 13,Logistic Regression,278,1,0.798170529781563,1
+Hungary,All 13,Logistic Regression,279,1,0.8672811028694429,1
+Hungary,All 13,Logistic Regression,280,1,0.8009081128348711,1
+Hungary,All 13,Logistic Regression,281,1,0.6689992651576266,1
+Hungary,All 13,Logistic Regression,282,1,0.5923523360346242,1
+Hungary,All 13,Logistic Regression,283,1,0.8841251799821109,1
+Hungary,All 13,Logistic Regression,284,1,0.6984618612826219,1
+Hungary,All 13,Logistic Regression,285,1,0.6864122789194104,1
+Hungary,All 13,Logistic Regression,286,1,0.9152473851824912,1
+Hungary,All 13,Logistic Regression,287,1,0.9057152118885179,1
+Hungary,All 13,Logistic Regression,288,1,0.7712207504237527,1
+Hungary,All 13,Logistic Regression,289,1,0.9435682896164024,1
+Hungary,All 13,Logistic Regression,290,1,0.20348882821748487,0
+Hungary,All 13,Logistic Regression,291,1,0.8219518121748822,1
+Hungary,All 13,Logistic Regression,292,1,0.8512198814416099,1
+Hungary,All 13,Logistic Regression,293,1,0.7855047585963139,1
+Switzerland,All 13,Logistic Regression,0,1,0.020969415143155617,0
+Switzerland,All 13,Logistic Regression,1,1,0.08000207357812707,0
+Switzerland,All 13,Logistic Regression,2,1,0.7585415893047884,1
+Switzerland,All 13,Logistic Regression,3,1,0.4373881739277982,0
+Switzerland,All 13,Logistic Regression,4,1,0.04034497389992577,0
+Switzerland,All 13,Logistic Regression,5,1,0.0371700278598977,0
+Switzerland,All 13,Logistic Regression,6,0,0.004517698094239882,0
+Switzerland,All 13,Logistic Regression,7,1,0.24823763674601323,0
+Switzerland,All 13,Logistic Regression,8,1,0.1816831574096804,0
+Switzerland,All 13,Logistic Regression,9,1,0.5895525312799997,1
+Switzerland,All 13,Logistic Regression,10,1,0.08216192263577525,0
+Switzerland,All 13,Logistic Regression,11,1,0.09356727625952292,0
+Switzerland,All 13,Logistic Regression,12,1,0.27976637093035733,0
+Switzerland,All 13,Logistic Regression,13,1,0.5854768291905453,1
+Switzerland,All 13,Logistic Regression,14,1,0.3452282500890072,0
+Switzerland,All 13,Logistic Regression,15,1,0.7048732964039556,1
+Switzerland,All 13,Logistic Regression,16,1,0.6804752127113535,1
+Switzerland,All 13,Logistic Regression,17,0,0.015503679524408443,0
+Switzerland,All 13,Logistic Regression,18,1,0.07709778763048039,0
+Switzerland,All 13,Logistic Regression,19,1,0.7822537692712495,1
+Switzerland,All 13,Logistic Regression,20,1,0.07585328907177487,0
+Switzerland,All 13,Logistic Regression,21,1,0.22770068889433787,0
+Switzerland,All 13,Logistic Regression,22,1,0.1711733035940394,0
+Switzerland,All 13,Logistic Regression,23,1,0.8092480279490344,1
+Switzerland,All 13,Logistic Regression,24,1,0.19604729627847148,0
+Switzerland,All 13,Logistic Regression,25,1,0.18033401396144527,0
+Switzerland,All 13,Logistic Regression,26,1,0.403225779753161,0
+Switzerland,All 13,Logistic Regression,27,1,0.20539305036973451,0
+Switzerland,All 13,Logistic Regression,28,1,0.4307569500700945,0
+Switzerland,All 13,Logistic Regression,29,1,0.1193721428779966,0
+Switzerland,All 13,Logistic Regression,30,1,0.25997123842468706,0
+Switzerland,All 13,Logistic Regression,31,1,0.20484162166645942,0
+Switzerland,All 13,Logistic Regression,32,1,0.04939161326163105,0
+Switzerland,All 13,Logistic Regression,33,1,0.42717063350398193,0
+Switzerland,All 13,Logistic Regression,34,1,0.5418624607736945,1
+Switzerland,All 13,Logistic Regression,35,1,0.22278919907693057,0
+Switzerland,All 13,Logistic Regression,36,1,0.5358285826334583,1
+Switzerland,All 13,Logistic Regression,37,1,0.8160890737641264,1
+Switzerland,All 13,Logistic Regression,38,1,0.7838995495009639,1
+Switzerland,All 13,Logistic Regression,39,1,0.4564675622341136,0
+Switzerland,All 13,Logistic Regression,40,1,0.12270660642969203,0
+Switzerland,All 13,Logistic Regression,41,0,0.25806735181692775,0
+Switzerland,All 13,Logistic Regression,42,1,0.12395388705227335,0
+Switzerland,All 13,Logistic Regression,43,1,0.5471717114358094,1
+Switzerland,All 13,Logistic Regression,44,1,0.48293865226695665,0
+Switzerland,All 13,Logistic Regression,45,1,0.20220110351373705,0
+Switzerland,All 13,Logistic Regression,46,1,0.7963344602496653,1
+Switzerland,All 13,Logistic Regression,47,0,0.3466440673855044,0
+Switzerland,All 13,Logistic Regression,48,1,0.3204460255607365,0
+Switzerland,All 13,Logistic Regression,49,1,0.8861718909216831,1
+Switzerland,All 13,Logistic Regression,50,1,0.7416890122642317,1
+Switzerland,All 13,Logistic Regression,51,0,0.05852843737725962,0
+Switzerland,All 13,Logistic Regression,52,1,0.10262636360645667,0
+Switzerland,All 13,Logistic Regression,53,1,0.5860293237830168,1
+Switzerland,All 13,Logistic Regression,54,1,0.7345718147019709,1
+Switzerland,All 13,Logistic Regression,55,0,0.20657130375611946,0
+Switzerland,All 13,Logistic Regression,56,1,0.12500859957791338,0
+Switzerland,All 13,Logistic Regression,57,1,0.16154876182012262,0
+Switzerland,All 13,Logistic Regression,58,1,0.20524410658972692,0
+Switzerland,All 13,Logistic Regression,59,1,0.8335519944631276,1
+Switzerland,All 13,Logistic Regression,60,1,0.16746678741967064,0
+Switzerland,All 13,Logistic Regression,61,1,0.75063954042636,1
+Switzerland,All 13,Logistic Regression,62,1,0.42405990803634414,0
+Switzerland,All 13,Logistic Regression,63,1,0.02037484791630451,0
+Switzerland,All 13,Logistic Regression,64,1,0.5649613341680034,1
+Switzerland,All 13,Logistic Regression,65,1,0.6307876446561206,1
+Switzerland,All 13,Logistic Regression,66,1,0.5593322982471226,1
+Switzerland,All 13,Logistic Regression,67,1,0.9245886010615139,1
+Switzerland,All 13,Logistic Regression,68,1,0.08869153692762918,0
+Switzerland,All 13,Logistic Regression,69,1,0.08966791850780563,0
+Switzerland,All 13,Logistic Regression,70,1,0.6777301721531264,1
+Switzerland,All 13,Logistic Regression,71,1,0.7143704064001453,1
+Switzerland,All 13,Logistic Regression,72,1,0.03799140999553156,0
+Switzerland,All 13,Logistic Regression,73,1,0.271075001437313,0
+Switzerland,All 13,Logistic Regression,74,1,0.20063688349178344,0
+Switzerland,All 13,Logistic Regression,75,1,0.2870623312299531,0
+Switzerland,All 13,Logistic Regression,76,1,0.7885283077523115,1
+Switzerland,All 13,Logistic Regression,77,1,0.03007000547814882,0
+Switzerland,All 13,Logistic Regression,78,1,0.6275467001715668,1
+Switzerland,All 13,Logistic Regression,79,1,0.8448857261473056,1
+Switzerland,All 13,Logistic Regression,80,1,0.8257287670361411,1
+Switzerland,All 13,Logistic Regression,81,1,0.9102942962830652,1
+Switzerland,All 13,Logistic Regression,82,1,0.24777939228946336,0
+Switzerland,All 13,Logistic Regression,83,1,0.4379058056330594,0
+Switzerland,All 13,Logistic Regression,84,1,0.2776017303107197,0
+Switzerland,All 13,Logistic Regression,85,1,0.25143191374406293,0
+Switzerland,All 13,Logistic Regression,86,1,0.8205320204757991,1
+Switzerland,All 13,Logistic Regression,87,1,0.6440283927493891,1
+Switzerland,All 13,Logistic Regression,88,1,0.5924855757307804,1
+Switzerland,All 13,Logistic Regression,89,1,0.8090361341068262,1
+Switzerland,All 13,Logistic Regression,90,1,0.8692577130195317,1
+Switzerland,All 13,Logistic Regression,91,1,0.644263902735661,1
+Switzerland,All 13,Logistic Regression,92,1,0.012095221963480472,0
+Switzerland,All 13,Logistic Regression,93,1,0.3880793713241467,0
+Switzerland,All 13,Logistic Regression,94,1,0.2600031581071013,0
+Switzerland,All 13,Logistic Regression,95,1,0.3193042238099676,0
+Switzerland,All 13,Logistic Regression,96,1,0.5936499950690646,1
+Switzerland,All 13,Logistic Regression,97,1,0.46409158678998214,0
+Switzerland,All 13,Logistic Regression,98,1,0.9078842663502458,1
+Switzerland,All 13,Logistic Regression,99,1,0.11701827739685156,0
+Switzerland,All 13,Logistic Regression,100,1,0.2465066703265502,0
+Switzerland,All 13,Logistic Regression,101,1,0.7552267897973161,1
+Switzerland,All 13,Logistic Regression,102,1,0.37324400832458143,0
+Switzerland,All 13,Logistic Regression,103,1,0.8426591074199048,1
+Switzerland,All 13,Logistic Regression,104,1,0.4022175848638137,0
+Switzerland,All 13,Logistic Regression,105,1,0.06292229746583419,0
+Switzerland,All 13,Logistic Regression,106,1,0.5288344473230193,1
+Switzerland,All 13,Logistic Regression,107,1,0.7164012422980401,1
+Switzerland,All 13,Logistic Regression,108,1,0.6913306640012588,1
+Switzerland,All 13,Logistic Regression,109,0,0.14962268910583448,0
+Switzerland,All 13,Logistic Regression,110,1,0.7149892288682911,1
+Switzerland,All 13,Logistic Regression,111,1,0.47972719809680164,0
+Switzerland,All 13,Logistic Regression,112,1,0.8816167828147058,1
+Switzerland,All 13,Logistic Regression,113,1,0.08149028824117999,0
+Switzerland,All 13,Logistic Regression,114,1,0.6394836012705563,1
+Switzerland,All 13,Logistic Regression,115,1,0.2049972290588852,0
+Switzerland,All 13,Logistic Regression,116,1,0.21440559930058395,0
+Switzerland,All 13,Logistic Regression,117,1,0.48936366656809843,0
+Switzerland,All 13,Logistic Regression,118,1,0.7795205141929006,1
+Switzerland,All 13,Logistic Regression,119,1,0.6318814091263076,1
+Switzerland,All 13,Logistic Regression,120,0,0.7039762105068867,1
+Switzerland,All 13,Logistic Regression,121,1,0.0202150953267003,0
+Switzerland,All 13,Logistic Regression,122,1,0.11809393109428148,0
+VA Long Beach,All 13,Logistic Regression,0,1,0.9001912597701545,1
+VA Long Beach,All 13,Logistic Regression,1,0,0.49735244111384086,0
+VA Long Beach,All 13,Logistic Regression,2,1,0.8073251599877416,1
+VA Long Beach,All 13,Logistic Regression,3,1,0.6787489755360028,1
+VA Long Beach,All 13,Logistic Regression,4,0,0.30249208557912094,0
+VA Long Beach,All 13,Logistic Regression,5,0,0.02622295640287809,0
+VA Long Beach,All 13,Logistic Regression,6,1,0.7523710836777574,1
+VA Long Beach,All 13,Logistic Regression,7,0,0.32057019221121125,0
+VA Long Beach,All 13,Logistic Regression,8,1,0.059951481142356114,0
+VA Long Beach,All 13,Logistic Regression,9,1,0.2516185188442235,0
+VA Long Beach,All 13,Logistic Regression,10,0,0.1549397338423148,0
+VA Long Beach,All 13,Logistic Regression,11,1,0.6023137604872321,1
+VA Long Beach,All 13,Logistic Regression,12,1,0.30481810322066183,0
+VA Long Beach,All 13,Logistic Regression,13,1,0.0516768700987168,0
+VA Long Beach,All 13,Logistic Regression,14,1,0.33717928409763687,0
+VA Long Beach,All 13,Logistic Regression,15,0,0.6004613956233977,1
+VA Long Beach,All 13,Logistic Regression,16,1,0.9538874646286065,1
+VA Long Beach,All 13,Logistic Regression,17,1,0.6764285576905649,1
+VA Long Beach,All 13,Logistic Regression,18,0,0.5143487441453317,1
+VA Long Beach,All 13,Logistic Regression,19,0,0.8351318152900593,1
+VA Long Beach,All 13,Logistic Regression,20,1,0.13483923355340227,0
+VA Long Beach,All 13,Logistic Regression,21,1,0.3795155665230462,0
+VA Long Beach,All 13,Logistic Regression,22,1,0.14920836038339932,0
+VA Long Beach,All 13,Logistic Regression,23,0,0.02930704439188181,0
+VA Long Beach,All 13,Logistic Regression,24,1,0.03738809535115427,0
+VA Long Beach,All 13,Logistic Regression,25,1,0.2803889471939715,0
+VA Long Beach,All 13,Logistic Regression,26,1,0.19032300877011601,0
+VA Long Beach,All 13,Logistic Regression,27,1,0.5165958718561184,1
+VA Long Beach,All 13,Logistic Regression,28,1,0.8222486788716756,1
+VA Long Beach,All 13,Logistic Regression,29,1,0.12199563547124025,0
+VA Long Beach,All 13,Logistic Regression,30,1,0.23083946332411442,0
+VA Long Beach,All 13,Logistic Regression,31,1,0.6163601204062951,1
+VA Long Beach,All 13,Logistic Regression,32,1,0.7815664381152483,1
+VA Long Beach,All 13,Logistic Regression,33,1,0.003420009011309192,0
+VA Long Beach,All 13,Logistic Regression,34,1,0.29516324822846146,0
+VA Long Beach,All 13,Logistic Regression,35,1,0.5841629955270577,1
+VA Long Beach,All 13,Logistic Regression,36,1,0.4663728844853469,0
+VA Long Beach,All 13,Logistic Regression,37,0,0.604244481247896,1
+VA Long Beach,All 13,Logistic Regression,38,1,0.25282038095135567,0
+VA Long Beach,All 13,Logistic Regression,39,0,0.6448947622744977,1
+VA Long Beach,All 13,Logistic Regression,40,1,0.1546572483302435,0
+VA Long Beach,All 13,Logistic Regression,41,1,0.2773700184837279,0
+VA Long Beach,All 13,Logistic Regression,42,1,0.7852175497743429,1
+VA Long Beach,All 13,Logistic Regression,43,0,0.2619519884200707,0
+VA Long Beach,All 13,Logistic Regression,44,1,0.4024480862444435,0
+VA Long Beach,All 13,Logistic Regression,45,1,0.8239059599419863,1
+VA Long Beach,All 13,Logistic Regression,46,1,0.7862411301481369,1
+VA Long Beach,All 13,Logistic Regression,47,0,0.2740866584321879,0
+VA Long Beach,All 13,Logistic Regression,48,1,0.24253415130654196,0
+VA Long Beach,All 13,Logistic Regression,49,0,0.07771259434117722,0
+VA Long Beach,All 13,Logistic Regression,50,1,0.5188418130573681,1
+VA Long Beach,All 13,Logistic Regression,51,0,0.020623142147633475,0
+VA Long Beach,All 13,Logistic Regression,52,1,0.9302795965868543,1
+VA Long Beach,All 13,Logistic Regression,53,0,0.13247004292820275,0
+VA Long Beach,All 13,Logistic Regression,54,1,0.2653188953399146,0
+VA Long Beach,All 13,Logistic Regression,55,1,0.580201826860814,1
+VA Long Beach,All 13,Logistic Regression,56,1,0.6213093311074395,1
+VA Long Beach,All 13,Logistic Regression,57,1,0.12391849907145187,0
+VA Long Beach,All 13,Logistic Regression,58,0,0.06213297479041378,0
+VA Long Beach,All 13,Logistic Regression,59,1,0.8721122161464467,1
+VA Long Beach,All 13,Logistic Regression,60,0,0.38232375358579906,0
+VA Long Beach,All 13,Logistic Regression,61,1,0.6235121542672424,1
+VA Long Beach,All 13,Logistic Regression,62,1,0.7766361393285832,1
+VA Long Beach,All 13,Logistic Regression,63,1,0.461764116118649,0
+VA Long Beach,All 13,Logistic Regression,64,1,0.25463671413379335,0
+VA Long Beach,All 13,Logistic Regression,65,1,0.2615100988807859,0
+VA Long Beach,All 13,Logistic Regression,66,1,0.13565268731411212,0
+VA Long Beach,All 13,Logistic Regression,67,1,0.9173685120496904,1
+VA Long Beach,All 13,Logistic Regression,68,1,0.15312875612991245,0
+VA Long Beach,All 13,Logistic Regression,69,1,0.14811641203624443,0
+VA Long Beach,All 13,Logistic Regression,70,0,0.07012175000788223,0
+VA Long Beach,All 13,Logistic Regression,71,1,0.7891053266519422,1
+VA Long Beach,All 13,Logistic Regression,72,0,0.08308312346813883,0
+VA Long Beach,All 13,Logistic Regression,73,1,0.7595516030690244,1
+VA Long Beach,All 13,Logistic Regression,74,1,0.2606783417878825,0
+VA Long Beach,All 13,Logistic Regression,75,1,0.8606852719990377,1
+VA Long Beach,All 13,Logistic Regression,76,1,0.12400480898251057,0
+VA Long Beach,All 13,Logistic Regression,77,1,0.1356138377798559,0
+VA Long Beach,All 13,Logistic Regression,78,1,0.8303730814839739,1
+VA Long Beach,All 13,Logistic Regression,79,1,0.711456845191641,1
+VA Long Beach,All 13,Logistic Regression,80,0,0.9043867918841791,1
+VA Long Beach,All 13,Logistic Regression,81,1,0.8550831782632516,1
+VA Long Beach,All 13,Logistic Regression,82,1,0.8034943909905546,1
+VA Long Beach,All 13,Logistic Regression,83,1,0.7023966117637758,1
+VA Long Beach,All 13,Logistic Regression,84,1,0.8859479361165679,1
+VA Long Beach,All 13,Logistic Regression,85,1,0.7268041562499171,1
+VA Long Beach,All 13,Logistic Regression,86,1,0.7387584363380784,1
+VA Long Beach,All 13,Logistic Regression,87,0,0.371219376941569,0
+VA Long Beach,All 13,Logistic Regression,88,1,0.9079011469179927,1
+VA Long Beach,All 13,Logistic Regression,89,1,0.10114194734749295,0
+VA Long Beach,All 13,Logistic Regression,90,1,0.8113521882603304,1
+VA Long Beach,All 13,Logistic Regression,91,0,0.6417539906636207,1
+VA Long Beach,All 13,Logistic Regression,92,1,0.20720846549240482,0
+VA Long Beach,All 13,Logistic Regression,93,1,0.3382225147118091,0
+VA Long Beach,All 13,Logistic Regression,94,0,0.2973621470919754,0
+VA Long Beach,All 13,Logistic Regression,95,1,0.921858318632759,1
+VA Long Beach,All 13,Logistic Regression,96,0,0.1183266443088494,0
+VA Long Beach,All 13,Logistic Regression,97,1,0.1753376681308077,0
+VA Long Beach,All 13,Logistic Regression,98,1,0.16050309291811962,0
+VA Long Beach,All 13,Logistic Regression,99,0,0.0654544482412531,0
+VA Long Beach,All 13,Logistic Regression,100,1,0.10000748546477417,0
+VA Long Beach,All 13,Logistic Regression,101,1,0.7744687675200351,1
+VA Long Beach,All 13,Logistic Regression,102,1,0.23377019043045294,0
+VA Long Beach,All 13,Logistic Regression,103,1,0.5180588174297196,1
+VA Long Beach,All 13,Logistic Regression,104,0,0.4900359672690598,0
+VA Long Beach,All 13,Logistic Regression,105,1,0.9294181304898014,1
+VA Long Beach,All 13,Logistic Regression,106,1,0.9430330904242715,1
+VA Long Beach,All 13,Logistic Regression,107,1,0.667431244433873,1
+VA Long Beach,All 13,Logistic Regression,108,0,0.40584477466887586,0
+VA Long Beach,All 13,Logistic Regression,109,0,0.09984574066693126,0
+VA Long Beach,All 13,Logistic Regression,110,1,0.5038951689311574,1
+VA Long Beach,All 13,Logistic Regression,111,0,0.1744568266224296,0
+VA Long Beach,All 13,Logistic Regression,112,1,0.06737601965986342,0
+VA Long Beach,All 13,Logistic Regression,113,1,0.2814572181266242,0
+VA Long Beach,All 13,Logistic Regression,114,1,0.343434192514727,0
+VA Long Beach,All 13,Logistic Regression,115,1,0.41081146173436317,0
+VA Long Beach,All 13,Logistic Regression,116,1,0.42202465824445956,0
+VA Long Beach,All 13,Logistic Regression,117,1,0.6657961158333716,1
+VA Long Beach,All 13,Logistic Regression,118,1,0.7991415824126675,1
+VA Long Beach,All 13,Logistic Regression,119,1,0.2416814386697123,0
+VA Long Beach,All 13,Logistic Regression,120,1,0.03691455359954714,0
+VA Long Beach,All 13,Logistic Regression,121,1,0.9277149442645078,1
+VA Long Beach,All 13,Logistic Regression,122,1,0.7056042969394734,1
+VA Long Beach,All 13,Logistic Regression,123,0,0.4971363805321597,0
+VA Long Beach,All 13,Logistic Regression,124,1,0.1039561223612694,0
+VA Long Beach,All 13,Logistic Regression,125,1,0.382858285969165,0
+VA Long Beach,All 13,Logistic Regression,126,1,0.6072785285959432,1
+VA Long Beach,All 13,Logistic Regression,127,1,0.9364553118723876,1
+VA Long Beach,All 13,Logistic Regression,128,0,0.4282672721066512,0
+VA Long Beach,All 13,Logistic Regression,129,0,0.49276066334012414,0
+VA Long Beach,All 13,Logistic Regression,130,1,0.08181496106257226,0
+VA Long Beach,All 13,Logistic Regression,131,1,0.40205390742461367,0
+VA Long Beach,All 13,Logistic Regression,132,1,0.2475739010453479,0
+VA Long Beach,All 13,Logistic Regression,133,0,0.06733271046022633,0
+VA Long Beach,All 13,Logistic Regression,134,1,0.9043579905889527,1
+VA Long Beach,All 13,Logistic Regression,135,0,0.23289763725110085,0
+VA Long Beach,All 13,Logistic Regression,136,1,0.07122423589158935,0
+VA Long Beach,All 13,Logistic Regression,137,1,0.05050657353811325,0
+VA Long Beach,All 13,Logistic Regression,138,0,0.1313484162347087,0
+VA Long Beach,All 13,Logistic Regression,139,1,0.37111327096140995,0
+VA Long Beach,All 13,Logistic Regression,140,0,0.9728338360004783,1
+VA Long Beach,All 13,Logistic Regression,141,1,0.08733942702620125,0
+VA Long Beach,All 13,Logistic Regression,142,1,0.11993933431308881,0
+VA Long Beach,All 13,Logistic Regression,143,1,0.9454450489490691,1
+VA Long Beach,All 13,Logistic Regression,144,0,0.1127219553568023,0
+VA Long Beach,All 13,Logistic Regression,145,0,0.1817042263659204,0
+VA Long Beach,All 13,Logistic Regression,146,0,0.685877469422793,1
+VA Long Beach,All 13,Logistic Regression,147,1,0.33900749986843837,0
+VA Long Beach,All 13,Logistic Regression,148,1,0.7004916689673256,1
+VA Long Beach,All 13,Logistic Regression,149,1,0.47453680524738895,0
+VA Long Beach,All 13,Logistic Regression,150,0,0.7512139420867961,1
+VA Long Beach,All 13,Logistic Regression,151,1,0.6609152383975235,1
+VA Long Beach,All 13,Logistic Regression,152,1,0.8625872296949608,1
+VA Long Beach,All 13,Logistic Regression,153,1,0.8777797127056611,1
+VA Long Beach,All 13,Logistic Regression,154,1,0.8801259808325924,1
+VA Long Beach,All 13,Logistic Regression,155,1,0.25733384902661516,0
+VA Long Beach,All 13,Logistic Regression,156,1,0.6949114756663726,1
+VA Long Beach,All 13,Logistic Regression,157,1,0.6557099004818662,1
+VA Long Beach,All 13,Logistic Regression,158,1,0.30802810614493487,0
+VA Long Beach,All 13,Logistic Regression,159,1,0.3231314412348759,0
+VA Long Beach,All 13,Logistic Regression,160,1,0.8164679913114865,1
+VA Long Beach,All 13,Logistic Regression,161,1,0.4410325473361554,0
+VA Long Beach,All 13,Logistic Regression,162,1,0.9406499807704363,1
+VA Long Beach,All 13,Logistic Regression,163,1,0.38016293609170093,0
+VA Long Beach,All 13,Logistic Regression,164,1,0.7216114908708852,1
+VA Long Beach,All 13,Logistic Regression,165,1,0.48378992849613867,0
+VA Long Beach,All 13,Logistic Regression,166,1,0.9045142958858271,1
+VA Long Beach,All 13,Logistic Regression,167,0,0.1322294194164689,0
+VA Long Beach,All 13,Logistic Regression,168,1,0.3515708210168495,0
+VA Long Beach,All 13,Logistic Regression,169,1,0.5574095578002115,1
+VA Long Beach,All 13,Logistic Regression,170,1,0.9136632763172969,1
+VA Long Beach,All 13,Logistic Regression,171,0,0.11609680721987327,0
+VA Long Beach,All 13,Logistic Regression,172,1,0.9422480252681743,1
+VA Long Beach,All 13,Logistic Regression,173,1,0.14693297584674855,0
+VA Long Beach,All 13,Logistic Regression,174,0,0.15702793800048573,0
+VA Long Beach,All 13,Logistic Regression,175,0,0.3931559843790748,0
+VA Long Beach,All 13,Logistic Regression,176,1,0.9335725585859548,1
+VA Long Beach,All 13,Logistic Regression,177,1,0.4719275543411888,0
+VA Long Beach,All 13,Logistic Regression,178,1,0.7631480596686347,1
+VA Long Beach,All 13,Logistic Regression,179,1,0.5374827508582654,1
+VA Long Beach,All 13,Logistic Regression,180,1,0.6225373664553786,1
+VA Long Beach,All 13,Logistic Regression,181,0,0.1277583204307625,0
+VA Long Beach,All 13,Logistic Regression,182,1,0.9536769474876688,1
+VA Long Beach,All 13,Logistic Regression,183,1,0.8281575086446032,1
+VA Long Beach,All 13,Logistic Regression,184,0,0.8148128086865164,1
+VA Long Beach,All 13,Logistic Regression,185,1,0.10030019993591502,0
+VA Long Beach,All 13,Logistic Regression,186,1,0.336990003921343,0
+VA Long Beach,All 13,Logistic Regression,187,1,0.37111327096140995,0
+VA Long Beach,All 13,Logistic Regression,188,1,0.9055887366728019,1
+VA Long Beach,All 13,Logistic Regression,189,0,0.10780395704259378,0
+VA Long Beach,All 13,Logistic Regression,190,0,0.23397425316416606,0
+VA Long Beach,All 13,Logistic Regression,191,1,0.9155736393203281,1
+VA Long Beach,All 13,Logistic Regression,192,1,0.8119256799362059,1
+VA Long Beach,All 13,Logistic Regression,193,1,0.6650256525733091,1
+VA Long Beach,All 13,Logistic Regression,194,1,0.5245665096870952,1
+VA Long Beach,All 13,Logistic Regression,195,1,0.16542792550010824,0
+VA Long Beach,All 13,Logistic Regression,196,0,0.0796025564924388,0
+VA Long Beach,All 13,Logistic Regression,197,1,0.5459115278284912,1
+VA Long Beach,All 13,Logistic Regression,198,0,0.5286742775280316,1
+VA Long Beach,All 13,Logistic Regression,199,1,0.5434646875438385,1
+Hungary,All 13,Random Forest,0,0,0.0799752207080145,0
+Hungary,All 13,Random Forest,1,0,0.10945974286944674,0
+Hungary,All 13,Random Forest,2,0,0.09755214603933444,0
+Hungary,All 13,Random Forest,3,0,0.25464249515937437,0
+Hungary,All 13,Random Forest,4,0,0.10224330953196553,0
+Hungary,All 13,Random Forest,5,0,0.06454061720478906,0
+Hungary,All 13,Random Forest,6,0,0.08062385997433447,0
+Hungary,All 13,Random Forest,7,0,0.12265855460123064,0
+Hungary,All 13,Random Forest,8,0,0.11333767462446294,0
+Hungary,All 13,Random Forest,9,0,0.04581227148511706,0
+Hungary,All 13,Random Forest,10,0,0.10669048452549905,0
+Hungary,All 13,Random Forest,11,0,0.1289014059794556,0
+Hungary,All 13,Random Forest,12,0,0.07449806040509062,0
+Hungary,All 13,Random Forest,13,0,0.1659226265170492,0
+Hungary,All 13,Random Forest,14,0,0.12631468426478976,0
+Hungary,All 13,Random Forest,15,0,0.13596127796228308,0
+Hungary,All 13,Random Forest,16,0,0.07114103169150619,0
+Hungary,All 13,Random Forest,17,0,0.13307139842468366,0
+Hungary,All 13,Random Forest,18,0,0.06398087964946116,0
+Hungary,All 13,Random Forest,19,0,0.10356953086752413,0
+Hungary,All 13,Random Forest,20,0,0.11998671347495779,0
+Hungary,All 13,Random Forest,21,0,0.07281151802583605,0
+Hungary,All 13,Random Forest,22,0,0.12507176810686754,0
+Hungary,All 13,Random Forest,23,0,0.21502318453578945,0
+Hungary,All 13,Random Forest,24,0,0.10867187015816426,0
+Hungary,All 13,Random Forest,25,0,0.18499744206013047,0
+Hungary,All 13,Random Forest,26,0,0.2447734283319095,0
+Hungary,All 13,Random Forest,27,0,0.13455377974202404,0
+Hungary,All 13,Random Forest,28,0,0.17726346677177524,0
+Hungary,All 13,Random Forest,29,0,0.21345142186769359,0
+Hungary,All 13,Random Forest,30,0,0.049662215020851955,0
+Hungary,All 13,Random Forest,31,0,0.20730776997673359,0
+Hungary,All 13,Random Forest,32,0,0.24393533834841752,0
+Hungary,All 13,Random Forest,33,0,0.11353088145405582,0
+Hungary,All 13,Random Forest,34,0,0.15719317782210887,0
+Hungary,All 13,Random Forest,35,0,0.26611348902928117,0
+Hungary,All 13,Random Forest,36,0,0.1279932212122129,0
+Hungary,All 13,Random Forest,37,0,0.1851229880059771,0
+Hungary,All 13,Random Forest,38,0,0.3145078398002585,0
+Hungary,All 13,Random Forest,39,0,0.27592099462255876,0
+Hungary,All 13,Random Forest,40,0,0.1545058796403741,0
+Hungary,All 13,Random Forest,41,0,0.13297409092451462,0
+Hungary,All 13,Random Forest,42,0,0.11638918709565316,0
+Hungary,All 13,Random Forest,43,0,0.10919814132138059,0
+Hungary,All 13,Random Forest,44,0,0.08637572382779343,0
+Hungary,All 13,Random Forest,45,0,0.10420659846528146,0
+Hungary,All 13,Random Forest,46,0,0.04655301222585781,0
+Hungary,All 13,Random Forest,47,0,0.10942092855664808,0
+Hungary,All 13,Random Forest,48,0,0.1426277586329012,0
+Hungary,All 13,Random Forest,49,0,0.11073326100104715,0
+Hungary,All 13,Random Forest,50,0,0.13625899326831079,0
+Hungary,All 13,Random Forest,51,0,0.24661173502686703,0
+Hungary,All 13,Random Forest,52,0,0.09480838199313872,0
+Hungary,All 13,Random Forest,53,0,0.10270890318516145,0
+Hungary,All 13,Random Forest,54,0,0.09582574449006234,0
+Hungary,All 13,Random Forest,55,0,0.21206522861292562,0
+Hungary,All 13,Random Forest,56,0,0.23860433507423537,0
+Hungary,All 13,Random Forest,57,0,0.1979333270030795,0
+Hungary,All 13,Random Forest,58,0,0.2463712168383564,0
+Hungary,All 13,Random Forest,59,0,0.10212703635549258,0
+Hungary,All 13,Random Forest,60,0,0.048855220353647325,0
+Hungary,All 13,Random Forest,61,0,0.05352397912314574,0
+Hungary,All 13,Random Forest,62,0,0.07091250580783803,0
+Hungary,All 13,Random Forest,63,0,0.1389908829166272,0
+Hungary,All 13,Random Forest,64,0,0.09591148661329925,0
+Hungary,All 13,Random Forest,65,0,0.04792549597162452,0
+Hungary,All 13,Random Forest,66,0,0.13407646089670514,0
+Hungary,All 13,Random Forest,67,0,0.22740744915976965,0
+Hungary,All 13,Random Forest,68,0,0.18366339365257758,0
+Hungary,All 13,Random Forest,69,0,0.12111468906111922,0
+Hungary,All 13,Random Forest,70,0,0.2566283596954992,0
+Hungary,All 13,Random Forest,71,0,0.04880700732013615,0
+Hungary,All 13,Random Forest,72,0,0.1334378592164096,0
+Hungary,All 13,Random Forest,73,0,0.20890538125829736,0
+Hungary,All 13,Random Forest,74,0,0.16625404026178445,0
+Hungary,All 13,Random Forest,75,0,0.19023287837848354,0
+Hungary,All 13,Random Forest,76,0,0.2356751856103955,0
+Hungary,All 13,Random Forest,77,0,0.2497945976640123,0
+Hungary,All 13,Random Forest,78,0,0.236007281289163,0
+Hungary,All 13,Random Forest,79,0,0.24235673365396415,0
+Hungary,All 13,Random Forest,80,0,0.13153635638468886,0
+Hungary,All 13,Random Forest,81,0,0.21420206446456663,0
+Hungary,All 13,Random Forest,82,0,0.5006821824320572,1
+Hungary,All 13,Random Forest,83,0,0.26195580457524614,0
+Hungary,All 13,Random Forest,84,0,0.37542361582175876,0
+Hungary,All 13,Random Forest,85,0,0.11541043803873356,0
+Hungary,All 13,Random Forest,86,0,0.18872548516876392,0
+Hungary,All 13,Random Forest,87,0,0.16565176773672874,0
+Hungary,All 13,Random Forest,88,0,0.1747810986032598,0
+Hungary,All 13,Random Forest,89,0,0.5219753264484324,1
+Hungary,All 13,Random Forest,90,0,0.1553205700505097,0
+Hungary,All 13,Random Forest,91,0,0.10992564057591642,0
+Hungary,All 13,Random Forest,92,0,0.14277803465377897,0
+Hungary,All 13,Random Forest,93,0,0.10763039641094581,0
+Hungary,All 13,Random Forest,94,0,0.16650035371176405,0
+Hungary,All 13,Random Forest,95,0,0.24177728004572951,0
+Hungary,All 13,Random Forest,96,0,0.48254458916171095,0
+Hungary,All 13,Random Forest,97,0,0.18218738429601367,0
+Hungary,All 13,Random Forest,98,0,0.1110824341443268,0
+Hungary,All 13,Random Forest,99,0,0.18856717438387288,0
+Hungary,All 13,Random Forest,100,0,0.2819592399830782,0
+Hungary,All 13,Random Forest,101,0,0.08658423675251857,0
+Hungary,All 13,Random Forest,102,0,0.08658423675251857,0
+Hungary,All 13,Random Forest,103,0,0.056290363641731796,0
+Hungary,All 13,Random Forest,104,0,0.09805501498977172,0
+Hungary,All 13,Random Forest,105,0,0.10529557066805519,0
+Hungary,All 13,Random Forest,106,0,0.07687218738413414,0
+Hungary,All 13,Random Forest,107,0,0.3922033059082246,0
+Hungary,All 13,Random Forest,108,0,0.29239929244352664,0
+Hungary,All 13,Random Forest,109,0,0.09540113149667691,0
+Hungary,All 13,Random Forest,110,0,0.5436780064133121,1
+Hungary,All 13,Random Forest,111,0,0.1053003622699433,0
+Hungary,All 13,Random Forest,112,0,0.08586101940808497,0
+Hungary,All 13,Random Forest,113,0,0.2505242434154733,0
+Hungary,All 13,Random Forest,114,0,0.2691053899858311,0
+Hungary,All 13,Random Forest,115,0,0.46375476999707615,0
+Hungary,All 13,Random Forest,116,0,0.10908129076955789,0
+Hungary,All 13,Random Forest,117,0,0.10746856379911321,0
+Hungary,All 13,Random Forest,118,0,0.19340309811746534,0
+Hungary,All 13,Random Forest,119,0,0.10424928362192153,0
+Hungary,All 13,Random Forest,120,0,0.11508832207544993,0
+Hungary,All 13,Random Forest,121,0,0.1113938201200784,0
+Hungary,All 13,Random Forest,122,0,0.6244483944025159,1
+Hungary,All 13,Random Forest,123,0,0.08744181472649057,0
+Hungary,All 13,Random Forest,124,0,0.11317264894647204,0
+Hungary,All 13,Random Forest,125,0,0.11577826533774466,0
+Hungary,All 13,Random Forest,126,0,0.46150683511712454,0
+Hungary,All 13,Random Forest,127,0,0.19979799909016532,0
+Hungary,All 13,Random Forest,128,0,0.2772204664173001,0
+Hungary,All 13,Random Forest,129,0,0.148495226050657,0
+Hungary,All 13,Random Forest,130,0,0.09902930192752843,0
+Hungary,All 13,Random Forest,131,0,0.16781539942334706,0
+Hungary,All 13,Random Forest,132,0,0.32832313746658626,0
+Hungary,All 13,Random Forest,133,0,0.12167725523673453,0
+Hungary,All 13,Random Forest,134,0,0.1544531959585805,0
+Hungary,All 13,Random Forest,135,0,0.15468986393132053,0
+Hungary,All 13,Random Forest,136,0,0.12064630565585567,0
+Hungary,All 13,Random Forest,137,0,0.683873880159631,1
+Hungary,All 13,Random Forest,138,0,0.22004569119551173,0
+Hungary,All 13,Random Forest,139,0,0.2468515497009768,0
+Hungary,All 13,Random Forest,140,0,0.07715093689260998,0
+Hungary,All 13,Random Forest,141,0,0.1028684232684323,0
+Hungary,All 13,Random Forest,142,0,0.13204234564688955,0
+Hungary,All 13,Random Forest,143,0,0.11630342582953024,0
+Hungary,All 13,Random Forest,144,0,0.15396062824312526,0
+Hungary,All 13,Random Forest,145,0,0.14117760305668928,0
+Hungary,All 13,Random Forest,146,0,0.2146907289408343,0
+Hungary,All 13,Random Forest,147,0,0.209973994960396,0
+Hungary,All 13,Random Forest,148,0,0.1124753837218139,0
+Hungary,All 13,Random Forest,149,0,0.126655736754009,0
+Hungary,All 13,Random Forest,150,0,0.18373966806490546,0
+Hungary,All 13,Random Forest,151,0,0.21770330417240402,0
+Hungary,All 13,Random Forest,152,0,0.20283488009308773,0
+Hungary,All 13,Random Forest,153,0,0.12875236626191625,0
+Hungary,All 13,Random Forest,154,0,0.21767356799502457,0
+Hungary,All 13,Random Forest,155,0,0.3711234463579075,0
+Hungary,All 13,Random Forest,156,0,0.1494340098653774,0
+Hungary,All 13,Random Forest,157,0,0.13222122562233005,0
+Hungary,All 13,Random Forest,158,0,0.17177206284352153,0
+Hungary,All 13,Random Forest,159,0,0.4710025209691447,0
+Hungary,All 13,Random Forest,160,0,0.33796289116260814,0
+Hungary,All 13,Random Forest,161,0,0.18555105135500788,0
+Hungary,All 13,Random Forest,162,0,0.15314295416577786,0
+Hungary,All 13,Random Forest,163,0,0.15970254658559233,0
+Hungary,All 13,Random Forest,164,0,0.27496361101825906,0
+Hungary,All 13,Random Forest,165,0,0.5609698147276995,1
+Hungary,All 13,Random Forest,166,0,0.32692516947685735,0
+Hungary,All 13,Random Forest,167,0,0.19480229863750004,0
+Hungary,All 13,Random Forest,168,0,0.20871843045117655,0
+Hungary,All 13,Random Forest,169,0,0.5093994291182109,1
+Hungary,All 13,Random Forest,170,0,0.25434124443360806,0
+Hungary,All 13,Random Forest,171,0,0.23711948286164078,0
+Hungary,All 13,Random Forest,172,0,0.6125354087332765,1
+Hungary,All 13,Random Forest,173,0,0.3597313092346067,0
+Hungary,All 13,Random Forest,174,0,0.21340480742812368,0
+Hungary,All 13,Random Forest,175,0,0.26209648996865464,0
+Hungary,All 13,Random Forest,176,0,0.20010570736883918,0
+Hungary,All 13,Random Forest,177,0,0.3701525705375623,0
+Hungary,All 13,Random Forest,178,0,0.19355551187887352,0
+Hungary,All 13,Random Forest,179,0,0.2695062571887308,0
+Hungary,All 13,Random Forest,180,0,0.4144739322759135,0
+Hungary,All 13,Random Forest,181,0,0.33168551960330844,0
+Hungary,All 13,Random Forest,182,0,0.33427573170067865,0
+Hungary,All 13,Random Forest,183,0,0.23518635368173876,0
+Hungary,All 13,Random Forest,184,0,0.575012453836735,1
+Hungary,All 13,Random Forest,185,0,0.6068533100107804,1
+Hungary,All 13,Random Forest,186,0,0.2506782298229375,0
+Hungary,All 13,Random Forest,187,0,0.19715711340085093,0
+Hungary,All 13,Random Forest,188,1,0.47587363974837404,0
+Hungary,All 13,Random Forest,189,1,0.40179590360592243,0
+Hungary,All 13,Random Forest,190,1,0.10878542469091941,0
+Hungary,All 13,Random Forest,191,1,0.14487388570355206,0
+Hungary,All 13,Random Forest,192,1,0.29676571907338706,0
+Hungary,All 13,Random Forest,193,1,0.5506216723516331,1
+Hungary,All 13,Random Forest,194,1,0.20203582589851435,0
+Hungary,All 13,Random Forest,195,1,0.23212905077047977,0
+Hungary,All 13,Random Forest,196,1,0.6159971041578552,1
+Hungary,All 13,Random Forest,197,1,0.6572720916779464,1
+Hungary,All 13,Random Forest,198,1,0.4111586727951342,0
+Hungary,All 13,Random Forest,199,1,0.5169834726451121,1
+Hungary,All 13,Random Forest,200,1,0.623050094453813,1
+Hungary,All 13,Random Forest,201,1,0.3640176704619074,0
+Hungary,All 13,Random Forest,202,1,0.6172068026609241,1
+Hungary,All 13,Random Forest,203,1,0.5789361141051228,1
+Hungary,All 13,Random Forest,204,1,0.2739867313223234,0
+Hungary,All 13,Random Forest,205,1,0.8888243734266171,1
+Hungary,All 13,Random Forest,206,1,0.33373196323672777,0
+Hungary,All 13,Random Forest,207,1,0.47268002539989445,0
+Hungary,All 13,Random Forest,208,1,0.6162821955554175,1
+Hungary,All 13,Random Forest,209,1,0.1362863515442979,0
+Hungary,All 13,Random Forest,210,1,0.08833013855588033,0
+Hungary,All 13,Random Forest,211,1,0.16704875989557377,0
+Hungary,All 13,Random Forest,212,1,0.5936573807963546,1
+Hungary,All 13,Random Forest,213,1,0.22901809383573724,0
+Hungary,All 13,Random Forest,214,1,0.48332628136244643,0
+Hungary,All 13,Random Forest,215,1,0.6146817396318205,1
+Hungary,All 13,Random Forest,216,1,0.24173323866844856,0
+Hungary,All 13,Random Forest,217,1,0.4165080426891187,0
+Hungary,All 13,Random Forest,218,1,0.6869998650192847,1
+Hungary,All 13,Random Forest,219,1,0.38900835071633394,0
+Hungary,All 13,Random Forest,220,1,0.3377768740092837,0
+Hungary,All 13,Random Forest,221,1,0.5982922157414969,1
+Hungary,All 13,Random Forest,222,1,0.3944794899564144,0
+Hungary,All 13,Random Forest,223,1,0.39443220650187305,0
+Hungary,All 13,Random Forest,224,1,0.6788754697873469,1
+Hungary,All 13,Random Forest,225,1,0.31930032722494933,0
+Hungary,All 13,Random Forest,226,1,0.4355534528699204,0
+Hungary,All 13,Random Forest,227,1,0.44008690229693426,0
+Hungary,All 13,Random Forest,228,1,0.5683830566636712,1
+Hungary,All 13,Random Forest,229,1,0.17798005187967955,0
+Hungary,All 13,Random Forest,230,1,0.509388767451236,1
+Hungary,All 13,Random Forest,231,1,0.4741668393829723,0
+Hungary,All 13,Random Forest,232,1,0.2792195132835482,0
+Hungary,All 13,Random Forest,233,1,0.5535699229337876,1
+Hungary,All 13,Random Forest,234,1,0.7060852498099327,1
+Hungary,All 13,Random Forest,235,1,0.6323924447833138,1
+Hungary,All 13,Random Forest,236,1,0.6887582447264792,1
+Hungary,All 13,Random Forest,237,1,0.924074818175315,1
+Hungary,All 13,Random Forest,238,1,0.23016456105351207,0
+Hungary,All 13,Random Forest,239,1,0.5859945490621257,1
+Hungary,All 13,Random Forest,240,1,0.5192490706136855,1
+Hungary,All 13,Random Forest,241,1,0.49355835761780015,0
+Hungary,All 13,Random Forest,242,1,0.5730657628414666,1
+Hungary,All 13,Random Forest,243,1,0.5843705751754535,1
+Hungary,All 13,Random Forest,244,1,0.5398216665795514,1
+Hungary,All 13,Random Forest,245,1,0.6108825619919093,1
+Hungary,All 13,Random Forest,246,1,0.6088689488119075,1
+Hungary,All 13,Random Forest,247,1,0.5985865254862558,1
+Hungary,All 13,Random Forest,248,1,0.740780407451382,1
+Hungary,All 13,Random Forest,249,1,0.3089888394204813,0
+Hungary,All 13,Random Forest,250,1,0.6402758156693694,1
+Hungary,All 13,Random Forest,251,1,0.41328196134150935,0
+Hungary,All 13,Random Forest,252,1,0.8960841496870597,1
+Hungary,All 13,Random Forest,253,1,0.46710654475937524,0
+Hungary,All 13,Random Forest,254,1,0.6580966953539393,1
+Hungary,All 13,Random Forest,255,1,0.23526891602936448,0
+Hungary,All 13,Random Forest,256,1,0.05647979461415845,0
+Hungary,All 13,Random Forest,257,1,0.5100125237039489,1
+Hungary,All 13,Random Forest,258,1,0.5655799907598692,1
+Hungary,All 13,Random Forest,259,1,0.5208173183779079,1
+Hungary,All 13,Random Forest,260,1,0.20821570513596716,0
+Hungary,All 13,Random Forest,261,1,0.6200848183420625,1
+Hungary,All 13,Random Forest,262,1,0.6106990383789167,1
+Hungary,All 13,Random Forest,263,1,0.6606880114509829,1
+Hungary,All 13,Random Forest,264,1,0.7199209607741605,1
+Hungary,All 13,Random Forest,265,1,0.23384027218874728,0
+Hungary,All 13,Random Forest,266,1,0.6346700478991522,1
+Hungary,All 13,Random Forest,267,1,0.4035800680944046,0
+Hungary,All 13,Random Forest,268,1,0.22386321160230976,0
+Hungary,All 13,Random Forest,269,1,0.48250508139174847,0
+Hungary,All 13,Random Forest,270,1,0.690090373945563,1
+Hungary,All 13,Random Forest,271,1,0.14306863637895537,0
+Hungary,All 13,Random Forest,272,1,0.6043567213636498,1
+Hungary,All 13,Random Forest,273,1,0.7102064086426664,1
+Hungary,All 13,Random Forest,274,1,0.4984417243819101,0
+Hungary,All 13,Random Forest,275,1,0.35943741184767675,0
+Hungary,All 13,Random Forest,276,1,0.5880315482144516,1
+Hungary,All 13,Random Forest,277,1,0.7195617341099464,1
+Hungary,All 13,Random Forest,278,1,0.6451672274079863,1
+Hungary,All 13,Random Forest,279,1,0.6985577491580163,1
+Hungary,All 13,Random Forest,280,1,0.6497641297771013,1
+Hungary,All 13,Random Forest,281,1,0.3169495220382395,0
+Hungary,All 13,Random Forest,282,1,0.7533844932812687,1
+Hungary,All 13,Random Forest,283,1,0.595103434752771,1
+Hungary,All 13,Random Forest,284,1,0.4767483818577372,0
+Hungary,All 13,Random Forest,285,1,0.44229300665875754,0
+Hungary,All 13,Random Forest,286,1,0.6390776739238861,1
+Hungary,All 13,Random Forest,287,1,0.6866480940040885,1
+Hungary,All 13,Random Forest,288,1,0.6490965794273877,1
+Hungary,All 13,Random Forest,289,1,0.7297439405551982,1
+Hungary,All 13,Random Forest,290,1,0.3043930552390864,0
+Hungary,All 13,Random Forest,291,1,0.6354669534804203,1
+Hungary,All 13,Random Forest,292,1,0.691923728390931,1
+Hungary,All 13,Random Forest,293,1,0.6740731753710498,1
+Switzerland,All 13,Random Forest,0,1,0.18723518620481944,0
+Switzerland,All 13,Random Forest,1,1,0.18983780146461515,0
+Switzerland,All 13,Random Forest,2,1,0.8792141961112236,1
+Switzerland,All 13,Random Forest,3,1,0.7215897451392072,1
+Switzerland,All 13,Random Forest,4,1,0.2137123958855566,0
+Switzerland,All 13,Random Forest,5,1,0.1653049738258172,0
+Switzerland,All 13,Random Forest,6,0,0.07815537145637372,0
+Switzerland,All 13,Random Forest,7,1,0.47574727607304246,0
+Switzerland,All 13,Random Forest,8,1,0.2118067000457929,0
+Switzerland,All 13,Random Forest,9,1,0.5391626015978255,1
+Switzerland,All 13,Random Forest,10,1,0.24579489091776335,0
+Switzerland,All 13,Random Forest,11,1,0.15437006301964148,0
+Switzerland,All 13,Random Forest,12,1,0.44924836896450193,0
+Switzerland,All 13,Random Forest,13,1,0.502812914624592,1
+Switzerland,All 13,Random Forest,14,1,0.3505971339455229,0
+Switzerland,All 13,Random Forest,15,1,0.8388902409500694,1
+Switzerland,All 13,Random Forest,16,1,0.6910460866795325,1
+Switzerland,All 13,Random Forest,17,0,0.11140308212496014,0
+Switzerland,All 13,Random Forest,18,1,0.2701338442306906,0
+Switzerland,All 13,Random Forest,19,1,0.8759413987182215,1
+Switzerland,All 13,Random Forest,20,1,0.25296717858786133,0
+Switzerland,All 13,Random Forest,21,1,0.3582962111271615,0
+Switzerland,All 13,Random Forest,22,1,0.32406685016486647,0
+Switzerland,All 13,Random Forest,23,1,0.7440662887094678,1
+Switzerland,All 13,Random Forest,24,1,0.4320780437366614,0
+Switzerland,All 13,Random Forest,25,1,0.30008957422375826,0
+Switzerland,All 13,Random Forest,26,1,0.6221235919581763,1
+Switzerland,All 13,Random Forest,27,1,0.45896902759593844,0
+Switzerland,All 13,Random Forest,28,1,0.497817161771968,0
+Switzerland,All 13,Random Forest,29,1,0.37307549368298404,0
+Switzerland,All 13,Random Forest,30,1,0.30843484778801306,0
+Switzerland,All 13,Random Forest,31,1,0.31154797910114435,0
+Switzerland,All 13,Random Forest,32,1,0.13126658801204213,0
+Switzerland,All 13,Random Forest,33,1,0.5435567737607867,1
+Switzerland,All 13,Random Forest,34,1,0.3192488361955086,0
+Switzerland,All 13,Random Forest,35,1,0.43035623040200677,0
+Switzerland,All 13,Random Forest,36,1,0.6162451695228204,1
+Switzerland,All 13,Random Forest,37,1,0.8972865369055758,1
+Switzerland,All 13,Random Forest,38,1,0.7602390593088889,1
+Switzerland,All 13,Random Forest,39,1,0.5783101131558298,1
+Switzerland,All 13,Random Forest,40,1,0.16258459646852663,0
+Switzerland,All 13,Random Forest,41,0,0.1802573830934592,0
+Switzerland,All 13,Random Forest,42,1,0.378558661294708,0
+Switzerland,All 13,Random Forest,43,1,0.5080567431365709,1
+Switzerland,All 13,Random Forest,44,1,0.5986206273982784,1
+Switzerland,All 13,Random Forest,45,1,0.28551497989033203,0
+Switzerland,All 13,Random Forest,46,1,0.8783982732190548,1
+Switzerland,All 13,Random Forest,47,0,0.579213825362182,1
+Switzerland,All 13,Random Forest,48,1,0.5173127502248405,1
+Switzerland,All 13,Random Forest,49,1,0.8808780516710037,1
+Switzerland,All 13,Random Forest,50,1,0.6192292422063264,1
+Switzerland,All 13,Random Forest,51,0,0.09865738953818251,0
+Switzerland,All 13,Random Forest,52,1,0.24364043705756394,0
+Switzerland,All 13,Random Forest,53,1,0.5572769732592131,1
+Switzerland,All 13,Random Forest,54,1,0.620446851174502,1
+Switzerland,All 13,Random Forest,55,0,0.4039564582513285,0
+Switzerland,All 13,Random Forest,56,1,0.4147781365730067,0
+Switzerland,All 13,Random Forest,57,1,0.2767254846283504,0
+Switzerland,All 13,Random Forest,58,1,0.32419460092768043,0
+Switzerland,All 13,Random Forest,59,1,0.7036328559690703,1
+Switzerland,All 13,Random Forest,60,1,0.24355659522445447,0
+Switzerland,All 13,Random Forest,61,1,0.8579595374422427,1
+Switzerland,All 13,Random Forest,62,1,0.5343205509758403,1
+Switzerland,All 13,Random Forest,63,1,0.1943117735468018,0
+Switzerland,All 13,Random Forest,64,1,0.6808355517487158,1
+Switzerland,All 13,Random Forest,65,1,0.7934378310645746,1
+Switzerland,All 13,Random Forest,66,1,0.6366428728075723,1
+Switzerland,All 13,Random Forest,67,1,0.8675413652580015,1
+Switzerland,All 13,Random Forest,68,1,0.24283376483999955,0
+Switzerland,All 13,Random Forest,69,1,0.23058275838804793,0
+Switzerland,All 13,Random Forest,70,1,0.7368022487257607,1
+Switzerland,All 13,Random Forest,71,1,0.594742371297045,1
+Switzerland,All 13,Random Forest,72,1,0.3061667912482392,0
+Switzerland,All 13,Random Forest,73,1,0.4348240543867917,0
+Switzerland,All 13,Random Forest,74,1,0.35638068360157993,0
+Switzerland,All 13,Random Forest,75,1,0.49895398310622036,0
+Switzerland,All 13,Random Forest,76,1,0.8692126479368393,1
+Switzerland,All 13,Random Forest,77,1,0.25006390334412537,0
+Switzerland,All 13,Random Forest,78,1,0.5207097121059789,1
+Switzerland,All 13,Random Forest,79,1,0.7891403568227261,1
+Switzerland,All 13,Random Forest,80,1,0.6139432100828757,1
+Switzerland,All 13,Random Forest,81,1,0.7115764513917355,1
+Switzerland,All 13,Random Forest,82,1,0.3198317109633296,0
+Switzerland,All 13,Random Forest,83,1,0.34010946163004213,0
+Switzerland,All 13,Random Forest,84,1,0.4989244015766387,0
+Switzerland,All 13,Random Forest,85,1,0.406348165575691,0
+Switzerland,All 13,Random Forest,86,1,0.6862271575210621,1
+Switzerland,All 13,Random Forest,87,1,0.6216170851509204,1
+Switzerland,All 13,Random Forest,88,1,0.5383791175960279,1
+Switzerland,All 13,Random Forest,89,1,0.7111783287013032,1
+Switzerland,All 13,Random Forest,90,1,0.8857938120865352,1
+Switzerland,All 13,Random Forest,91,1,0.6766394424712234,1
+Switzerland,All 13,Random Forest,92,1,0.16518887597268758,0
+Switzerland,All 13,Random Forest,93,1,0.5812854009048949,1
+Switzerland,All 13,Random Forest,94,1,0.5137492673510716,1
+Switzerland,All 13,Random Forest,95,1,0.4188133634694255,0
+Switzerland,All 13,Random Forest,96,1,0.6750775554702015,1
+Switzerland,All 13,Random Forest,97,1,0.5577906892926204,1
+Switzerland,All 13,Random Forest,98,1,0.7902315897834474,1
+Switzerland,All 13,Random Forest,99,1,0.36378405682663023,0
+Switzerland,All 13,Random Forest,100,1,0.35944871401628736,0
+Switzerland,All 13,Random Forest,101,1,0.7067060643538189,1
+Switzerland,All 13,Random Forest,102,1,0.4027172627577738,0
+Switzerland,All 13,Random Forest,103,1,0.6281132772138123,1
+Switzerland,All 13,Random Forest,104,1,0.5478747145667107,1
+Switzerland,All 13,Random Forest,105,1,0.2633567627035531,0
+Switzerland,All 13,Random Forest,106,1,0.6165169933135233,1
+Switzerland,All 13,Random Forest,107,1,0.6640031410869852,1
+Switzerland,All 13,Random Forest,108,1,0.5518955413454533,1
+Switzerland,All 13,Random Forest,109,0,0.2869780037964224,0
+Switzerland,All 13,Random Forest,110,1,0.7148489106346391,1
+Switzerland,All 13,Random Forest,111,1,0.6142308087073266,1
+Switzerland,All 13,Random Forest,112,1,0.86056397429148,1
+Switzerland,All 13,Random Forest,113,1,0.2825662559631454,0
+Switzerland,All 13,Random Forest,114,1,0.628186695743671,1
+Switzerland,All 13,Random Forest,115,1,0.3291698154660521,0
+Switzerland,All 13,Random Forest,116,1,0.4292056265363716,0
+Switzerland,All 13,Random Forest,117,1,0.6276251392676755,1
+Switzerland,All 13,Random Forest,118,1,0.6648611722264566,1
+Switzerland,All 13,Random Forest,119,1,0.7839980082748174,1
+Switzerland,All 13,Random Forest,120,0,0.5167354803456464,1
+Switzerland,All 13,Random Forest,121,1,0.17610196265153577,0
+Switzerland,All 13,Random Forest,122,1,0.2182978803693964,0
+VA Long Beach,All 13,Random Forest,0,1,0.7442753129586714,1
+VA Long Beach,All 13,Random Forest,1,0,0.24861920015367375,0
+VA Long Beach,All 13,Random Forest,2,1,0.6012257893195452,1
+VA Long Beach,All 13,Random Forest,3,1,0.4948961993398867,0
+VA Long Beach,All 13,Random Forest,4,0,0.34993673569696626,0
+VA Long Beach,All 13,Random Forest,5,0,0.19331942375066619,0
+VA Long Beach,All 13,Random Forest,6,1,0.5926059841334839,1
+VA Long Beach,All 13,Random Forest,7,0,0.4004905807168223,0
+VA Long Beach,All 13,Random Forest,8,1,0.3520473380804482,0
+VA Long Beach,All 13,Random Forest,9,1,0.315427844475074,0
+VA Long Beach,All 13,Random Forest,10,0,0.14056621929155763,0
+VA Long Beach,All 13,Random Forest,11,1,0.6593312194015448,1
+VA Long Beach,All 13,Random Forest,12,1,0.5328997371075506,1
+VA Long Beach,All 13,Random Forest,13,1,0.23247916352067233,0
+VA Long Beach,All 13,Random Forest,14,1,0.5298065480805899,1
+VA Long Beach,All 13,Random Forest,15,0,0.3838959529886038,0
+VA Long Beach,All 13,Random Forest,16,1,0.7436401302878849,1
+VA Long Beach,All 13,Random Forest,17,1,0.6050074400751679,1
+VA Long Beach,All 13,Random Forest,18,0,0.4029486843538466,0
+VA Long Beach,All 13,Random Forest,19,0,0.7256853195766907,1
+VA Long Beach,All 13,Random Forest,20,1,0.3097738037179637,0
+VA Long Beach,All 13,Random Forest,21,1,0.4901376529354415,0
+VA Long Beach,All 13,Random Forest,22,1,0.34016876958721554,0
+VA Long Beach,All 13,Random Forest,23,0,0.2217751911653597,0
+VA Long Beach,All 13,Random Forest,24,1,0.17490063542685655,0
+VA Long Beach,All 13,Random Forest,25,1,0.5356050711733973,1
+VA Long Beach,All 13,Random Forest,26,1,0.2674893279020216,0
+VA Long Beach,All 13,Random Forest,27,1,0.5087221298441129,1
+VA Long Beach,All 13,Random Forest,28,1,0.8746062844150768,1
+VA Long Beach,All 13,Random Forest,29,1,0.12866416747743192,0
+VA Long Beach,All 13,Random Forest,30,1,0.27353478244747625,0
+VA Long Beach,All 13,Random Forest,31,1,0.5685648931112479,1
+VA Long Beach,All 13,Random Forest,32,1,0.657552589693806,1
+VA Long Beach,All 13,Random Forest,33,1,0.16136137202841122,0
+VA Long Beach,All 13,Random Forest,34,1,0.39118289466585876,0
+VA Long Beach,All 13,Random Forest,35,1,0.6311845340607417,1
+VA Long Beach,All 13,Random Forest,36,1,0.3752023353072226,0
+VA Long Beach,All 13,Random Forest,37,0,0.7728607973575621,1
+VA Long Beach,All 13,Random Forest,38,1,0.3005473502992801,0
+VA Long Beach,All 13,Random Forest,39,0,0.6418474413289121,1
+VA Long Beach,All 13,Random Forest,40,1,0.36326184933119054,0
+VA Long Beach,All 13,Random Forest,41,1,0.5199426626843753,1
+VA Long Beach,All 13,Random Forest,42,1,0.7448995877353163,1
+VA Long Beach,All 13,Random Forest,43,0,0.3022729336860113,0
+VA Long Beach,All 13,Random Forest,44,1,0.3500334930383803,0
+VA Long Beach,All 13,Random Forest,45,1,0.6890507046345488,1
+VA Long Beach,All 13,Random Forest,46,1,0.6373321531536833,1
+VA Long Beach,All 13,Random Forest,47,0,0.2930957759098108,0
+VA Long Beach,All 13,Random Forest,48,1,0.4368009550205525,0
+VA Long Beach,All 13,Random Forest,49,0,0.10327113531878204,0
+VA Long Beach,All 13,Random Forest,50,1,0.6083375459647128,1
+VA Long Beach,All 13,Random Forest,51,0,0.17876598291495197,0
+VA Long Beach,All 13,Random Forest,52,1,0.7970583964487866,1
+VA Long Beach,All 13,Random Forest,53,0,0.21714028532851198,0
+VA Long Beach,All 13,Random Forest,54,1,0.3099436019967673,0
+VA Long Beach,All 13,Random Forest,55,1,0.6720706013132475,1
+VA Long Beach,All 13,Random Forest,56,1,0.5480528765246114,1
+VA Long Beach,All 13,Random Forest,57,1,0.2651512849497149,0
+VA Long Beach,All 13,Random Forest,58,0,0.2270884843148129,0
+VA Long Beach,All 13,Random Forest,59,1,0.709683075761518,1
+VA Long Beach,All 13,Random Forest,60,0,0.25289369076081547,0
+VA Long Beach,All 13,Random Forest,61,1,0.6819304346171985,1
+VA Long Beach,All 13,Random Forest,62,1,0.5977040675359554,1
+VA Long Beach,All 13,Random Forest,63,1,0.483051786781477,0
+VA Long Beach,All 13,Random Forest,64,1,0.49137126197986203,0
+VA Long Beach,All 13,Random Forest,65,1,0.37655060657321376,0
+VA Long Beach,All 13,Random Forest,66,1,0.37479240671979547,0
+VA Long Beach,All 13,Random Forest,67,1,0.8628778480408414,1
+VA Long Beach,All 13,Random Forest,68,1,0.31763491514988834,0
+VA Long Beach,All 13,Random Forest,69,1,0.23197046327813717,0
+VA Long Beach,All 13,Random Forest,70,0,0.108559523771974,0
+VA Long Beach,All 13,Random Forest,71,1,0.7608824562291412,1
+VA Long Beach,All 13,Random Forest,72,0,0.25520450751127804,0
+VA Long Beach,All 13,Random Forest,73,1,0.6396680110343909,1
+VA Long Beach,All 13,Random Forest,74,1,0.3479770155364788,0
+VA Long Beach,All 13,Random Forest,75,1,0.5898319746092883,1
+VA Long Beach,All 13,Random Forest,76,1,0.32583431666206847,0
+VA Long Beach,All 13,Random Forest,77,1,0.15655058479780365,0
+VA Long Beach,All 13,Random Forest,78,1,0.7309708710383626,1
+VA Long Beach,All 13,Random Forest,79,1,0.8768545696236785,1
+VA Long Beach,All 13,Random Forest,80,0,0.46238296611274604,0
+VA Long Beach,All 13,Random Forest,81,1,0.6450959218293991,1
+VA Long Beach,All 13,Random Forest,82,1,0.6384712110301082,1
+VA Long Beach,All 13,Random Forest,83,1,0.6352906540526858,1
+VA Long Beach,All 13,Random Forest,84,1,0.6892064999609232,1
+VA Long Beach,All 13,Random Forest,85,1,0.6628727436462866,1
+VA Long Beach,All 13,Random Forest,86,1,0.6237811227204195,1
+VA Long Beach,All 13,Random Forest,87,0,0.25964300755570124,0
+VA Long Beach,All 13,Random Forest,88,1,0.7431385739797429,1
+VA Long Beach,All 13,Random Forest,89,1,0.15216175603397486,0
+VA Long Beach,All 13,Random Forest,90,1,0.6919468321085961,1
+VA Long Beach,All 13,Random Forest,91,0,0.4648813469360136,0
+VA Long Beach,All 13,Random Forest,92,1,0.32836004934451746,0
+VA Long Beach,All 13,Random Forest,93,1,0.34457396254485884,0
+VA Long Beach,All 13,Random Forest,94,0,0.31990874856285223,0
+VA Long Beach,All 13,Random Forest,95,1,0.738042279708139,1
+VA Long Beach,All 13,Random Forest,96,0,0.1313670571803216,0
+VA Long Beach,All 13,Random Forest,97,1,0.37589318790070547,0
+VA Long Beach,All 13,Random Forest,98,1,0.22554906840087402,0
+VA Long Beach,All 13,Random Forest,99,0,0.3737119052854039,0
+VA Long Beach,All 13,Random Forest,100,1,0.3312094881875181,0
+VA Long Beach,All 13,Random Forest,101,1,0.6260756220748948,1
+VA Long Beach,All 13,Random Forest,102,1,0.3200521075978473,0
+VA Long Beach,All 13,Random Forest,103,1,0.5542597554387041,1
+VA Long Beach,All 13,Random Forest,104,0,0.3528853280447308,0
+VA Long Beach,All 13,Random Forest,105,1,0.8293222854158224,1
+VA Long Beach,All 13,Random Forest,106,1,0.8490302089885762,1
+VA Long Beach,All 13,Random Forest,107,1,0.6336419617661235,1
+VA Long Beach,All 13,Random Forest,108,0,0.25711180256996263,0
+VA Long Beach,All 13,Random Forest,109,0,0.12968228892230438,0
+VA Long Beach,All 13,Random Forest,110,1,0.3543772703474582,0
+VA Long Beach,All 13,Random Forest,111,0,0.2631143684107128,0
+VA Long Beach,All 13,Random Forest,112,1,0.1345412327222938,0
+VA Long Beach,All 13,Random Forest,113,1,0.3195339050488783,0
+VA Long Beach,All 13,Random Forest,114,1,0.23824037102086137,0
+VA Long Beach,All 13,Random Forest,115,1,0.37243608489097213,0
+VA Long Beach,All 13,Random Forest,116,1,0.34449651581423746,0
+VA Long Beach,All 13,Random Forest,117,1,0.6420931467043474,1
+VA Long Beach,All 13,Random Forest,118,1,0.6798882864059327,1
+VA Long Beach,All 13,Random Forest,119,1,0.29844811117370545,0
+VA Long Beach,All 13,Random Forest,120,1,0.22119763880696727,0
+VA Long Beach,All 13,Random Forest,121,1,0.701328497681697,1
+VA Long Beach,All 13,Random Forest,122,1,0.6529095216537201,1
+VA Long Beach,All 13,Random Forest,123,0,0.3569052422681771,0
+VA Long Beach,All 13,Random Forest,124,1,0.21600732766883002,0
+VA Long Beach,All 13,Random Forest,125,1,0.41255058456516347,0
+VA Long Beach,All 13,Random Forest,126,1,0.5538627685466035,1
+VA Long Beach,All 13,Random Forest,127,1,0.6917101534020255,1
+VA Long Beach,All 13,Random Forest,128,0,0.6167596523703331,1
+VA Long Beach,All 13,Random Forest,129,0,0.28219491392704593,0
+VA Long Beach,All 13,Random Forest,130,1,0.22807920658308853,0
+VA Long Beach,All 13,Random Forest,131,1,0.3202280778443665,0
+VA Long Beach,All 13,Random Forest,132,1,0.3021856104820573,0
+VA Long Beach,All 13,Random Forest,133,0,0.24338734652827262,0
+VA Long Beach,All 13,Random Forest,134,1,0.5281014806954262,1
+VA Long Beach,All 13,Random Forest,135,0,0.257552525626091,0
+VA Long Beach,All 13,Random Forest,136,1,0.2141561435463121,0
+VA Long Beach,All 13,Random Forest,137,1,0.23704805965546658,0
+VA Long Beach,All 13,Random Forest,138,0,0.2897992275101753,0
+VA Long Beach,All 13,Random Forest,139,1,0.3665683556178,0
+VA Long Beach,All 13,Random Forest,140,0,0.8749727858141172,1
+VA Long Beach,All 13,Random Forest,141,1,0.14219314779943548,0
+VA Long Beach,All 13,Random Forest,142,1,0.226956518952711,0
+VA Long Beach,All 13,Random Forest,143,1,0.7465788763613047,1
+VA Long Beach,All 13,Random Forest,144,0,0.1204842732975377,0
+VA Long Beach,All 13,Random Forest,145,0,0.13493521272843517,0
+VA Long Beach,All 13,Random Forest,146,0,0.637146826272485,1
+VA Long Beach,All 13,Random Forest,147,1,0.2819448353575292,0
+VA Long Beach,All 13,Random Forest,148,1,0.6229432084594565,1
+VA Long Beach,All 13,Random Forest,149,1,0.3752023353072226,0
+VA Long Beach,All 13,Random Forest,150,0,0.5571845796198034,1
+VA Long Beach,All 13,Random Forest,151,1,0.5413333064283052,1
+VA Long Beach,All 13,Random Forest,152,1,0.6089939729129817,1
+VA Long Beach,All 13,Random Forest,153,1,0.7249476398708521,1
+VA Long Beach,All 13,Random Forest,154,1,0.6756271922070609,1
+VA Long Beach,All 13,Random Forest,155,1,0.334807734584327,0
+VA Long Beach,All 13,Random Forest,156,1,0.570766615027171,1
+VA Long Beach,All 13,Random Forest,157,1,0.43601569997365003,0
+VA Long Beach,All 13,Random Forest,158,1,0.3382917081880268,0
+VA Long Beach,All 13,Random Forest,159,1,0.32245030720738943,0
+VA Long Beach,All 13,Random Forest,160,1,0.6921759276862208,1
+VA Long Beach,All 13,Random Forest,161,1,0.34804472090916194,0
+VA Long Beach,All 13,Random Forest,162,1,0.7446251648611549,1
+VA Long Beach,All 13,Random Forest,163,1,0.37586603658179335,0
+VA Long Beach,All 13,Random Forest,164,1,0.6711569340835178,1
+VA Long Beach,All 13,Random Forest,165,1,0.3334613060196952,0
+VA Long Beach,All 13,Random Forest,166,1,0.6418483882268304,1
+VA Long Beach,All 13,Random Forest,167,0,0.2517795670158998,0
+VA Long Beach,All 13,Random Forest,168,1,0.35098716705253813,0
+VA Long Beach,All 13,Random Forest,169,1,0.366539660057304,0
+VA Long Beach,All 13,Random Forest,170,1,0.9110451155888174,1
+VA Long Beach,All 13,Random Forest,171,0,0.11602408484031086,0
+VA Long Beach,All 13,Random Forest,172,1,0.8838122768531923,1
+VA Long Beach,All 13,Random Forest,173,1,0.24454828010465526,0
+VA Long Beach,All 13,Random Forest,174,0,0.2343991997590475,0
+VA Long Beach,All 13,Random Forest,175,0,0.3574753221574467,0
+VA Long Beach,All 13,Random Forest,176,1,0.6547590905004015,1
+VA Long Beach,All 13,Random Forest,177,1,0.5043052946756512,1
+VA Long Beach,All 13,Random Forest,178,1,0.5488648617692218,1
+VA Long Beach,All 13,Random Forest,179,1,0.4826744235821209,0
+VA Long Beach,All 13,Random Forest,180,1,0.37245190020358065,0
+VA Long Beach,All 13,Random Forest,181,0,0.13797127984349866,0
+VA Long Beach,All 13,Random Forest,182,1,0.8934548942466062,1
+VA Long Beach,All 13,Random Forest,183,1,0.7325328925838113,1
+VA Long Beach,All 13,Random Forest,184,0,0.617326303015901,1
+VA Long Beach,All 13,Random Forest,185,1,0.2519934427545223,0
+VA Long Beach,All 13,Random Forest,186,1,0.41483220733058235,0
+VA Long Beach,All 13,Random Forest,187,1,0.3665683556178,0
+VA Long Beach,All 13,Random Forest,188,1,0.6587778042949444,1
+VA Long Beach,All 13,Random Forest,189,0,0.3301954761501378,0
+VA Long Beach,All 13,Random Forest,190,0,0.27016103217142695,0
+VA Long Beach,All 13,Random Forest,191,1,0.7647460971325448,1
+VA Long Beach,All 13,Random Forest,192,1,0.6181944422182832,1
+VA Long Beach,All 13,Random Forest,193,1,0.5523518143106462,1
+VA Long Beach,All 13,Random Forest,194,1,0.3217900875128329,0
+VA Long Beach,All 13,Random Forest,195,1,0.2648619903383292,0
+VA Long Beach,All 13,Random Forest,196,0,0.23846232179455218,0
+VA Long Beach,All 13,Random Forest,197,1,0.439595537252347,0
+VA Long Beach,All 13,Random Forest,198,0,0.357874413783732,0
+VA Long Beach,All 13,Random Forest,199,1,0.4003300671435195,0
+Hungary,Shared 9,Logistic Regression,0,0,0.05943184827602694,0
+Hungary,Shared 9,Logistic Regression,1,0,0.0980490518896276,0
+Hungary,Shared 9,Logistic Regression,2,0,0.1050255356889873,0
+Hungary,Shared 9,Logistic Regression,3,0,0.028417822225518863,0
+Hungary,Shared 9,Logistic Regression,4,0,0.024620929485568262,0
+Hungary,Shared 9,Logistic Regression,5,0,0.012893852868598147,0
+Hungary,Shared 9,Logistic Regression,6,0,0.04911209768201596,0
+Hungary,Shared 9,Logistic Regression,7,0,0.12885241382882606,0
+Hungary,Shared 9,Logistic Regression,8,0,0.05271550853712486,0
+Hungary,Shared 9,Logistic Regression,9,0,0.0094754609204985,0
+Hungary,Shared 9,Logistic Regression,10,0,0.16235129888297758,0
+Hungary,Shared 9,Logistic Regression,11,0,0.08808629230644932,0
+Hungary,Shared 9,Logistic Regression,12,0,0.007189375347217633,0
+Hungary,Shared 9,Logistic Regression,13,0,0.10923616326853756,0
+Hungary,Shared 9,Logistic Regression,14,0,0.13267103579993858,0
+Hungary,Shared 9,Logistic Regression,15,0,0.15310105823517195,0
+Hungary,Shared 9,Logistic Regression,16,0,0.052638034686221954,0
+Hungary,Shared 9,Logistic Regression,17,0,0.10685569718097267,0
+Hungary,Shared 9,Logistic Regression,18,0,0.05219832841862503,0
+Hungary,Shared 9,Logistic Regression,19,0,0.06564870918212502,0
+Hungary,Shared 9,Logistic Regression,20,0,0.05236079764120416,0
+Hungary,Shared 9,Logistic Regression,21,0,0.025480212766092396,0
+Hungary,Shared 9,Logistic Regression,22,0,0.06424289932331266,0
+Hungary,Shared 9,Logistic Regression,23,0,0.5135330886681907,1
+Hungary,Shared 9,Logistic Regression,24,0,0.09222951837946496,0
+Hungary,Shared 9,Logistic Regression,25,0,0.28267283854960507,0
+Hungary,Shared 9,Logistic Regression,26,0,0.4686335970234118,0
+Hungary,Shared 9,Logistic Regression,27,0,0.05813582294356293,0
+Hungary,Shared 9,Logistic Regression,28,0,0.22458481078713427,0
+Hungary,Shared 9,Logistic Regression,29,0,0.24628732653831586,0
+Hungary,Shared 9,Logistic Regression,30,0,0.009616618397520973,0
+Hungary,Shared 9,Logistic Regression,31,0,0.46549453793806594,0
+Hungary,Shared 9,Logistic Regression,32,0,0.29743148266685965,0
+Hungary,Shared 9,Logistic Regression,33,0,0.1374958647164496,0
+Hungary,Shared 9,Logistic Regression,34,0,0.28439723036770065,0
+Hungary,Shared 9,Logistic Regression,35,0,0.5911759262651968,1
+Hungary,Shared 9,Logistic Regression,36,0,0.0970153733923839,0
+Hungary,Shared 9,Logistic Regression,37,0,0.09888857516359949,0
+Hungary,Shared 9,Logistic Regression,38,0,0.5047574127769442,1
+Hungary,Shared 9,Logistic Regression,39,0,0.575177152806951,1
+Hungary,Shared 9,Logistic Regression,40,0,0.18895708422761748,0
+Hungary,Shared 9,Logistic Regression,41,0,0.14782898570133884,0
+Hungary,Shared 9,Logistic Regression,42,0,0.1359117642378888,0
+Hungary,Shared 9,Logistic Regression,43,0,0.09639281721239035,0
+Hungary,Shared 9,Logistic Regression,44,0,0.06008758655648814,0
+Hungary,Shared 9,Logistic Regression,45,0,0.04793341493836461,0
+Hungary,Shared 9,Logistic Regression,46,0,0.014072672411527052,0
+Hungary,Shared 9,Logistic Regression,47,0,0.03948915726362926,0
+Hungary,Shared 9,Logistic Regression,48,0,0.19031067689699271,0
+Hungary,Shared 9,Logistic Regression,49,0,0.12150172747373708,0
+Hungary,Shared 9,Logistic Regression,50,0,0.1974726390476015,0
+Hungary,Shared 9,Logistic Regression,51,0,0.43881903662112115,0
+Hungary,Shared 9,Logistic Regression,52,0,0.03382049236798595,0
+Hungary,Shared 9,Logistic Regression,53,0,0.1269227310160918,0
+Hungary,Shared 9,Logistic Regression,54,0,0.1153535323244806,0
+Hungary,Shared 9,Logistic Regression,55,0,0.31064344361182555,0
+Hungary,Shared 9,Logistic Regression,56,0,0.35838929694688176,0
+Hungary,Shared 9,Logistic Regression,57,0,0.13954111639322367,0
+Hungary,Shared 9,Logistic Regression,58,0,0.5114484954063896,1
+Hungary,Shared 9,Logistic Regression,59,0,0.01620670693362146,0
+Hungary,Shared 9,Logistic Regression,60,0,0.020631598221674537,0
+Hungary,Shared 9,Logistic Regression,61,0,0.02365606044932127,0
+Hungary,Shared 9,Logistic Regression,62,0,0.026799050711993858,0
+Hungary,Shared 9,Logistic Regression,63,0,0.07838379886439391,0
+Hungary,Shared 9,Logistic Regression,64,0,0.03965749715067309,0
+Hungary,Shared 9,Logistic Regression,65,0,0.02096007339041222,0
+Hungary,Shared 9,Logistic Regression,66,0,0.22724967412839234,0
+Hungary,Shared 9,Logistic Regression,67,0,0.29476572078517005,0
+Hungary,Shared 9,Logistic Regression,68,0,0.24397450900350012,0
+Hungary,Shared 9,Logistic Regression,69,0,0.2158982816887076,0
+Hungary,Shared 9,Logistic Regression,70,0,0.619521037595389,1
+Hungary,Shared 9,Logistic Regression,71,0,0.02618001735451404,0
+Hungary,Shared 9,Logistic Regression,72,0,0.046004632337683565,0
+Hungary,Shared 9,Logistic Regression,73,0,0.21370607300651306,0
+Hungary,Shared 9,Logistic Regression,74,0,0.31799427772488625,0
+Hungary,Shared 9,Logistic Regression,75,0,0.2905025368354528,0
+Hungary,Shared 9,Logistic Regression,76,0,0.47488647054714556,0
+Hungary,Shared 9,Logistic Regression,77,0,0.5303628847649037,1
+Hungary,Shared 9,Logistic Regression,78,0,0.42392425619728413,0
+Hungary,Shared 9,Logistic Regression,79,0,0.3096712558189058,0
+Hungary,Shared 9,Logistic Regression,80,0,0.10877126640444253,0
+Hungary,Shared 9,Logistic Regression,81,0,0.24586553017616122,0
+Hungary,Shared 9,Logistic Regression,82,0,0.8142213808350101,1
+Hungary,Shared 9,Logistic Regression,83,0,0.534723820957545,1
+Hungary,Shared 9,Logistic Regression,84,0,0.8710732058263984,1
+Hungary,Shared 9,Logistic Regression,85,0,0.13232897743845376,0
+Hungary,Shared 9,Logistic Regression,86,0,0.10588959853898836,0
+Hungary,Shared 9,Logistic Regression,87,0,0.0898696936587006,0
+Hungary,Shared 9,Logistic Regression,88,0,0.1897923458720633,0
+Hungary,Shared 9,Logistic Regression,89,0,0.8273078990286136,1
+Hungary,Shared 9,Logistic Regression,90,0,0.2171976280622434,0
+Hungary,Shared 9,Logistic Regression,91,0,0.05379996098087249,0
+Hungary,Shared 9,Logistic Regression,92,0,0.0887065670033451,0
+Hungary,Shared 9,Logistic Regression,93,0,0.03726797266804634,0
+Hungary,Shared 9,Logistic Regression,94,0,0.15327022065954735,0
+Hungary,Shared 9,Logistic Regression,95,0,0.3745339298697439,0
+Hungary,Shared 9,Logistic Regression,96,0,0.6015671297128673,1
+Hungary,Shared 9,Logistic Regression,97,0,0.3208394692983022,0
+Hungary,Shared 9,Logistic Regression,98,0,0.15937988509843062,0
+Hungary,Shared 9,Logistic Regression,99,0,0.3669326753615625,0
+Hungary,Shared 9,Logistic Regression,100,0,0.11657462222008153,0
+Hungary,Shared 9,Logistic Regression,101,0,0.026536196371337018,0
+Hungary,Shared 9,Logistic Regression,102,0,0.026536196371337018,0
+Hungary,Shared 9,Logistic Regression,103,0,0.025327562862654453,0
+Hungary,Shared 9,Logistic Regression,104,0,0.05021422069547083,0
+Hungary,Shared 9,Logistic Regression,105,0,0.08185997828559678,0
+Hungary,Shared 9,Logistic Regression,106,0,0.08085304375607687,0
+Hungary,Shared 9,Logistic Regression,107,0,0.7524884733188247,1
+Hungary,Shared 9,Logistic Regression,108,0,0.6475409962016311,1
+Hungary,Shared 9,Logistic Regression,109,0,0.03220784343967091,0
+Hungary,Shared 9,Logistic Regression,110,0,0.7093681333416095,1
+Hungary,Shared 9,Logistic Regression,111,0,0.10663514419703879,0
+Hungary,Shared 9,Logistic Regression,112,0,0.13868151952621713,0
+Hungary,Shared 9,Logistic Regression,113,0,0.5515814106478463,1
+Hungary,Shared 9,Logistic Regression,114,0,0.502974081690394,1
+Hungary,Shared 9,Logistic Regression,115,0,0.7619419351636402,1
+Hungary,Shared 9,Logistic Regression,116,0,0.0389946037593159,0
+Hungary,Shared 9,Logistic Regression,117,0,0.03712882948712047,0
+Hungary,Shared 9,Logistic Regression,118,0,0.1451751630416257,0
+Hungary,Shared 9,Logistic Regression,119,0,0.09461307016645702,0
+Hungary,Shared 9,Logistic Regression,120,0,0.1703769294400324,0
+Hungary,Shared 9,Logistic Regression,121,0,0.18846462949597637,0
+Hungary,Shared 9,Logistic Regression,122,0,0.7146896853456968,1
+Hungary,Shared 9,Logistic Regression,123,0,0.03780926380163421,0
+Hungary,Shared 9,Logistic Regression,124,0,0.06981323166079292,0
+Hungary,Shared 9,Logistic Regression,125,0,0.04409493107499612,0
+Hungary,Shared 9,Logistic Regression,126,0,0.5097431622942981,1
+Hungary,Shared 9,Logistic Regression,127,0,0.3590073061202335,0
+Hungary,Shared 9,Logistic Regression,128,0,0.3049322531544227,0
+Hungary,Shared 9,Logistic Regression,129,0,0.1921192261818584,0
+Hungary,Shared 9,Logistic Regression,130,0,0.15590580152910516,0
+Hungary,Shared 9,Logistic Regression,131,0,0.1564651115367081,0
+Hungary,Shared 9,Logistic Regression,132,0,0.3190245542399196,0
+Hungary,Shared 9,Logistic Regression,133,0,0.0513955931793933,0
+Hungary,Shared 9,Logistic Regression,134,0,0.25344136108062915,0
+Hungary,Shared 9,Logistic Regression,135,0,0.24721505078724798,0
+Hungary,Shared 9,Logistic Regression,136,0,0.13222383161042345,0
+Hungary,Shared 9,Logistic Regression,137,0,0.9790714123764886,1
+Hungary,Shared 9,Logistic Regression,138,0,0.4608070552196244,0
+Hungary,Shared 9,Logistic Regression,139,0,0.52756290731108,1
+Hungary,Shared 9,Logistic Regression,140,0,0.09198156173477605,0
+Hungary,Shared 9,Logistic Regression,141,0,0.05124359966864393,0
+Hungary,Shared 9,Logistic Regression,142,0,0.11615351254449316,0
+Hungary,Shared 9,Logistic Regression,143,0,0.06321790444211514,0
+Hungary,Shared 9,Logistic Regression,144,0,0.12641746224490535,0
+Hungary,Shared 9,Logistic Regression,145,0,0.0995550134180273,0
+Hungary,Shared 9,Logistic Regression,146,0,0.15756845275391654,0
+Hungary,Shared 9,Logistic Regression,147,0,0.3078668001401863,0
+Hungary,Shared 9,Logistic Regression,148,0,0.16760662367086943,0
+Hungary,Shared 9,Logistic Regression,149,0,0.16924116249817187,0
+Hungary,Shared 9,Logistic Regression,150,0,0.37284691670857445,0
+Hungary,Shared 9,Logistic Regression,151,0,0.588625757688856,1
+Hungary,Shared 9,Logistic Regression,152,0,0.24137197390002296,0
+Hungary,Shared 9,Logistic Regression,153,0,0.15545413818973824,0
+Hungary,Shared 9,Logistic Regression,154,0,0.32050103174686173,0
+Hungary,Shared 9,Logistic Regression,155,0,0.9058167085156406,1
+Hungary,Shared 9,Logistic Regression,156,0,0.06248089339915806,0
+Hungary,Shared 9,Logistic Regression,157,0,0.05635674745366488,0
+Hungary,Shared 9,Logistic Regression,158,0,0.13680941529458082,0
+Hungary,Shared 9,Logistic Regression,159,0,0.2515389246309976,0
+Hungary,Shared 9,Logistic Regression,160,0,0.2070241742338017,0
+Hungary,Shared 9,Logistic Regression,161,0,0.30977786368660193,0
+Hungary,Shared 9,Logistic Regression,162,0,0.10848728714246629,0
+Hungary,Shared 9,Logistic Regression,163,0,0.23365227485980855,0
+Hungary,Shared 9,Logistic Regression,164,0,0.5753340982545724,1
+Hungary,Shared 9,Logistic Regression,165,0,0.8988121154557944,1
+Hungary,Shared 9,Logistic Regression,166,0,0.03148403301070686,0
+Hungary,Shared 9,Logistic Regression,167,0,0.4109855607846448,0
+Hungary,Shared 9,Logistic Regression,168,0,0.30085917185010425,0
+Hungary,Shared 9,Logistic Regression,169,0,0.581951448209305,1
+Hungary,Shared 9,Logistic Regression,170,0,0.3774621531164313,0
+Hungary,Shared 9,Logistic Regression,171,0,0.21353466569813143,0
+Hungary,Shared 9,Logistic Regression,172,0,0.8691699426221153,1
+Hungary,Shared 9,Logistic Regression,173,0,0.31394555656750633,0
+Hungary,Shared 9,Logistic Regression,174,0,0.21573209828987558,0
+Hungary,Shared 9,Logistic Regression,175,0,0.4363678603657569,0
+Hungary,Shared 9,Logistic Regression,176,0,0.1191198904454824,0
+Hungary,Shared 9,Logistic Regression,177,0,0.7912744587694912,1
+Hungary,Shared 9,Logistic Regression,178,0,0.13644911970145274,0
+Hungary,Shared 9,Logistic Regression,179,0,0.2981760175857667,0
+Hungary,Shared 9,Logistic Regression,180,0,0.6829331449444856,1
+Hungary,Shared 9,Logistic Regression,181,0,0.5558528151709757,1
+Hungary,Shared 9,Logistic Regression,182,0,0.6402873889437315,1
+Hungary,Shared 9,Logistic Regression,183,0,0.2701930526843501,0
+Hungary,Shared 9,Logistic Regression,184,0,0.7690075907655277,1
+Hungary,Shared 9,Logistic Regression,185,0,0.9029706908571705,1
+Hungary,Shared 9,Logistic Regression,186,0,0.09289839067695786,0
+Hungary,Shared 9,Logistic Regression,187,0,0.4276790680755938,0
+Hungary,Shared 9,Logistic Regression,188,1,0.7626705474694792,1
+Hungary,Shared 9,Logistic Regression,189,1,0.2532698096920368,0
+Hungary,Shared 9,Logistic Regression,190,1,0.03844808642496734,0
+Hungary,Shared 9,Logistic Regression,191,1,0.15132387572683312,0
+Hungary,Shared 9,Logistic Regression,192,1,0.47407339812508414,0
+Hungary,Shared 9,Logistic Regression,193,1,0.8665479436168858,1
+Hungary,Shared 9,Logistic Regression,194,1,0.2414981846585279,0
+Hungary,Shared 9,Logistic Regression,195,1,0.33291385063738527,0
+Hungary,Shared 9,Logistic Regression,196,1,0.7769862002889656,1
+Hungary,Shared 9,Logistic Regression,197,1,0.8739793544355399,1
+Hungary,Shared 9,Logistic Regression,198,1,0.31797316095036726,0
+Hungary,Shared 9,Logistic Regression,199,1,0.7800564047991743,1
+Hungary,Shared 9,Logistic Regression,200,1,0.9335495284895415,1
+Hungary,Shared 9,Logistic Regression,201,1,0.5367384192542862,1
+Hungary,Shared 9,Logistic Regression,202,1,0.5226004971999696,1
+Hungary,Shared 9,Logistic Regression,203,1,0.864357626729541,1
+Hungary,Shared 9,Logistic Regression,204,1,0.38650750412533147,0
+Hungary,Shared 9,Logistic Regression,205,1,0.955741686888002,1
+Hungary,Shared 9,Logistic Regression,206,1,0.6482377575927162,1
+Hungary,Shared 9,Logistic Regression,207,1,0.8752980959873473,1
+Hungary,Shared 9,Logistic Regression,208,1,0.9531000651798132,1
+Hungary,Shared 9,Logistic Regression,209,1,0.05928984634927071,0
+Hungary,Shared 9,Logistic Regression,210,1,0.07210878830583015,0
+Hungary,Shared 9,Logistic Regression,211,1,0.343149204453664,0
+Hungary,Shared 9,Logistic Regression,212,1,0.10878593668119976,0
+Hungary,Shared 9,Logistic Regression,213,1,0.5843532031033472,1
+Hungary,Shared 9,Logistic Regression,214,1,0.6228116285879757,1
+Hungary,Shared 9,Logistic Regression,215,1,0.9335408037001993,1
+Hungary,Shared 9,Logistic Regression,216,1,0.5306714093247992,1
+Hungary,Shared 9,Logistic Regression,217,1,0.861271594330211,1
+Hungary,Shared 9,Logistic Regression,218,1,0.9586532398045036,1
+Hungary,Shared 9,Logistic Regression,219,1,0.6863628363207505,1
+Hungary,Shared 9,Logistic Regression,220,1,0.22684264652966699,0
+Hungary,Shared 9,Logistic Regression,221,1,0.8074774012754541,1
+Hungary,Shared 9,Logistic Regression,222,1,0.7234459761801143,1
+Hungary,Shared 9,Logistic Regression,223,1,0.7902603671856231,1
+Hungary,Shared 9,Logistic Regression,224,1,0.9800427170675684,1
+Hungary,Shared 9,Logistic Regression,225,1,0.7671934284447787,1
+Hungary,Shared 9,Logistic Regression,226,1,0.685678451870729,1
+Hungary,Shared 9,Logistic Regression,227,1,0.40773704778473785,0
+Hungary,Shared 9,Logistic Regression,228,1,0.70696291150399,1
+Hungary,Shared 9,Logistic Regression,229,1,0.13540064251365547,0
+Hungary,Shared 9,Logistic Regression,230,1,0.8731021742901903,1
+Hungary,Shared 9,Logistic Regression,231,1,0.7790897752592567,1
+Hungary,Shared 9,Logistic Regression,232,1,0.6738554805723413,1
+Hungary,Shared 9,Logistic Regression,233,1,0.9057090335061633,1
+Hungary,Shared 9,Logistic Regression,234,1,0.9810141489882361,1
+Hungary,Shared 9,Logistic Regression,235,1,0.9792311974791474,1
+Hungary,Shared 9,Logistic Regression,236,1,0.9839429505735825,1
+Hungary,Shared 9,Logistic Regression,237,1,0.931743161849495,1
+Hungary,Shared 9,Logistic Regression,238,1,0.4049501645638546,0
+Hungary,Shared 9,Logistic Regression,239,1,0.9479935893895984,1
+Hungary,Shared 9,Logistic Regression,240,1,0.8094201883909237,1
+Hungary,Shared 9,Logistic Regression,241,1,0.43762809750010256,0
+Hungary,Shared 9,Logistic Regression,242,1,0.9437120415646642,1
+Hungary,Shared 9,Logistic Regression,243,1,0.9741157749312358,1
+Hungary,Shared 9,Logistic Regression,244,1,0.847869920647787,1
+Hungary,Shared 9,Logistic Regression,245,1,0.9595989971696425,1
+Hungary,Shared 9,Logistic Regression,246,1,0.9279925305944423,1
+Hungary,Shared 9,Logistic Regression,247,1,0.9047825228913544,1
+Hungary,Shared 9,Logistic Regression,248,1,0.9887870581962397,1
+Hungary,Shared 9,Logistic Regression,249,1,0.5927646125525302,1
+Hungary,Shared 9,Logistic Regression,250,1,0.9215295571861584,1
+Hungary,Shared 9,Logistic Regression,251,1,0.8226139236735635,1
+Hungary,Shared 9,Logistic Regression,252,1,0.8106149121120115,1
+Hungary,Shared 9,Logistic Regression,253,1,0.8312672984221937,1
+Hungary,Shared 9,Logistic Regression,254,1,0.9623015283964549,1
+Hungary,Shared 9,Logistic Regression,255,1,0.2504075530216676,0
+Hungary,Shared 9,Logistic Regression,256,1,0.020751245782953977,0
+Hungary,Shared 9,Logistic Regression,257,1,0.7291426116932258,1
+Hungary,Shared 9,Logistic Regression,258,1,0.9224605474893701,1
+Hungary,Shared 9,Logistic Regression,259,1,0.8441215309387581,1
+Hungary,Shared 9,Logistic Regression,260,1,0.30384762783719044,0
+Hungary,Shared 9,Logistic Regression,261,1,0.9581419811220797,1
+Hungary,Shared 9,Logistic Regression,262,1,0.9296325548263543,1
+Hungary,Shared 9,Logistic Regression,263,1,0.9708649901926967,1
+Hungary,Shared 9,Logistic Regression,264,1,0.9965566968865858,1
+Hungary,Shared 9,Logistic Regression,265,1,0.5483570589980494,1
+Hungary,Shared 9,Logistic Regression,266,1,0.9766552684834948,1
+Hungary,Shared 9,Logistic Regression,267,1,0.8928164958226829,1
+Hungary,Shared 9,Logistic Regression,268,1,0.24290594526647552,0
+Hungary,Shared 9,Logistic Regression,269,1,0.8234126157705125,1
+Hungary,Shared 9,Logistic Regression,270,1,0.9736928710898918,1
+Hungary,Shared 9,Logistic Regression,271,1,0.09339536595206475,0
+Hungary,Shared 9,Logistic Regression,272,1,0.9514127645952596,1
+Hungary,Shared 9,Logistic Regression,273,1,0.9873500167217902,1
+Hungary,Shared 9,Logistic Regression,274,1,0.8801314654092044,1
+Hungary,Shared 9,Logistic Regression,275,1,0.6833502058876292,1
+Hungary,Shared 9,Logistic Regression,276,1,0.9088026368682373,1
+Hungary,Shared 9,Logistic Regression,277,1,0.9802793877768032,1
+Hungary,Shared 9,Logistic Regression,278,1,0.958871480438847,1
+Hungary,Shared 9,Logistic Regression,279,1,0.9683727759540014,1
+Hungary,Shared 9,Logistic Regression,280,1,0.9273864576485029,1
+Hungary,Shared 9,Logistic Regression,281,1,0.8057403980425621,1
+Hungary,Shared 9,Logistic Regression,282,1,0.7662809976563877,1
+Hungary,Shared 9,Logistic Regression,283,1,0.9663107875694956,1
+Hungary,Shared 9,Logistic Regression,284,1,0.8596246192739802,1
+Hungary,Shared 9,Logistic Regression,285,1,0.8924526959900262,1
+Hungary,Shared 9,Logistic Regression,286,1,0.9889775605730099,1
+Hungary,Shared 9,Logistic Regression,287,1,0.9777960859695564,1
+Hungary,Shared 9,Logistic Regression,288,1,0.9343811431247199,1
+Hungary,Shared 9,Logistic Regression,289,1,0.9892129311741812,1
+Hungary,Shared 9,Logistic Regression,290,1,0.28877830301224044,0
+Hungary,Shared 9,Logistic Regression,291,1,0.9724044548518781,1
+Hungary,Shared 9,Logistic Regression,292,1,0.7119277460751774,1
+Hungary,Shared 9,Logistic Regression,293,1,0.9497171660881167,1
+Switzerland,Shared 9,Logistic Regression,0,1,0.04768643153173727,0
+Switzerland,Shared 9,Logistic Regression,1,1,0.16625789198674346,0
+Switzerland,Shared 9,Logistic Regression,2,1,0.577361956787378,1
+Switzerland,Shared 9,Logistic Regression,3,1,0.563072317784505,1
+Switzerland,Shared 9,Logistic Regression,4,1,0.121536677364077,0
+Switzerland,Shared 9,Logistic Regression,5,1,0.032174766562367105,0
+Switzerland,Shared 9,Logistic Regression,6,0,0.006838123881845765,0
+Switzerland,Shared 9,Logistic Regression,7,1,0.10639347409586507,0
+Switzerland,Shared 9,Logistic Regression,8,1,0.22435569579444,0
+Switzerland,Shared 9,Logistic Regression,9,1,0.7168881429616084,1
+Switzerland,Shared 9,Logistic Regression,10,1,0.19986004910810792,0
+Switzerland,Shared 9,Logistic Regression,11,1,0.2775934250029086,0
+Switzerland,Shared 9,Logistic Regression,12,1,0.20920121391837596,0
+Switzerland,Shared 9,Logistic Regression,13,1,0.7164593544088957,1
+Switzerland,Shared 9,Logistic Regression,14,1,0.47299211770845284,0
+Switzerland,Shared 9,Logistic Regression,15,1,0.6519687906549329,1
+Switzerland,Shared 9,Logistic Regression,16,1,0.6285905619591201,1
+Switzerland,Shared 9,Logistic Regression,17,0,0.0435727607994057,0
+Switzerland,Shared 9,Logistic Regression,18,1,0.07290069244544606,0
+Switzerland,Shared 9,Logistic Regression,19,1,0.7559901363583389,1
+Switzerland,Shared 9,Logistic Regression,20,1,0.13743566742292532,0
+Switzerland,Shared 9,Logistic Regression,21,1,0.3902765520123497,0
+Switzerland,Shared 9,Logistic Regression,22,1,0.5459529971171881,1
+Switzerland,Shared 9,Logistic Regression,23,1,0.6639786650532503,1
+Switzerland,Shared 9,Logistic Regression,24,1,0.3015689914028558,0
+Switzerland,Shared 9,Logistic Regression,25,1,0.21835733891188866,0
+Switzerland,Shared 9,Logistic Regression,26,1,0.6048335929004383,1
+Switzerland,Shared 9,Logistic Regression,27,1,0.41594870339851375,0
+Switzerland,Shared 9,Logistic Regression,28,1,0.641993792638235,1
+Switzerland,Shared 9,Logistic Regression,29,1,0.3457167284749813,0
+Switzerland,Shared 9,Logistic Regression,30,1,0.4970459995460018,0
+Switzerland,Shared 9,Logistic Regression,31,1,0.4665938867644007,0
+Switzerland,Shared 9,Logistic Regression,32,1,0.12326906376624808,0
+Switzerland,Shared 9,Logistic Regression,33,1,0.2594254654394743,0
+Switzerland,Shared 9,Logistic Regression,34,1,0.7724572997945096,1
+Switzerland,Shared 9,Logistic Regression,35,1,0.578311580027679,1
+Switzerland,Shared 9,Logistic Regression,36,1,0.41834117080027716,0
+Switzerland,Shared 9,Logistic Regression,37,1,0.8222614326282431,1
+Switzerland,Shared 9,Logistic Regression,38,1,0.8223101339631002,1
+Switzerland,Shared 9,Logistic Regression,39,1,0.7731881546024315,1
+Switzerland,Shared 9,Logistic Regression,40,1,0.21693923708218554,0
+Switzerland,Shared 9,Logistic Regression,41,0,0.27621036593073733,0
+Switzerland,Shared 9,Logistic Regression,42,1,0.08297306105127267,0
+Switzerland,Shared 9,Logistic Regression,43,1,0.36366356178699866,0
+Switzerland,Shared 9,Logistic Regression,44,1,0.3847159287488296,0
+Switzerland,Shared 9,Logistic Regression,45,1,0.6326242340637386,1
+Switzerland,Shared 9,Logistic Regression,46,1,0.7475543106913853,1
+Switzerland,Shared 9,Logistic Regression,47,0,0.5900663518376456,1
+Switzerland,Shared 9,Logistic Regression,48,1,0.21878148537022282,0
+Switzerland,Shared 9,Logistic Regression,49,1,0.9267480077591608,1
+Switzerland,Shared 9,Logistic Regression,50,1,0.6769775429529258,1
+Switzerland,Shared 9,Logistic Regression,51,0,0.14441115938607785,0
+Switzerland,Shared 9,Logistic Regression,52,1,0.21918856425521707,0
+Switzerland,Shared 9,Logistic Regression,53,1,0.6746735352779231,1
+Switzerland,Shared 9,Logistic Regression,54,1,0.6818970828737845,1
+Switzerland,Shared 9,Logistic Regression,55,0,0.1574358918619537,0
+Switzerland,Shared 9,Logistic Regression,56,1,0.053929636053171005,0
+Switzerland,Shared 9,Logistic Regression,57,1,0.29934370429639134,0
+Switzerland,Shared 9,Logistic Regression,58,1,0.524078222822679,1
+Switzerland,Shared 9,Logistic Regression,59,1,0.6174075333654159,1
+Switzerland,Shared 9,Logistic Regression,60,1,0.3198366176476357,0
+Switzerland,Shared 9,Logistic Regression,61,1,0.8052114363583298,1
+Switzerland,Shared 9,Logistic Regression,62,1,0.8498876861422442,1
+Switzerland,Shared 9,Logistic Regression,63,1,0.0516083855884447,0
+Switzerland,Shared 9,Logistic Regression,64,1,0.7505868760895852,1
+Switzerland,Shared 9,Logistic Regression,65,1,0.8701181002486276,1
+Switzerland,Shared 9,Logistic Regression,66,1,0.7556100292806487,1
+Switzerland,Shared 9,Logistic Regression,67,1,0.9393685249816732,1
+Switzerland,Shared 9,Logistic Regression,68,1,0.14032970659111332,0
+Switzerland,Shared 9,Logistic Regression,69,1,0.3634294441454332,0
+Switzerland,Shared 9,Logistic Regression,70,1,0.8725289110672046,1
+Switzerland,Shared 9,Logistic Regression,71,1,0.861208324117558,1
+Switzerland,Shared 9,Logistic Regression,72,1,0.1474774988255806,0
+Switzerland,Shared 9,Logistic Regression,73,1,0.5259911380686745,1
+Switzerland,Shared 9,Logistic Regression,74,1,0.44282015424481475,0
+Switzerland,Shared 9,Logistic Regression,75,1,0.7391604240471549,1
+Switzerland,Shared 9,Logistic Regression,76,1,0.795480562202621,1
+Switzerland,Shared 9,Logistic Regression,77,1,0.2199558588451218,0
+Switzerland,Shared 9,Logistic Regression,78,1,0.5126641953520858,1
+Switzerland,Shared 9,Logistic Regression,79,1,0.7892675532996243,1
+Switzerland,Shared 9,Logistic Regression,80,1,0.9081519230343926,1
+Switzerland,Shared 9,Logistic Regression,81,1,0.8964032272574562,1
+Switzerland,Shared 9,Logistic Regression,82,1,0.47023787015108776,0
+Switzerland,Shared 9,Logistic Regression,83,1,0.6582289025767767,1
+Switzerland,Shared 9,Logistic Regression,84,1,0.7935661017742907,1
+Switzerland,Shared 9,Logistic Regression,85,1,0.6383961327720624,1
+Switzerland,Shared 9,Logistic Regression,86,1,0.7009942093091414,1
+Switzerland,Shared 9,Logistic Regression,87,1,0.5918668911206021,1
+Switzerland,Shared 9,Logistic Regression,88,1,0.9183658161617722,1
+Switzerland,Shared 9,Logistic Regression,89,1,0.7778073814735824,1
+Switzerland,Shared 9,Logistic Regression,90,1,0.9015371455316119,1
+Switzerland,Shared 9,Logistic Regression,91,1,0.6640214112027059,1
+Switzerland,Shared 9,Logistic Regression,92,1,0.01638629297122206,0
+Switzerland,Shared 9,Logistic Regression,93,1,0.5293248969398946,1
+Switzerland,Shared 9,Logistic Regression,94,1,0.06418632511101942,0
+Switzerland,Shared 9,Logistic Regression,95,1,0.5986906408364522,1
+Switzerland,Shared 9,Logistic Regression,96,1,0.8488564024602963,1
+Switzerland,Shared 9,Logistic Regression,97,1,0.7645141055219533,1
+Switzerland,Shared 9,Logistic Regression,98,1,0.9393318213244255,1
+Switzerland,Shared 9,Logistic Regression,99,1,0.29162069883614555,0
+Switzerland,Shared 9,Logistic Regression,100,1,0.7343091402592087,1
+Switzerland,Shared 9,Logistic Regression,101,1,0.9518736791615894,1
+Switzerland,Shared 9,Logistic Regression,102,1,0.8838156298835397,1
+Switzerland,Shared 9,Logistic Regression,103,1,0.8828436408914618,1
+Switzerland,Shared 9,Logistic Regression,104,1,0.5726964264733037,1
+Switzerland,Shared 9,Logistic Regression,105,1,0.10230141709849216,0
+Switzerland,Shared 9,Logistic Regression,106,1,0.780627910570796,1
+Switzerland,Shared 9,Logistic Regression,107,1,0.7418319802668137,1
+Switzerland,Shared 9,Logistic Regression,108,1,0.9031910240065583,1
+Switzerland,Shared 9,Logistic Regression,109,0,0.5394104099653385,1
+Switzerland,Shared 9,Logistic Regression,110,1,0.764867274437551,1
+Switzerland,Shared 9,Logistic Regression,111,1,0.3637876841100104,0
+Switzerland,Shared 9,Logistic Regression,112,1,0.9260837282745574,1
+Switzerland,Shared 9,Logistic Regression,113,1,0.18731115793270442,0
+Switzerland,Shared 9,Logistic Regression,114,1,0.7530260369376744,1
+Switzerland,Shared 9,Logistic Regression,115,1,0.7270691122301584,1
+Switzerland,Shared 9,Logistic Regression,116,1,0.46543654052391514,0
+Switzerland,Shared 9,Logistic Regression,117,1,0.5126212133613995,1
+Switzerland,Shared 9,Logistic Regression,118,1,0.8166312318338784,1
+Switzerland,Shared 9,Logistic Regression,119,1,0.7851851514745787,1
+Switzerland,Shared 9,Logistic Regression,120,0,0.5708352335586173,1
+Switzerland,Shared 9,Logistic Regression,121,1,0.071557545978231,0
+Switzerland,Shared 9,Logistic Regression,122,1,0.5018677676076634,1
+VA Long Beach,Shared 9,Logistic Regression,0,1,0.9866885842698442,1
+VA Long Beach,Shared 9,Logistic Regression,1,0,0.642645840820116,1
+VA Long Beach,Shared 9,Logistic Regression,2,1,0.9119313800606755,1
+VA Long Beach,Shared 9,Logistic Regression,3,1,0.9453540440255028,1
+VA Long Beach,Shared 9,Logistic Regression,4,0,0.7689338175821813,1
+VA Long Beach,Shared 9,Logistic Regression,5,0,0.11783253985824235,0
+VA Long Beach,Shared 9,Logistic Regression,6,1,0.936956696674897,1
+VA Long Beach,Shared 9,Logistic Regression,7,0,0.5806933292156248,1
+VA Long Beach,Shared 9,Logistic Regression,8,1,0.3403102789481406,0
+VA Long Beach,Shared 9,Logistic Regression,9,1,0.4638203628644704,0
+VA Long Beach,Shared 9,Logistic Regression,10,0,0.2436715320626388,0
+VA Long Beach,Shared 9,Logistic Regression,11,1,0.8460841353992617,1
+VA Long Beach,Shared 9,Logistic Regression,12,1,0.6433353856938134,1
+VA Long Beach,Shared 9,Logistic Regression,13,1,0.1425398056571642,0
+VA Long Beach,Shared 9,Logistic Regression,14,1,0.677345772086807,1
+VA Long Beach,Shared 9,Logistic Regression,15,0,0.858984466855347,1
+VA Long Beach,Shared 9,Logistic Regression,16,1,0.988479587746633,1
+VA Long Beach,Shared 9,Logistic Regression,17,1,0.8938646606838092,1
+VA Long Beach,Shared 9,Logistic Regression,18,0,0.7457377371933777,1
+VA Long Beach,Shared 9,Logistic Regression,19,0,0.7810084366720497,1
+VA Long Beach,Shared 9,Logistic Regression,20,1,0.5239609375915312,1
+VA Long Beach,Shared 9,Logistic Regression,21,1,0.8376098506463061,1
+VA Long Beach,Shared 9,Logistic Regression,22,1,0.3394875692525441,0
+VA Long Beach,Shared 9,Logistic Regression,23,0,0.12232050192226432,0
+VA Long Beach,Shared 9,Logistic Regression,24,1,0.1970150320232107,0
+VA Long Beach,Shared 9,Logistic Regression,25,1,0.6769115345370346,1
+VA Long Beach,Shared 9,Logistic Regression,26,1,0.42162417715753653,0
+VA Long Beach,Shared 9,Logistic Regression,27,1,0.8235896155325265,1
+VA Long Beach,Shared 9,Logistic Regression,28,1,0.8449525101694378,1
+VA Long Beach,Shared 9,Logistic Regression,29,1,0.2633084249065194,0
+VA Long Beach,Shared 9,Logistic Regression,30,1,0.43659107943873654,0
+VA Long Beach,Shared 9,Logistic Regression,31,1,0.9665231298841261,1
+VA Long Beach,Shared 9,Logistic Regression,32,1,0.9569265963082754,1
+VA Long Beach,Shared 9,Logistic Regression,33,1,0.017057035401041136,0
+VA Long Beach,Shared 9,Logistic Regression,34,1,0.48417321394408475,0
+VA Long Beach,Shared 9,Logistic Regression,35,1,0.8522726643809062,1
+VA Long Beach,Shared 9,Logistic Regression,36,1,0.7538612022731656,1
+VA Long Beach,Shared 9,Logistic Regression,37,0,0.7919119510790374,1
+VA Long Beach,Shared 9,Logistic Regression,38,1,0.6030535021685961,1
+VA Long Beach,Shared 9,Logistic Regression,39,0,0.871047353511574,1
+VA Long Beach,Shared 9,Logistic Regression,40,1,0.38935241526469183,0
+VA Long Beach,Shared 9,Logistic Regression,41,1,0.15276920433233143,0
+VA Long Beach,Shared 9,Logistic Regression,42,1,0.8698299903386923,1
+VA Long Beach,Shared 9,Logistic Regression,43,0,0.3903191762490809,0
+VA Long Beach,Shared 9,Logistic Regression,44,1,0.7389248746869277,1
+VA Long Beach,Shared 9,Logistic Regression,45,1,0.8268274094018707,1
+VA Long Beach,Shared 9,Logistic Regression,46,1,0.9111346290125769,1
+VA Long Beach,Shared 9,Logistic Regression,47,0,0.48097711928286124,0
+VA Long Beach,Shared 9,Logistic Regression,48,1,0.4462034221931421,0
+VA Long Beach,Shared 9,Logistic Regression,49,0,0.10423172268178406,0
+VA Long Beach,Shared 9,Logistic Regression,50,1,0.5588551032489684,1
+VA Long Beach,Shared 9,Logistic Regression,51,0,0.032042596817459926,0
+VA Long Beach,Shared 9,Logistic Regression,52,1,0.9702080103172182,1
+VA Long Beach,Shared 9,Logistic Regression,53,0,0.38476297489568784,0
+VA Long Beach,Shared 9,Logistic Regression,54,1,0.4890178629361273,0
+VA Long Beach,Shared 9,Logistic Regression,55,1,0.9227698268541535,1
+VA Long Beach,Shared 9,Logistic Regression,56,1,0.8286762287033206,1
+VA Long Beach,Shared 9,Logistic Regression,57,1,0.3693781167199285,0
+VA Long Beach,Shared 9,Logistic Regression,58,0,0.1409814640322661,0
+VA Long Beach,Shared 9,Logistic Regression,59,1,0.8466503348565128,1
+VA Long Beach,Shared 9,Logistic Regression,60,0,0.6776066798055632,1
+VA Long Beach,Shared 9,Logistic Regression,61,1,0.8562837330904781,1
+VA Long Beach,Shared 9,Logistic Regression,62,1,0.941662263195535,1
+VA Long Beach,Shared 9,Logistic Regression,63,1,0.7673216373882179,1
+VA Long Beach,Shared 9,Logistic Regression,64,1,0.6296918708359472,1
+VA Long Beach,Shared 9,Logistic Regression,65,1,0.569924734343561,1
+VA Long Beach,Shared 9,Logistic Regression,66,1,0.6988689184571865,1
+VA Long Beach,Shared 9,Logistic Regression,67,1,0.8829261191558413,1
+VA Long Beach,Shared 9,Logistic Regression,68,1,0.4148908057520384,0
+VA Long Beach,Shared 9,Logistic Regression,69,1,0.3758865347633517,0
+VA Long Beach,Shared 9,Logistic Regression,70,0,0.1625478885703154,0
+VA Long Beach,Shared 9,Logistic Regression,71,1,0.9310962732592463,1
+VA Long Beach,Shared 9,Logistic Regression,72,0,0.2336909618950358,0
+VA Long Beach,Shared 9,Logistic Regression,73,1,0.9482592421799665,1
+VA Long Beach,Shared 9,Logistic Regression,74,1,0.696741260129247,1
+VA Long Beach,Shared 9,Logistic Regression,75,1,0.9072089817754498,1
+VA Long Beach,Shared 9,Logistic Regression,76,1,0.3171155643914412,0
+VA Long Beach,Shared 9,Logistic Regression,77,1,0.28322661098613544,0
+VA Long Beach,Shared 9,Logistic Regression,78,1,0.9707993442187445,1
+VA Long Beach,Shared 9,Logistic Regression,79,1,0.6439657604874797,1
+VA Long Beach,Shared 9,Logistic Regression,80,0,0.9755767606505211,1
+VA Long Beach,Shared 9,Logistic Regression,81,1,0.9575739379645488,1
+VA Long Beach,Shared 9,Logistic Regression,82,1,0.9512524049354546,1
+VA Long Beach,Shared 9,Logistic Regression,83,1,0.9160493091207691,1
+VA Long Beach,Shared 9,Logistic Regression,84,1,0.979749393885935,1
+VA Long Beach,Shared 9,Logistic Regression,85,1,0.9433596554986051,1
+VA Long Beach,Shared 9,Logistic Regression,86,1,0.9486045519931361,1
+VA Long Beach,Shared 9,Logistic Regression,87,0,0.6671647207103434,1
+VA Long Beach,Shared 9,Logistic Regression,88,1,0.9826796963649397,1
+VA Long Beach,Shared 9,Logistic Regression,89,1,0.27826337223038994,0
+VA Long Beach,Shared 9,Logistic Regression,90,1,0.9823154899696719,1
+VA Long Beach,Shared 9,Logistic Regression,91,0,0.49179631439855426,0
+VA Long Beach,Shared 9,Logistic Regression,92,1,0.510631508454535,1
+VA Long Beach,Shared 9,Logistic Regression,93,1,0.643245580807327,1
+VA Long Beach,Shared 9,Logistic Regression,94,0,0.6042704359477525,1
+VA Long Beach,Shared 9,Logistic Regression,95,1,0.9900526148350235,1
+VA Long Beach,Shared 9,Logistic Regression,96,0,0.14998351382001016,0
+VA Long Beach,Shared 9,Logistic Regression,97,1,0.4009153016301195,0
+VA Long Beach,Shared 9,Logistic Regression,98,1,0.418188805655591,0
+VA Long Beach,Shared 9,Logistic Regression,99,0,0.33663267265801594,0
+VA Long Beach,Shared 9,Logistic Regression,100,1,0.28769366329224866,0
+VA Long Beach,Shared 9,Logistic Regression,101,1,0.9508033042771803,1
+VA Long Beach,Shared 9,Logistic Regression,102,1,0.3154783048896077,0
+VA Long Beach,Shared 9,Logistic Regression,103,1,0.9125392345862227,1
+VA Long Beach,Shared 9,Logistic Regression,104,0,0.7931505250430135,1
+VA Long Beach,Shared 9,Logistic Regression,105,1,0.9840628289094495,1
+VA Long Beach,Shared 9,Logistic Regression,106,1,0.9591873636581579,1
+VA Long Beach,Shared 9,Logistic Regression,107,1,0.9010288888893903,1
+VA Long Beach,Shared 9,Logistic Regression,108,0,0.5919607502511328,1
+VA Long Beach,Shared 9,Logistic Regression,109,0,0.18098679674402893,0
+VA Long Beach,Shared 9,Logistic Regression,110,1,0.8095040044469173,1
+VA Long Beach,Shared 9,Logistic Regression,111,0,0.36204540101211957,0
+VA Long Beach,Shared 9,Logistic Regression,112,1,0.13621765031130578,0
+VA Long Beach,Shared 9,Logistic Regression,113,1,0.6767747945926252,1
+VA Long Beach,Shared 9,Logistic Regression,114,1,0.5798378865754356,1
+VA Long Beach,Shared 9,Logistic Regression,115,1,0.7878775565011057,1
+VA Long Beach,Shared 9,Logistic Regression,116,1,0.7450108083472317,1
+VA Long Beach,Shared 9,Logistic Regression,117,1,0.9247164193219851,1
+VA Long Beach,Shared 9,Logistic Regression,118,1,0.9339754197581813,1
+VA Long Beach,Shared 9,Logistic Regression,119,1,0.46835090799756723,0
+VA Long Beach,Shared 9,Logistic Regression,120,1,0.1298563658539635,0
+VA Long Beach,Shared 9,Logistic Regression,121,1,0.9924572207066825,1
+VA Long Beach,Shared 9,Logistic Regression,122,1,0.9409712631887365,1
+VA Long Beach,Shared 9,Logistic Regression,123,0,0.7685748486313054,1
+VA Long Beach,Shared 9,Logistic Regression,124,1,0.2702770880912869,0
+VA Long Beach,Shared 9,Logistic Regression,125,1,0.8296398800737393,1
+VA Long Beach,Shared 9,Logistic Regression,126,1,0.8100641081297701,1
+VA Long Beach,Shared 9,Logistic Regression,127,1,0.9856047153171215,1
+VA Long Beach,Shared 9,Logistic Regression,128,0,0.2776562321242847,0
+VA Long Beach,Shared 9,Logistic Regression,129,0,0.6973701293671365,1
+VA Long Beach,Shared 9,Logistic Regression,130,1,0.13189524370400513,0
+VA Long Beach,Shared 9,Logistic Regression,131,1,0.6652875636587233,1
+VA Long Beach,Shared 9,Logistic Regression,132,1,0.7845167376150372,1
+VA Long Beach,Shared 9,Logistic Regression,133,0,0.24415259628450003,0
+VA Long Beach,Shared 9,Logistic Regression,134,1,0.9804177928577119,1
+VA Long Beach,Shared 9,Logistic Regression,135,0,0.5210459211869006,1
+VA Long Beach,Shared 9,Logistic Regression,136,1,0.25980649572324005,0
+VA Long Beach,Shared 9,Logistic Regression,137,1,0.23781480631169047,0
+VA Long Beach,Shared 9,Logistic Regression,138,0,0.2554870710306535,0
+VA Long Beach,Shared 9,Logistic Regression,139,1,0.590115298823591,1
+VA Long Beach,Shared 9,Logistic Regression,140,0,0.9846158373014997,1
+VA Long Beach,Shared 9,Logistic Regression,141,1,0.25019076387707023,0
+VA Long Beach,Shared 9,Logistic Regression,142,1,0.27890118530104313,0
+VA Long Beach,Shared 9,Logistic Regression,143,1,0.9920942918752765,1
+VA Long Beach,Shared 9,Logistic Regression,144,0,0.23855668972280394,0
+VA Long Beach,Shared 9,Logistic Regression,145,0,0.30020846308801064,0
+VA Long Beach,Shared 9,Logistic Regression,146,0,0.9140112448157842,1
+VA Long Beach,Shared 9,Logistic Regression,147,1,0.6624810736309596,1
+VA Long Beach,Shared 9,Logistic Regression,148,1,0.926955710845916,1
+VA Long Beach,Shared 9,Logistic Regression,149,1,0.7665075819697955,1
+VA Long Beach,Shared 9,Logistic Regression,150,0,0.8807182256419996,1
+VA Long Beach,Shared 9,Logistic Regression,151,1,0.9000836310169593,1
+VA Long Beach,Shared 9,Logistic Regression,152,1,0.9140183081000747,1
+VA Long Beach,Shared 9,Logistic Regression,153,1,0.9749893366105113,1
+VA Long Beach,Shared 9,Logistic Regression,154,1,0.9534350002276574,1
+VA Long Beach,Shared 9,Logistic Regression,155,1,0.6924432490616009,1
+VA Long Beach,Shared 9,Logistic Regression,156,1,0.8901123879237717,1
+VA Long Beach,Shared 9,Logistic Regression,157,1,0.9388092496307692,1
+VA Long Beach,Shared 9,Logistic Regression,158,1,0.7283452773221649,1
+VA Long Beach,Shared 9,Logistic Regression,159,1,0.6746933281537288,1
+VA Long Beach,Shared 9,Logistic Regression,160,1,0.9716874015861349,1
+VA Long Beach,Shared 9,Logistic Regression,161,1,0.7926861120484384,1
+VA Long Beach,Shared 9,Logistic Regression,162,1,0.9815710806596754,1
+VA Long Beach,Shared 9,Logistic Regression,163,1,0.7922041082176302,1
+VA Long Beach,Shared 9,Logistic Regression,164,1,0.6995763666232471,1
+VA Long Beach,Shared 9,Logistic Regression,165,1,0.8269161915412714,1
+VA Long Beach,Shared 9,Logistic Regression,166,1,0.9439489690871188,1
+VA Long Beach,Shared 9,Logistic Regression,167,0,0.38589715307832834,0
+VA Long Beach,Shared 9,Logistic Regression,168,1,0.7380601888293884,1
+VA Long Beach,Shared 9,Logistic Regression,169,1,0.7776564353018647,1
+VA Long Beach,Shared 9,Logistic Regression,170,1,0.9308418751754669,1
+VA Long Beach,Shared 9,Logistic Regression,171,0,0.16730063876638976,0
+VA Long Beach,Shared 9,Logistic Regression,172,1,0.9660154532445435,1
+VA Long Beach,Shared 9,Logistic Regression,173,1,0.5340824734961472,1
+VA Long Beach,Shared 9,Logistic Regression,174,0,0.32327670635517103,0
+VA Long Beach,Shared 9,Logistic Regression,175,0,0.6918473229887762,1
+VA Long Beach,Shared 9,Logistic Regression,176,1,0.9772132278865266,1
+VA Long Beach,Shared 9,Logistic Regression,177,1,0.7737247224231781,1
+VA Long Beach,Shared 9,Logistic Regression,178,1,0.9653407349187434,1
+VA Long Beach,Shared 9,Logistic Regression,179,1,0.8359459868258541,1
+VA Long Beach,Shared 9,Logistic Regression,180,1,0.8443898411387738,1
+VA Long Beach,Shared 9,Logistic Regression,181,0,0.274697959490661,0
+VA Long Beach,Shared 9,Logistic Regression,182,1,0.9306438626459131,1
+VA Long Beach,Shared 9,Logistic Regression,183,1,0.8915817065347382,1
+VA Long Beach,Shared 9,Logistic Regression,184,0,0.9488088865159096,1
+VA Long Beach,Shared 9,Logistic Regression,185,1,0.2748965063353289,0
+VA Long Beach,Shared 9,Logistic Regression,186,1,0.6520510792378993,1
+VA Long Beach,Shared 9,Logistic Regression,187,1,0.590115298823591,1
+VA Long Beach,Shared 9,Logistic Regression,188,1,0.976964254928379,1
+VA Long Beach,Shared 9,Logistic Regression,189,0,0.34936666316960074,0
+VA Long Beach,Shared 9,Logistic Regression,190,0,0.6245153754230545,1
+VA Long Beach,Shared 9,Logistic Regression,191,1,0.9907466221755873,1
+VA Long Beach,Shared 9,Logistic Regression,192,1,0.9541333240197434,1
+VA Long Beach,Shared 9,Logistic Regression,193,1,0.8449331240980014,1
+VA Long Beach,Shared 9,Logistic Regression,194,1,0.7010941914536701,1
+VA Long Beach,Shared 9,Logistic Regression,195,1,0.2765405890624366,0
+VA Long Beach,Shared 9,Logistic Regression,196,0,0.19163869077748852,0
+VA Long Beach,Shared 9,Logistic Regression,197,1,0.7990430226953565,1
+VA Long Beach,Shared 9,Logistic Regression,198,0,0.8361019058450252,1
+VA Long Beach,Shared 9,Logistic Regression,199,1,0.7693140050979563,1
+Hungary,Shared 9,Random Forest,0,0,0.11238585624333916,0
+Hungary,Shared 9,Random Forest,1,0,0.1422215874788355,0
+Hungary,Shared 9,Random Forest,2,0,0.11633978538041236,0
+Hungary,Shared 9,Random Forest,3,0,0.18903684498091036,0
+Hungary,Shared 9,Random Forest,4,0,0.11098204334547082,0
+Hungary,Shared 9,Random Forest,5,0,0.05741668821283879,0
+Hungary,Shared 9,Random Forest,6,0,0.14468330035462895,0
+Hungary,Shared 9,Random Forest,7,0,0.14885538854367106,0
+Hungary,Shared 9,Random Forest,8,0,0.10503106756788354,0
+Hungary,Shared 9,Random Forest,9,0,0.06478764087856083,0
+Hungary,Shared 9,Random Forest,10,0,0.12279168255883978,0
+Hungary,Shared 9,Random Forest,11,0,0.173958102077473,0
+Hungary,Shared 9,Random Forest,12,0,0.14226814476719743,0
+Hungary,Shared 9,Random Forest,13,0,0.278649552080725,0
+Hungary,Shared 9,Random Forest,14,0,0.17394154935790218,0
+Hungary,Shared 9,Random Forest,15,0,0.14581590536130581,0
+Hungary,Shared 9,Random Forest,16,0,0.08970742631255436,0
+Hungary,Shared 9,Random Forest,17,0,0.18243590350690958,0
+Hungary,Shared 9,Random Forest,18,0,0.07386474339355437,0
+Hungary,Shared 9,Random Forest,19,0,0.10734914171702588,0
+Hungary,Shared 9,Random Forest,20,0,0.19850138727786804,0
+Hungary,Shared 9,Random Forest,21,0,0.14355323743082823,0
+Hungary,Shared 9,Random Forest,22,0,0.24078053000420405,0
+Hungary,Shared 9,Random Forest,23,0,0.3510808410889235,0
+Hungary,Shared 9,Random Forest,24,0,0.1648558869776367,0
+Hungary,Shared 9,Random Forest,25,0,0.3571771099368316,0
+Hungary,Shared 9,Random Forest,26,0,0.36133809968751196,0
+Hungary,Shared 9,Random Forest,27,0,0.24006428630412904,0
+Hungary,Shared 9,Random Forest,28,0,0.2102286784316255,0
+Hungary,Shared 9,Random Forest,29,0,0.3453920857725222,0
+Hungary,Shared 9,Random Forest,30,0,0.06244284580985969,0
+Hungary,Shared 9,Random Forest,31,0,0.43438826270714365,0
+Hungary,Shared 9,Random Forest,32,0,0.30130919783646837,0
+Hungary,Shared 9,Random Forest,33,0,0.18866035666527414,0
+Hungary,Shared 9,Random Forest,34,0,0.2936144223821473,0
+Hungary,Shared 9,Random Forest,35,0,0.3638416464562228,0
+Hungary,Shared 9,Random Forest,36,0,0.10185646439328036,0
+Hungary,Shared 9,Random Forest,37,0,0.17132585345593365,0
+Hungary,Shared 9,Random Forest,38,0,0.47150153366055436,0
+Hungary,Shared 9,Random Forest,39,0,0.4539797922404567,0
+Hungary,Shared 9,Random Forest,40,0,0.19968947075342197,0
+Hungary,Shared 9,Random Forest,41,0,0.1455142809691454,0
+Hungary,Shared 9,Random Forest,42,0,0.25482322318562106,0
+Hungary,Shared 9,Random Forest,43,0,0.1240076020571075,0
+Hungary,Shared 9,Random Forest,44,0,0.09799121890817782,0
+Hungary,Shared 9,Random Forest,45,0,0.2104034891664689,0
+Hungary,Shared 9,Random Forest,46,0,0.04304310056231341,0
+Hungary,Shared 9,Random Forest,47,0,0.11555772414930233,0
+Hungary,Shared 9,Random Forest,48,0,0.2068515739676253,0
+Hungary,Shared 9,Random Forest,49,0,0.08878230052454579,0
+Hungary,Shared 9,Random Forest,50,0,0.24272933166891986,0
+Hungary,Shared 9,Random Forest,51,0,0.4309148730072001,0
+Hungary,Shared 9,Random Forest,52,0,0.13281903863492867,0
+Hungary,Shared 9,Random Forest,53,0,0.15278624363288473,0
+Hungary,Shared 9,Random Forest,54,0,0.11655975535706294,0
+Hungary,Shared 9,Random Forest,55,0,0.3263916236723642,0
+Hungary,Shared 9,Random Forest,56,0,0.3460640600610191,0
+Hungary,Shared 9,Random Forest,57,0,0.2690983381217572,0
+Hungary,Shared 9,Random Forest,58,0,0.31215695172940666,0
+Hungary,Shared 9,Random Forest,59,0,0.1904366702625807,0
+Hungary,Shared 9,Random Forest,60,0,0.030436854495625176,0
+Hungary,Shared 9,Random Forest,61,0,0.06617647711475144,0
+Hungary,Shared 9,Random Forest,62,0,0.08410051671832625,0
+Hungary,Shared 9,Random Forest,63,0,0.21411300841535122,0
+Hungary,Shared 9,Random Forest,64,0,0.0953866124154995,0
+Hungary,Shared 9,Random Forest,65,0,0.06374921389433283,0
+Hungary,Shared 9,Random Forest,66,0,0.2425319170706058,0
+Hungary,Shared 9,Random Forest,67,0,0.3762901081342695,0
+Hungary,Shared 9,Random Forest,68,0,0.36289001987262537,0
+Hungary,Shared 9,Random Forest,69,0,0.2387972445327418,0
+Hungary,Shared 9,Random Forest,70,0,0.3724823176408596,0
+Hungary,Shared 9,Random Forest,71,0,0.050548997727374353,0
+Hungary,Shared 9,Random Forest,72,0,0.12479730659651768,0
+Hungary,Shared 9,Random Forest,73,0,0.3239452085423214,0
+Hungary,Shared 9,Random Forest,74,0,0.30705942465630304,0
+Hungary,Shared 9,Random Forest,75,0,0.3177571824091927,0
+Hungary,Shared 9,Random Forest,76,0,0.4585623208938563,0
+Hungary,Shared 9,Random Forest,77,0,0.4347899426692534,0
+Hungary,Shared 9,Random Forest,78,0,0.37137478505836796,0
+Hungary,Shared 9,Random Forest,79,0,0.2668534220119273,0
+Hungary,Shared 9,Random Forest,80,0,0.2294978580633053,0
+Hungary,Shared 9,Random Forest,81,0,0.30993024245782574,0
+Hungary,Shared 9,Random Forest,82,0,0.7309080269466451,1
+Hungary,Shared 9,Random Forest,83,0,0.4825909914647513,0
+Hungary,Shared 9,Random Forest,84,0,0.6184040062391934,1
+Hungary,Shared 9,Random Forest,85,0,0.3020668512727559,0
+Hungary,Shared 9,Random Forest,86,0,0.3510821625428982,0
+Hungary,Shared 9,Random Forest,87,0,0.30002595724379333,0
+Hungary,Shared 9,Random Forest,88,0,0.1821547452106127,0
+Hungary,Shared 9,Random Forest,89,0,0.7184150105027453,1
+Hungary,Shared 9,Random Forest,90,0,0.3079808946247333,0
+Hungary,Shared 9,Random Forest,91,0,0.13708997474427162,0
+Hungary,Shared 9,Random Forest,92,0,0.2605113039126829,0
+Hungary,Shared 9,Random Forest,93,0,0.17851242469279577,0
+Hungary,Shared 9,Random Forest,94,0,0.4060132963621805,0
+Hungary,Shared 9,Random Forest,95,0,0.3997147286054943,0
+Hungary,Shared 9,Random Forest,96,0,0.7455308727629704,1
+Hungary,Shared 9,Random Forest,97,0,0.29539490035395644,0
+Hungary,Shared 9,Random Forest,98,0,0.14177658317450265,0
+Hungary,Shared 9,Random Forest,99,0,0.3489741068734846,0
+Hungary,Shared 9,Random Forest,100,0,0.24305660754200345,0
+Hungary,Shared 9,Random Forest,101,0,0.09747361591844954,0
+Hungary,Shared 9,Random Forest,102,0,0.09747361591844954,0
+Hungary,Shared 9,Random Forest,103,0,0.04763913906239082,0
+Hungary,Shared 9,Random Forest,104,0,0.17710620238053232,0
+Hungary,Shared 9,Random Forest,105,0,0.13535977176753847,0
+Hungary,Shared 9,Random Forest,106,0,0.09754681789957037,0
+Hungary,Shared 9,Random Forest,107,0,0.6941821946746144,1
+Hungary,Shared 9,Random Forest,108,0,0.48872976046754496,0
+Hungary,Shared 9,Random Forest,109,0,0.11690884716416836,0
+Hungary,Shared 9,Random Forest,110,0,0.7610590465751718,1
+Hungary,Shared 9,Random Forest,111,0,0.13232005436694844,0
+Hungary,Shared 9,Random Forest,112,0,0.10137975650942316,0
+Hungary,Shared 9,Random Forest,113,0,0.3278985874902074,0
+Hungary,Shared 9,Random Forest,114,0,0.47609929411518265,0
+Hungary,Shared 9,Random Forest,115,0,0.635120958222048,1
+Hungary,Shared 9,Random Forest,116,0,0.10428778445841061,0
+Hungary,Shared 9,Random Forest,117,0,0.15654055290511237,0
+Hungary,Shared 9,Random Forest,118,0,0.3285408326104438,0
+Hungary,Shared 9,Random Forest,119,0,0.20148431395084326,0
+Hungary,Shared 9,Random Forest,120,0,0.1997916491318308,0
+Hungary,Shared 9,Random Forest,121,0,0.19043476508722773,0
+Hungary,Shared 9,Random Forest,122,0,0.4777280316257695,0
+Hungary,Shared 9,Random Forest,123,0,0.08385639479454801,0
+Hungary,Shared 9,Random Forest,124,0,0.24114535314255647,0
+Hungary,Shared 9,Random Forest,125,0,0.19823014015418866,0
+Hungary,Shared 9,Random Forest,126,0,0.7367286560470712,1
+Hungary,Shared 9,Random Forest,127,0,0.3262634388415871,0
+Hungary,Shared 9,Random Forest,128,0,0.36486276277910595,0
+Hungary,Shared 9,Random Forest,129,0,0.1643934828994376,0
+Hungary,Shared 9,Random Forest,130,0,0.12430130753126223,0
+Hungary,Shared 9,Random Forest,131,0,0.22667486732506778,0
+Hungary,Shared 9,Random Forest,132,0,0.4455494785578776,0
+Hungary,Shared 9,Random Forest,133,0,0.19615373322778168,0
+Hungary,Shared 9,Random Forest,134,0,0.28979087798040254,0
+Hungary,Shared 9,Random Forest,135,0,0.16102434087439374,0
+Hungary,Shared 9,Random Forest,136,0,0.2717464382496131,0
+Hungary,Shared 9,Random Forest,137,0,0.9388516766241564,1
+Hungary,Shared 9,Random Forest,138,0,0.3998860292672235,0
+Hungary,Shared 9,Random Forest,139,0,0.3942575908483868,0
+Hungary,Shared 9,Random Forest,140,0,0.2139267695748076,0
+Hungary,Shared 9,Random Forest,141,0,0.1815169542907232,0
+Hungary,Shared 9,Random Forest,142,0,0.2303886464794325,0
+Hungary,Shared 9,Random Forest,143,0,0.1210271065378588,0
+Hungary,Shared 9,Random Forest,144,0,0.2805847987931415,0
+Hungary,Shared 9,Random Forest,145,0,0.22593340335810028,0
+Hungary,Shared 9,Random Forest,146,0,0.3027559451752711,0
+Hungary,Shared 9,Random Forest,147,0,0.5547163092274828,1
+Hungary,Shared 9,Random Forest,148,0,0.22760624625019837,0
+Hungary,Shared 9,Random Forest,149,0,0.17305117040320733,0
+Hungary,Shared 9,Random Forest,150,0,0.2992757196547466,0
+Hungary,Shared 9,Random Forest,151,0,0.4321174731909388,0
+Hungary,Shared 9,Random Forest,152,0,0.2012849907369764,0
+Hungary,Shared 9,Random Forest,153,0,0.27675348511047354,0
+Hungary,Shared 9,Random Forest,154,0,0.363729128549196,0
+Hungary,Shared 9,Random Forest,155,0,0.7381969745496381,1
+Hungary,Shared 9,Random Forest,156,0,0.2009544779893695,0
+Hungary,Shared 9,Random Forest,157,0,0.11203388950669227,0
+Hungary,Shared 9,Random Forest,158,0,0.24143373577411778,0
+Hungary,Shared 9,Random Forest,159,0,0.32038048639578226,0
+Hungary,Shared 9,Random Forest,160,0,0.1968366169203383,0
+Hungary,Shared 9,Random Forest,161,0,0.22476420393917126,0
+Hungary,Shared 9,Random Forest,162,0,0.24298844010335735,0
+Hungary,Shared 9,Random Forest,163,0,0.3211412469976902,0
+Hungary,Shared 9,Random Forest,164,0,0.5092557160312513,1
+Hungary,Shared 9,Random Forest,165,0,0.6815508488899188,1
+Hungary,Shared 9,Random Forest,166,0,0.11795151095510996,0
+Hungary,Shared 9,Random Forest,167,0,0.2841456830349926,0
+Hungary,Shared 9,Random Forest,168,0,0.3546413672509487,0
+Hungary,Shared 9,Random Forest,169,0,0.5281603814773523,1
+Hungary,Shared 9,Random Forest,170,0,0.45892878354348826,0
+Hungary,Shared 9,Random Forest,171,0,0.3870722029960407,0
+Hungary,Shared 9,Random Forest,172,0,0.8272956137331506,1
+Hungary,Shared 9,Random Forest,173,0,0.4183997454826651,0
+Hungary,Shared 9,Random Forest,174,0,0.3351778940422792,0
+Hungary,Shared 9,Random Forest,175,0,0.3956063734211017,0
+Hungary,Shared 9,Random Forest,176,0,0.26452464450094304,0
+Hungary,Shared 9,Random Forest,177,0,0.5406520433807912,1
+Hungary,Shared 9,Random Forest,178,0,0.25828563129492244,0
+Hungary,Shared 9,Random Forest,179,0,0.36284897475462524,0
+Hungary,Shared 9,Random Forest,180,0,0.5185051593313561,1
+Hungary,Shared 9,Random Forest,181,0,0.3625157260388886,0
+Hungary,Shared 9,Random Forest,182,0,0.5394455691937116,1
+Hungary,Shared 9,Random Forest,183,0,0.4069126011673437,0
+Hungary,Shared 9,Random Forest,184,0,0.8162948892764907,1
+Hungary,Shared 9,Random Forest,185,0,0.767066217091725,1
+Hungary,Shared 9,Random Forest,186,0,0.2932011382879226,0
+Hungary,Shared 9,Random Forest,187,0,0.3608283561621232,0
+Hungary,Shared 9,Random Forest,188,1,0.7118853449675672,1
+Hungary,Shared 9,Random Forest,189,1,0.5154782403238827,1
+Hungary,Shared 9,Random Forest,190,1,0.15456869799819078,0
+Hungary,Shared 9,Random Forest,191,1,0.277511512364524,0
+Hungary,Shared 9,Random Forest,192,1,0.38369424717707845,0
+Hungary,Shared 9,Random Forest,193,1,0.7979371162601265,1
+Hungary,Shared 9,Random Forest,194,1,0.37654615807769753,0
+Hungary,Shared 9,Random Forest,195,1,0.3830379090014013,0
+Hungary,Shared 9,Random Forest,196,1,0.7147562317489418,1
+Hungary,Shared 9,Random Forest,197,1,0.6831351882167036,1
+Hungary,Shared 9,Random Forest,198,1,0.37780467135615786,0
+Hungary,Shared 9,Random Forest,199,1,0.8138819439940168,1
+Hungary,Shared 9,Random Forest,200,1,0.8799047117741281,1
+Hungary,Shared 9,Random Forest,201,1,0.5208016907488764,1
+Hungary,Shared 9,Random Forest,202,1,0.47061603222415904,0
+Hungary,Shared 9,Random Forest,203,1,0.8898008825073878,1
+Hungary,Shared 9,Random Forest,204,1,0.3906538930331351,0
+Hungary,Shared 9,Random Forest,205,1,0.849355763220952,1
+Hungary,Shared 9,Random Forest,206,1,0.4481246596375211,0
+Hungary,Shared 9,Random Forest,207,1,0.7820970895217846,1
+Hungary,Shared 9,Random Forest,208,1,0.8878138147951753,1
+Hungary,Shared 9,Random Forest,209,1,0.15242555715196418,0
+Hungary,Shared 9,Random Forest,210,1,0.11303550923206616,0
+Hungary,Shared 9,Random Forest,211,1,0.31707083802508257,0
+Hungary,Shared 9,Random Forest,212,1,0.30955857979947654,0
+Hungary,Shared 9,Random Forest,213,1,0.4612588613464023,0
+Hungary,Shared 9,Random Forest,214,1,0.6812521819487694,1
+Hungary,Shared 9,Random Forest,215,1,0.9197090606750709,1
+Hungary,Shared 9,Random Forest,216,1,0.4775523742790771,0
+Hungary,Shared 9,Random Forest,217,1,0.7694984441585005,1
+Hungary,Shared 9,Random Forest,218,1,0.921286404135098,1
+Hungary,Shared 9,Random Forest,219,1,0.5898615082701317,1
+Hungary,Shared 9,Random Forest,220,1,0.3483548120486396,0
+Hungary,Shared 9,Random Forest,221,1,0.8123655205970014,1
+Hungary,Shared 9,Random Forest,222,1,0.6619892503539743,1
+Hungary,Shared 9,Random Forest,223,1,0.5706481807973494,1
+Hungary,Shared 9,Random Forest,224,1,0.8871939904038523,1
+Hungary,Shared 9,Random Forest,225,1,0.49398814879008457,0
+Hungary,Shared 9,Random Forest,226,1,0.6300108179099911,1
+Hungary,Shared 9,Random Forest,227,1,0.44474086006459423,0
+Hungary,Shared 9,Random Forest,228,1,0.6843768351689569,1
+Hungary,Shared 9,Random Forest,229,1,0.2753802164757218,0
+Hungary,Shared 9,Random Forest,230,1,0.822220016802847,1
+Hungary,Shared 9,Random Forest,231,1,0.6831067217520399,1
+Hungary,Shared 9,Random Forest,232,1,0.4850664154641533,0
+Hungary,Shared 9,Random Forest,233,1,0.8018643899794293,1
+Hungary,Shared 9,Random Forest,234,1,0.8783386034160355,1
+Hungary,Shared 9,Random Forest,235,1,0.903762075471697,1
+Hungary,Shared 9,Random Forest,236,1,0.9395877527022404,1
+Hungary,Shared 9,Random Forest,237,1,0.9243437638714178,1
+Hungary,Shared 9,Random Forest,238,1,0.4191424589855128,0
+Hungary,Shared 9,Random Forest,239,1,0.8796885389272912,1
+Hungary,Shared 9,Random Forest,240,1,0.7100806513312327,1
+Hungary,Shared 9,Random Forest,241,1,0.3938470650861003,0
+Hungary,Shared 9,Random Forest,242,1,0.8692568437506161,1
+Hungary,Shared 9,Random Forest,243,1,0.8752606382487226,1
+Hungary,Shared 9,Random Forest,244,1,0.7158640574441759,1
+Hungary,Shared 9,Random Forest,245,1,0.8649850146243664,1
+Hungary,Shared 9,Random Forest,246,1,0.9177450616655675,1
+Hungary,Shared 9,Random Forest,247,1,0.8378568443927503,1
+Hungary,Shared 9,Random Forest,248,1,0.9484901560477177,1
+Hungary,Shared 9,Random Forest,249,1,0.3935095128478929,0
+Hungary,Shared 9,Random Forest,250,1,0.934740958942935,1
+Hungary,Shared 9,Random Forest,251,1,0.7342203098088919,1
+Hungary,Shared 9,Random Forest,252,1,0.8061806774871917,1
+Hungary,Shared 9,Random Forest,253,1,0.5419865140066977,1
+Hungary,Shared 9,Random Forest,254,1,0.9301693362618755,1
+Hungary,Shared 9,Random Forest,255,1,0.3075551041026726,0
+Hungary,Shared 9,Random Forest,256,1,0.057902797258156655,0
+Hungary,Shared 9,Random Forest,257,1,0.7480987618184927,1
+Hungary,Shared 9,Random Forest,258,1,0.8813001818582014,1
+Hungary,Shared 9,Random Forest,259,1,0.8257560418713359,1
+Hungary,Shared 9,Random Forest,260,1,0.3810892880994568,0
+Hungary,Shared 9,Random Forest,261,1,0.8387527368210201,1
+Hungary,Shared 9,Random Forest,262,1,0.9077776210856403,1
+Hungary,Shared 9,Random Forest,263,1,0.9333477869669564,1
+Hungary,Shared 9,Random Forest,264,1,0.9257007828340569,1
+Hungary,Shared 9,Random Forest,265,1,0.35914950522296996,0
+Hungary,Shared 9,Random Forest,266,1,0.9328657901289319,1
+Hungary,Shared 9,Random Forest,267,1,0.7118630689613346,1
+Hungary,Shared 9,Random Forest,268,1,0.41201074914057356,0
+Hungary,Shared 9,Random Forest,269,1,0.6444783011012728,1
+Hungary,Shared 9,Random Forest,270,1,0.952019907343907,1
+Hungary,Shared 9,Random Forest,271,1,0.2033525216770874,0
+Hungary,Shared 9,Random Forest,272,1,0.8983353104812923,1
+Hungary,Shared 9,Random Forest,273,1,0.9537167659512056,1
+Hungary,Shared 9,Random Forest,274,1,0.6442594968456925,1
+Hungary,Shared 9,Random Forest,275,1,0.5366939403877349,1
+Hungary,Shared 9,Random Forest,276,1,0.7580668911161319,1
+Hungary,Shared 9,Random Forest,277,1,0.9080277933364733,1
+Hungary,Shared 9,Random Forest,278,1,0.8329882677785052,1
+Hungary,Shared 9,Random Forest,279,1,0.9137848733391776,1
+Hungary,Shared 9,Random Forest,280,1,0.8822454334896803,1
+Hungary,Shared 9,Random Forest,281,1,0.4624572037178681,0
+Hungary,Shared 9,Random Forest,282,1,0.8353934122955201,1
+Hungary,Shared 9,Random Forest,283,1,0.8097533813459817,1
+Hungary,Shared 9,Random Forest,284,1,0.6490853035761325,1
+Hungary,Shared 9,Random Forest,285,1,0.7956998128779843,1
+Hungary,Shared 9,Random Forest,286,1,0.902246258867187,1
+Hungary,Shared 9,Random Forest,287,1,0.9501053519180671,1
+Hungary,Shared 9,Random Forest,288,1,0.9285320410513651,1
+Hungary,Shared 9,Random Forest,289,1,0.9425985752130628,1
+Hungary,Shared 9,Random Forest,290,1,0.3191643232356174,0
+Hungary,Shared 9,Random Forest,291,1,0.7950349268420304,1
+Hungary,Shared 9,Random Forest,292,1,0.5184096655551678,1
+Hungary,Shared 9,Random Forest,293,1,0.9018701818910903,1
+Switzerland,Shared 9,Random Forest,0,1,0.3585490885235447,0
+Switzerland,Shared 9,Random Forest,1,1,0.3965482106376538,0
+Switzerland,Shared 9,Random Forest,2,1,0.7631882148128798,1
+Switzerland,Shared 9,Random Forest,3,1,0.7059951658286812,1
+Switzerland,Shared 9,Random Forest,4,1,0.419914483614141,0
+Switzerland,Shared 9,Random Forest,5,1,0.2654389183069508,0
+Switzerland,Shared 9,Random Forest,6,0,0.10845451148467179,0
+Switzerland,Shared 9,Random Forest,7,1,0.31458826529513506,0
+Switzerland,Shared 9,Random Forest,8,1,0.379004692766719,0
+Switzerland,Shared 9,Random Forest,9,1,0.7655446936013205,1
+Switzerland,Shared 9,Random Forest,10,1,0.4502572561626284,0
+Switzerland,Shared 9,Random Forest,11,1,0.3827435238741225,0
+Switzerland,Shared 9,Random Forest,12,1,0.548635023516844,1
+Switzerland,Shared 9,Random Forest,13,1,0.6285827808651018,1
+Switzerland,Shared 9,Random Forest,14,1,0.5838842909630848,1
+Switzerland,Shared 9,Random Forest,15,1,0.7667867387243216,1
+Switzerland,Shared 9,Random Forest,16,1,0.6412172668308611,1
+Switzerland,Shared 9,Random Forest,17,0,0.2579182048818616,0
+Switzerland,Shared 9,Random Forest,18,1,0.4687508062340434,0
+Switzerland,Shared 9,Random Forest,19,1,0.7838123764703413,1
+Switzerland,Shared 9,Random Forest,20,1,0.317083835691755,0
+Switzerland,Shared 9,Random Forest,21,1,0.4568511199510056,0
+Switzerland,Shared 9,Random Forest,22,1,0.6048677118454079,1
+Switzerland,Shared 9,Random Forest,23,1,0.6377288729481133,1
+Switzerland,Shared 9,Random Forest,24,1,0.4373712462883133,0
+Switzerland,Shared 9,Random Forest,25,1,0.4431119828758924,0
+Switzerland,Shared 9,Random Forest,26,1,0.5961783886124162,1
+Switzerland,Shared 9,Random Forest,27,1,0.5829889795282258,1
+Switzerland,Shared 9,Random Forest,28,1,0.6597835212396039,1
+Switzerland,Shared 9,Random Forest,29,1,0.7204792752908409,1
+Switzerland,Shared 9,Random Forest,30,1,0.4511937855911157,0
+Switzerland,Shared 9,Random Forest,31,1,0.4870326496853978,0
+Switzerland,Shared 9,Random Forest,32,1,0.3391570302881041,0
+Switzerland,Shared 9,Random Forest,33,1,0.40248929413701406,0
+Switzerland,Shared 9,Random Forest,34,1,0.49437220176309027,0
+Switzerland,Shared 9,Random Forest,35,1,0.6614072751607339,1
+Switzerland,Shared 9,Random Forest,36,1,0.4690379082787968,0
+Switzerland,Shared 9,Random Forest,37,1,0.8875364561119965,1
+Switzerland,Shared 9,Random Forest,38,1,0.8376084257268949,1
+Switzerland,Shared 9,Random Forest,39,1,0.6992610671804559,1
+Switzerland,Shared 9,Random Forest,40,1,0.2582351820549439,0
+Switzerland,Shared 9,Random Forest,41,0,0.2996667028833442,0
+Switzerland,Shared 9,Random Forest,42,1,0.28313580872972405,0
+Switzerland,Shared 9,Random Forest,43,1,0.37642081760066753,0
+Switzerland,Shared 9,Random Forest,44,1,0.4780315674343156,0
+Switzerland,Shared 9,Random Forest,45,1,0.6935293960635543,1
+Switzerland,Shared 9,Random Forest,46,1,0.8498657384498057,1
+Switzerland,Shared 9,Random Forest,47,0,0.7505390201593617,1
+Switzerland,Shared 9,Random Forest,48,1,0.4260824225307396,0
+Switzerland,Shared 9,Random Forest,49,1,0.899097268235889,1
+Switzerland,Shared 9,Random Forest,50,1,0.6017637507706312,1
+Switzerland,Shared 9,Random Forest,51,0,0.23300009740953098,0
+Switzerland,Shared 9,Random Forest,52,1,0.43074266347160384,0
+Switzerland,Shared 9,Random Forest,53,1,0.5344746848750563,1
+Switzerland,Shared 9,Random Forest,54,1,0.5000093777915705,1
+Switzerland,Shared 9,Random Forest,55,0,0.3236955862862704,0
+Switzerland,Shared 9,Random Forest,56,1,0.3218039196196038,0
+Switzerland,Shared 9,Random Forest,57,1,0.3737396272803123,0
+Switzerland,Shared 9,Random Forest,58,1,0.546791209513621,1
+Switzerland,Shared 9,Random Forest,59,1,0.6958846098843036,1
+Switzerland,Shared 9,Random Forest,60,1,0.4720363649347633,0
+Switzerland,Shared 9,Random Forest,61,1,0.8387850320702072,1
+Switzerland,Shared 9,Random Forest,62,1,0.896739876684982,1
+Switzerland,Shared 9,Random Forest,63,1,0.254800932215635,0
+Switzerland,Shared 9,Random Forest,64,1,0.7986400013099652,1
+Switzerland,Shared 9,Random Forest,65,1,0.9220482695699528,1
+Switzerland,Shared 9,Random Forest,66,1,0.6901903376302605,1
+Switzerland,Shared 9,Random Forest,67,1,0.9115113480280738,1
+Switzerland,Shared 9,Random Forest,68,1,0.3455735477481887,0
+Switzerland,Shared 9,Random Forest,69,1,0.4634232221387293,0
+Switzerland,Shared 9,Random Forest,70,1,0.8869128473232621,1
+Switzerland,Shared 9,Random Forest,71,1,0.725700122840813,1
+Switzerland,Shared 9,Random Forest,72,1,0.44512770500761284,0
+Switzerland,Shared 9,Random Forest,73,1,0.5128077272534973,1
+Switzerland,Shared 9,Random Forest,74,1,0.5251586467075577,1
+Switzerland,Shared 9,Random Forest,75,1,0.8296703469532372,1
+Switzerland,Shared 9,Random Forest,76,1,0.8407672675764738,1
+Switzerland,Shared 9,Random Forest,77,1,0.5550609962126472,1
+Switzerland,Shared 9,Random Forest,78,1,0.5493642327881437,1
+Switzerland,Shared 9,Random Forest,79,1,0.8742700097686599,1
+Switzerland,Shared 9,Random Forest,80,1,0.6477531625697722,1
+Switzerland,Shared 9,Random Forest,81,1,0.7184927700084603,1
+Switzerland,Shared 9,Random Forest,82,1,0.5218702100619592,1
+Switzerland,Shared 9,Random Forest,83,1,0.4063125616509417,0
+Switzerland,Shared 9,Random Forest,84,1,0.7508895990568416,1
+Switzerland,Shared 9,Random Forest,85,1,0.6888484346586768,1
+Switzerland,Shared 9,Random Forest,86,1,0.6740740598097871,1
+Switzerland,Shared 9,Random Forest,87,1,0.618914941990705,1
+Switzerland,Shared 9,Random Forest,88,1,0.8070545439650948,1
+Switzerland,Shared 9,Random Forest,89,1,0.6956327486856679,1
+Switzerland,Shared 9,Random Forest,90,1,0.9154847765706947,1
+Switzerland,Shared 9,Random Forest,91,1,0.7522512230113404,1
+Switzerland,Shared 9,Random Forest,92,1,0.2490630663371075,0
+Switzerland,Shared 9,Random Forest,93,1,0.8378996274073548,1
+Switzerland,Shared 9,Random Forest,94,1,0.37281721218048247,0
+Switzerland,Shared 9,Random Forest,95,1,0.42886517611120295,0
+Switzerland,Shared 9,Random Forest,96,1,0.8882974781446312,1
+Switzerland,Shared 9,Random Forest,97,1,0.6537865911381079,1
+Switzerland,Shared 9,Random Forest,98,1,0.8407077558822666,1
+Switzerland,Shared 9,Random Forest,99,1,0.48709447432749997,0
+Switzerland,Shared 9,Random Forest,100,1,0.7551261241347107,1
+Switzerland,Shared 9,Random Forest,101,1,0.9030414364141192,1
+Switzerland,Shared 9,Random Forest,102,1,0.7712785652422575,1
+Switzerland,Shared 9,Random Forest,103,1,0.6923818468097663,1
+Switzerland,Shared 9,Random Forest,104,1,0.7274175510650537,1
+Switzerland,Shared 9,Random Forest,105,1,0.363972889042186,0
+Switzerland,Shared 9,Random Forest,106,1,0.7568759513534168,1
+Switzerland,Shared 9,Random Forest,107,1,0.6431335163665041,1
+Switzerland,Shared 9,Random Forest,108,1,0.734398196346881,1
+Switzerland,Shared 9,Random Forest,109,0,0.5958305515934145,1
+Switzerland,Shared 9,Random Forest,110,1,0.7048702451182656,1
+Switzerland,Shared 9,Random Forest,111,1,0.449865518667586,0
+Switzerland,Shared 9,Random Forest,112,1,0.8776177221355662,1
+Switzerland,Shared 9,Random Forest,113,1,0.37579777445802653,0
+Switzerland,Shared 9,Random Forest,114,1,0.6997092400703957,1
+Switzerland,Shared 9,Random Forest,115,1,0.7108670544222548,1
+Switzerland,Shared 9,Random Forest,116,1,0.48473050297160614,0
+Switzerland,Shared 9,Random Forest,117,1,0.64860045253887,1
+Switzerland,Shared 9,Random Forest,118,1,0.6729937257515531,1
+Switzerland,Shared 9,Random Forest,119,1,0.8091441178626293,1
+Switzerland,Shared 9,Random Forest,120,0,0.492001232674233,0
+Switzerland,Shared 9,Random Forest,121,1,0.2670354172461803,0
+Switzerland,Shared 9,Random Forest,122,1,0.46662529582718093,0
+VA Long Beach,Shared 9,Random Forest,0,1,0.9544386384846392,1
+VA Long Beach,Shared 9,Random Forest,1,0,0.49244590280082357,0
+VA Long Beach,Shared 9,Random Forest,2,1,0.866453835896549,1
+VA Long Beach,Shared 9,Random Forest,3,1,0.7860770369917919,1
+VA Long Beach,Shared 9,Random Forest,4,0,0.5101720751692781,1
+VA Long Beach,Shared 9,Random Forest,5,0,0.35256707516714597,0
+VA Long Beach,Shared 9,Random Forest,6,1,0.7081980176319724,1
+VA Long Beach,Shared 9,Random Forest,7,0,0.5180863123149541,1
+VA Long Beach,Shared 9,Random Forest,8,1,0.5758205573342895,1
+VA Long Beach,Shared 9,Random Forest,9,1,0.4256547726846669,0
+VA Long Beach,Shared 9,Random Forest,10,0,0.2831825713093816,0
+VA Long Beach,Shared 9,Random Forest,11,1,0.879174410923061,1
+VA Long Beach,Shared 9,Random Forest,12,1,0.6121134337571333,1
+VA Long Beach,Shared 9,Random Forest,13,1,0.3750804886239261,0
+VA Long Beach,Shared 9,Random Forest,14,1,0.7491141633984136,1
+VA Long Beach,Shared 9,Random Forest,15,0,0.5687875684965643,1
+VA Long Beach,Shared 9,Random Forest,16,1,0.9040915164710488,1
+VA Long Beach,Shared 9,Random Forest,17,1,0.8165797030043654,1
+VA Long Beach,Shared 9,Random Forest,18,0,0.7839172109159765,1
+VA Long Beach,Shared 9,Random Forest,19,0,0.7211849909139164,1
+VA Long Beach,Shared 9,Random Forest,20,1,0.6755694079487878,1
+VA Long Beach,Shared 9,Random Forest,21,1,0.8118777851092679,1
+VA Long Beach,Shared 9,Random Forest,22,1,0.4365340354057022,0
+VA Long Beach,Shared 9,Random Forest,23,0,0.30526873932082316,0
+VA Long Beach,Shared 9,Random Forest,24,1,0.31054036332274054,0
+VA Long Beach,Shared 9,Random Forest,25,1,0.7147601459769026,1
+VA Long Beach,Shared 9,Random Forest,26,1,0.5300876775345198,1
+VA Long Beach,Shared 9,Random Forest,27,1,0.6907284822279471,1
+VA Long Beach,Shared 9,Random Forest,28,1,0.8600666543684801,1
+VA Long Beach,Shared 9,Random Forest,29,1,0.24405888222968564,0
+VA Long Beach,Shared 9,Random Forest,30,1,0.5303434834762496,1
+VA Long Beach,Shared 9,Random Forest,31,1,0.9081081541605269,1
+VA Long Beach,Shared 9,Random Forest,32,1,0.8499834106284868,1
+VA Long Beach,Shared 9,Random Forest,33,1,0.24944937793485078,0
+VA Long Beach,Shared 9,Random Forest,34,1,0.5522360167691284,1
+VA Long Beach,Shared 9,Random Forest,35,1,0.8435147955905693,1
+VA Long Beach,Shared 9,Random Forest,36,1,0.6828443104289361,1
+VA Long Beach,Shared 9,Random Forest,37,0,0.8905972392381148,1
+VA Long Beach,Shared 9,Random Forest,38,1,0.5850938139213926,1
+VA Long Beach,Shared 9,Random Forest,39,0,0.8850664225385307,1
+VA Long Beach,Shared 9,Random Forest,40,1,0.38639427675571325,0
+VA Long Beach,Shared 9,Random Forest,41,1,0.36435246848351377,0
+VA Long Beach,Shared 9,Random Forest,42,1,0.7942456324943978,1
+VA Long Beach,Shared 9,Random Forest,43,0,0.4751740565947937,0
+VA Long Beach,Shared 9,Random Forest,44,1,0.6298462515928831,1
+VA Long Beach,Shared 9,Random Forest,45,1,0.6828332962042536,1
+VA Long Beach,Shared 9,Random Forest,46,1,0.890704666881133,1
+VA Long Beach,Shared 9,Random Forest,47,0,0.4724512199671086,0
+VA Long Beach,Shared 9,Random Forest,48,1,0.5822892021308116,1
+VA Long Beach,Shared 9,Random Forest,49,0,0.12871815651618188,0
+VA Long Beach,Shared 9,Random Forest,50,1,0.6242452045179023,1
+VA Long Beach,Shared 9,Random Forest,51,0,0.1768109333423976,0
+VA Long Beach,Shared 9,Random Forest,52,1,0.9030457014295744,1
+VA Long Beach,Shared 9,Random Forest,53,0,0.36174159456084337,0
+VA Long Beach,Shared 9,Random Forest,54,1,0.485279301689308,0
+VA Long Beach,Shared 9,Random Forest,55,1,0.8848233519031155,1
+VA Long Beach,Shared 9,Random Forest,56,1,0.8548114217232816,1
+VA Long Beach,Shared 9,Random Forest,57,1,0.3827068172331542,0
+VA Long Beach,Shared 9,Random Forest,58,0,0.3083621061642182,0
+VA Long Beach,Shared 9,Random Forest,59,1,0.7415334087241764,1
+VA Long Beach,Shared 9,Random Forest,60,0,0.5347435660301532,1
+VA Long Beach,Shared 9,Random Forest,61,1,0.833413716967313,1
+VA Long Beach,Shared 9,Random Forest,62,1,0.8173073309165285,1
+VA Long Beach,Shared 9,Random Forest,63,1,0.6267052517924551,1
+VA Long Beach,Shared 9,Random Forest,64,1,0.611214319488239,1
+VA Long Beach,Shared 9,Random Forest,65,1,0.60841712483107,1
+VA Long Beach,Shared 9,Random Forest,66,1,0.5921105148282153,1
+VA Long Beach,Shared 9,Random Forest,67,1,0.9086545875565757,1
+VA Long Beach,Shared 9,Random Forest,68,1,0.5809078198318341,1
+VA Long Beach,Shared 9,Random Forest,69,1,0.3730747872923849,0
+VA Long Beach,Shared 9,Random Forest,70,0,0.21745178551337488,0
+VA Long Beach,Shared 9,Random Forest,71,1,0.9032899612272328,1
+VA Long Beach,Shared 9,Random Forest,72,0,0.41881199274027764,0
+VA Long Beach,Shared 9,Random Forest,73,1,0.8982436927097028,1
+VA Long Beach,Shared 9,Random Forest,74,1,0.45900716314656553,0
+VA Long Beach,Shared 9,Random Forest,75,1,0.5722266308724611,1
+VA Long Beach,Shared 9,Random Forest,76,1,0.5195780868063979,1
+VA Long Beach,Shared 9,Random Forest,77,1,0.2110817706560121,0
+VA Long Beach,Shared 9,Random Forest,78,1,0.9217065661541362,1
+VA Long Beach,Shared 9,Random Forest,79,1,0.7686761703787781,1
+VA Long Beach,Shared 9,Random Forest,80,0,0.7373391330380484,1
+VA Long Beach,Shared 9,Random Forest,81,1,0.8415982334028892,1
+VA Long Beach,Shared 9,Random Forest,82,1,0.7272513140606925,1
+VA Long Beach,Shared 9,Random Forest,83,1,0.8734894440878704,1
+VA Long Beach,Shared 9,Random Forest,84,1,0.8917487275108682,1
+VA Long Beach,Shared 9,Random Forest,85,1,0.9062294071562284,1
+VA Long Beach,Shared 9,Random Forest,86,1,0.8744624617890004,1
+VA Long Beach,Shared 9,Random Forest,87,0,0.5176849606346232,1
+VA Long Beach,Shared 9,Random Forest,88,1,0.9147378007423329,1
+VA Long Beach,Shared 9,Random Forest,89,1,0.2372386477590168,0
+VA Long Beach,Shared 9,Random Forest,90,1,0.8777798510631653,1
+VA Long Beach,Shared 9,Random Forest,91,0,0.33402683515854426,0
+VA Long Beach,Shared 9,Random Forest,92,1,0.6120172667336093,1
+VA Long Beach,Shared 9,Random Forest,93,1,0.5148967683493878,1
+VA Long Beach,Shared 9,Random Forest,94,0,0.5927441898612422,1
+VA Long Beach,Shared 9,Random Forest,95,1,0.9547635238664867,1
+VA Long Beach,Shared 9,Random Forest,96,0,0.18034334580948522,0
+VA Long Beach,Shared 9,Random Forest,97,1,0.547259035010577,1
+VA Long Beach,Shared 9,Random Forest,98,1,0.46336055788830627,0
+VA Long Beach,Shared 9,Random Forest,99,0,0.5440705914813244,1
+VA Long Beach,Shared 9,Random Forest,100,1,0.345652138166437,0
+VA Long Beach,Shared 9,Random Forest,101,1,0.869069742838396,1
+VA Long Beach,Shared 9,Random Forest,102,1,0.4297873331682588,0
+VA Long Beach,Shared 9,Random Forest,103,1,0.7733864783461436,1
+VA Long Beach,Shared 9,Random Forest,104,0,0.5156127096444186,1
+VA Long Beach,Shared 9,Random Forest,105,1,0.9468489344185391,1
+VA Long Beach,Shared 9,Random Forest,106,1,0.8976927300143756,1
+VA Long Beach,Shared 9,Random Forest,107,1,0.8639588138187839,1
+VA Long Beach,Shared 9,Random Forest,108,0,0.4979622372799915,0
+VA Long Beach,Shared 9,Random Forest,109,0,0.18370666513356773,0
+VA Long Beach,Shared 9,Random Forest,110,1,0.6573873720086658,1
+VA Long Beach,Shared 9,Random Forest,111,0,0.392851255400982,0
+VA Long Beach,Shared 9,Random Forest,112,1,0.19037356413844322,0
+VA Long Beach,Shared 9,Random Forest,113,1,0.590964443763458,1
+VA Long Beach,Shared 9,Random Forest,114,1,0.4836201328567792,0
+VA Long Beach,Shared 9,Random Forest,115,1,0.6342681686973572,1
+VA Long Beach,Shared 9,Random Forest,116,1,0.5567565047901134,1
+VA Long Beach,Shared 9,Random Forest,117,1,0.8574474213231599,1
+VA Long Beach,Shared 9,Random Forest,118,1,0.9055980089277631,1
+VA Long Beach,Shared 9,Random Forest,119,1,0.5820004757022497,1
+VA Long Beach,Shared 9,Random Forest,120,1,0.34626729092028236,0
+VA Long Beach,Shared 9,Random Forest,121,1,0.908186355734359,1
+VA Long Beach,Shared 9,Random Forest,122,1,0.9004557898512597,1
+VA Long Beach,Shared 9,Random Forest,123,0,0.6088041438943701,1
+VA Long Beach,Shared 9,Random Forest,124,1,0.34508171669059046,0
+VA Long Beach,Shared 9,Random Forest,125,1,0.5882483028084935,1
+VA Long Beach,Shared 9,Random Forest,126,1,0.8223138334549587,1
+VA Long Beach,Shared 9,Random Forest,127,1,0.8962707859731589,1
+VA Long Beach,Shared 9,Random Forest,128,0,0.4555820104950207,0
+VA Long Beach,Shared 9,Random Forest,129,0,0.5024112023830496,1
+VA Long Beach,Shared 9,Random Forest,130,1,0.12218045572820867,0
+VA Long Beach,Shared 9,Random Forest,131,1,0.5112318292891422,1
+VA Long Beach,Shared 9,Random Forest,132,1,0.6869953177505407,1
+VA Long Beach,Shared 9,Random Forest,133,0,0.38347622558181227,0
+VA Long Beach,Shared 9,Random Forest,134,1,0.8258152888744033,1
+VA Long Beach,Shared 9,Random Forest,135,0,0.3865115880531922,0
+VA Long Beach,Shared 9,Random Forest,136,1,0.306765704773671,0
+VA Long Beach,Shared 9,Random Forest,137,1,0.36141267181345077,0
+VA Long Beach,Shared 9,Random Forest,138,0,0.22907798412378422,0
+VA Long Beach,Shared 9,Random Forest,139,1,0.41842671314760727,0
+VA Long Beach,Shared 9,Random Forest,140,0,0.8914310649015097,1
+VA Long Beach,Shared 9,Random Forest,141,1,0.2316652472713242,0
+VA Long Beach,Shared 9,Random Forest,142,1,0.3643727917401579,0
+VA Long Beach,Shared 9,Random Forest,143,1,0.9090234770907779,1
+VA Long Beach,Shared 9,Random Forest,144,0,0.19763299043480415,0
+VA Long Beach,Shared 9,Random Forest,145,0,0.2034539837028623,0
+VA Long Beach,Shared 9,Random Forest,146,0,0.8237704832053077,1
+VA Long Beach,Shared 9,Random Forest,147,1,0.54817212078415,1
+VA Long Beach,Shared 9,Random Forest,148,1,0.7858643522894563,1
+VA Long Beach,Shared 9,Random Forest,149,1,0.6902829828676086,1
+VA Long Beach,Shared 9,Random Forest,150,0,0.8007188919738641,1
+VA Long Beach,Shared 9,Random Forest,151,1,0.6968931666447925,1
+VA Long Beach,Shared 9,Random Forest,152,1,0.8072541020416394,1
+VA Long Beach,Shared 9,Random Forest,153,1,0.9225472820160183,1
+VA Long Beach,Shared 9,Random Forest,154,1,0.9495712941134862,1
+VA Long Beach,Shared 9,Random Forest,155,1,0.6142876275692581,1
+VA Long Beach,Shared 9,Random Forest,156,1,0.6529580473260523,1
+VA Long Beach,Shared 9,Random Forest,157,1,0.7405310890825387,1
+VA Long Beach,Shared 9,Random Forest,158,1,0.643947674761092,1
+VA Long Beach,Shared 9,Random Forest,159,1,0.5160714928137415,1
+VA Long Beach,Shared 9,Random Forest,160,1,0.950237233362483,1
+VA Long Beach,Shared 9,Random Forest,161,1,0.5755136892829724,1
+VA Long Beach,Shared 9,Random Forest,162,1,0.9391036568226356,1
+VA Long Beach,Shared 9,Random Forest,163,1,0.6726952616989185,1
+VA Long Beach,Shared 9,Random Forest,164,1,0.5189777166469202,1
+VA Long Beach,Shared 9,Random Forest,165,1,0.6764689042447176,1
+VA Long Beach,Shared 9,Random Forest,166,1,0.6970087483085333,1
+VA Long Beach,Shared 9,Random Forest,167,0,0.3984893340448859,0
+VA Long Beach,Shared 9,Random Forest,168,1,0.6577613847074185,1
+VA Long Beach,Shared 9,Random Forest,169,1,0.6180960002842872,1
+VA Long Beach,Shared 9,Random Forest,170,1,0.9352328664355203,1
+VA Long Beach,Shared 9,Random Forest,171,0,0.20187705250098906,0
+VA Long Beach,Shared 9,Random Forest,172,1,0.9116414569688299,1
+VA Long Beach,Shared 9,Random Forest,173,1,0.3880443679556808,0
+VA Long Beach,Shared 9,Random Forest,174,0,0.36277307586087815,0
+VA Long Beach,Shared 9,Random Forest,175,0,0.5535031776265406,1
+VA Long Beach,Shared 9,Random Forest,176,1,0.8667798619564018,1
+VA Long Beach,Shared 9,Random Forest,177,1,0.5897588297629931,1
+VA Long Beach,Shared 9,Random Forest,178,1,0.9149938458241946,1
+VA Long Beach,Shared 9,Random Forest,179,1,0.71615352812027,1
+VA Long Beach,Shared 9,Random Forest,180,1,0.6385920065954886,1
+VA Long Beach,Shared 9,Random Forest,181,0,0.2372386477590168,0
+VA Long Beach,Shared 9,Random Forest,182,1,0.9150004502443889,1
+VA Long Beach,Shared 9,Random Forest,183,1,0.7151239888901563,1
+VA Long Beach,Shared 9,Random Forest,184,0,0.8853037166459059,1
+VA Long Beach,Shared 9,Random Forest,185,1,0.349081628459601,0
+VA Long Beach,Shared 9,Random Forest,186,1,0.4281648011866255,0
+VA Long Beach,Shared 9,Random Forest,187,1,0.41842671314760727,0
+VA Long Beach,Shared 9,Random Forest,188,1,0.8762469962215639,1
+VA Long Beach,Shared 9,Random Forest,189,0,0.3942343187019128,0
+VA Long Beach,Shared 9,Random Forest,190,0,0.5017994525660915,1
+VA Long Beach,Shared 9,Random Forest,191,1,0.9529206306485934,1
+VA Long Beach,Shared 9,Random Forest,192,1,0.9283920277168132,1
+VA Long Beach,Shared 9,Random Forest,193,1,0.6969061307539747,1
+VA Long Beach,Shared 9,Random Forest,194,1,0.4948819872676517,0
+VA Long Beach,Shared 9,Random Forest,195,1,0.3261518502222479,0
+VA Long Beach,Shared 9,Random Forest,196,0,0.39160221372410475,0
+VA Long Beach,Shared 9,Random Forest,197,1,0.5674027425994318,1
+VA Long Beach,Shared 9,Random Forest,198,0,0.6660773242795872,1
+VA Long Beach,Shared 9,Random Forest,199,1,0.5042285281820871,1
