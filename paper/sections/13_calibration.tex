@@ -1,0 +1,13 @@
+\section{Model Calibration}
+Calibration metrics across Cleveland OOF and external hospitals expose pronounced divergence between internal probability fit and cross-site prevalence transfer (Table~\ref{tab:calibration}; Figure~\ref{fig:calibration_reliability}). Internally on Cleveland OOF ($n=303$), Logistic Regression and Random Forest exhibited slopes $>1$ ($1.428$ and $1.664$), indicating slightly conservative probability spread. Applying development-fitted Platt sigmoid scaling improved internal Cleveland calibration for both Logistic Regression (Brier $0.1170 \to 0.1142$, ECE $0.077 \to 0.052$, slope $1.195$) and Random Forest (Brier $0.1294 \to 0.1193$, ECE $0.099 \to 0.054$, slope $1.153$). Conversely, isotonic calibration exhibited classic small-sample overfitting \cite{niculescumizil2005predicting}, compressing slopes below $1$ ($0.722$ for LR, $0.542$ for RF) and failing to improve MLP internally (MLP uncalibrated Brier $0.1139$ vs.\ sigmoid $0.1216$ and isotonic $0.1228$).
+
+Externally, development-fitted recalibration could not eliminate systematic underprediction caused by higher disease prevalence and missingness shift: logistic calibration intercepts remained strongly positive across Hungary ($+0.864$--$+1.133$), VA Long Beach ($+1.418$--$+1.514$), and Switzerland ($+3.081$--$+3.308$ under $93.5\%$ prevalence), yielding external ECE values above $0.31$--$0.43$ in VA and Switzerland despite stable discrimination in Hungary.
+
+\input{tables_v2/tab_calibration}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{calibration_reliability_diagrams.png}
+\caption{Reliability curves comparing uncalibrated predictions against development-fitted Platt sigmoid and isotonic calibration across Cleveland OOF and zero-corrected external hospitals. Positive external calibration intercepts reflect prevalence shift ($74.5\%$ VA, $93.5\%$ Switzerland) and missingness attenuation. Source: \texttt{results/cross\_cohort\_v2/figures/}.}
+\label{fig:calibration_reliability}
+\end{figure*}

@@ -1,0 +1,21 @@
+\section{Feature Ablation and Missingness Analysis}
+\subsection{Physiological Zero Sanitization and Exploratory External Ablation}
+Sanitizing implausible zero vitals (\texttt{chol}=0 in $100\%$ of Switzerland and $24.5\%$ of VA; \texttt{trestbps}=0 in VA) prevented catastrophic uncalibrated Brier spikes (e.g., uncalibrated Logistic Regression Switzerland Brier fell from $0.3589$ raw to $0.2724$ zero-corrected; MLP Switzerland Brier fell from $0.6842$ to $0.4032$). Across exploratory schema exclusions (\texttt{F0\_All13} $\to$ \texttt{F4\_Shared9}; Table~\ref{tab:feature_ablation}, Figure~\ref{fig:ablation_fn}), removing predictors that were $83\%$--$99\%$ absent externally consistently raised sensitivity and reduced missed diagnoses:
+\begin{itemize}[leftmargin=*,nosep]
+  \item \textbf{Soft Voting (Calibrated):} Sensitivity rose from $0.566$ (Hungary), $0.530$ (Switzerland), and $0.483$ (VA) under \texttt{F0\_All13} to $0.736$, $0.757$, and $0.826$ under \texttt{F4\_Shared9}, cutting false negatives from $46 \to 28$ (Hungary), $54 \to 28$ (Switzerland), and $77 \to 26$ (VA Long Beach) while reducing VA Brier error ($0.2852 \to 0.1780$).
+  \item \textbf{Specificity Trade-Off:} Sensitivity gains came with predictable specificity declines (e.g., Soft Voting Hungary $0.952 \to 0.878$; VA Long Beach $0.843 \to 0.490$), underscoring that threshold-free ROC-AUC changes modestly ($0.895 \to 0.884$ Hungary; $0.718 \to 0.747$ VA) while operating points shift strongly.
+\end{itemize}
+
+\subsection{Isolated Cleveland Simulated MCAR Stress Test (Exp.\ C)}
+To isolate missingness mechanics without touching external data, Cleveland 5-fold CV underwent simulated MCAR masking (Table~\ref{tab:simulated_mcar}). When specialized auxiliary predictors (\texttt{ca}, \texttt{thal}, \texttt{slope}, \texttt{fbs}) were masked at $70\%$, train-time mask augmentation lowered Brier error for Logistic Regression ($0.1574 \to 0.1336$) and Random Forest ($0.1737 \to 0.1462$), matching \texttt{Shared9} robustness when complete predictors remained intact. Crucially, as a negative finding, mask-augmented MLP degraded severely even at $0\%$ test missingness (ROC-AUC $0.9200 \to 0.8276$; Brier $0.1139 \to 0.2204$), indicating sensitivity to doubled input dimensionality under small training sample size ($n=303$).
+
+\input{tables_v2/tab_feature_ablation}
+\input{tables_v2/tab_simulated_mcar}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.49\linewidth]{feature_ablation_curves.png}\hfill
+\includegraphics[width=0.49\linewidth]{false_negative_analysis.png}
+\caption{Left: Exploratory external sensitivity and discrimination trajectories from \texttt{F0\_All13} to \texttt{F4\_Shared9}. Right: False-negative reductions achieved by physiological zero correction and \texttt{Shared9} alignment. Source: \texttt{results/cross\_cohort\_v2/figures/}.}
+\label{fig:ablation_fn}
+\end{figure*}

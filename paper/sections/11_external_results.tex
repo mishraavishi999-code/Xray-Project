@@ -1,0 +1,14 @@
+\section{External Validation Results}
+Evaluating frozen Cleveland models across independent external hospitals exposed dramatic rank reversals and calibration shifts (Table~\ref{tab:external_validation}; Figure~\ref{fig:external_gen}). First, the top internal model (MLP Classifier, CV ROC-AUC $= 0.9189$) suffered severe cross-site generalization collapse: under zero-corrected external evaluation, MLP fell to $0.8337$ on Hungary (bootstrap $p < 0.001$ below Soft Voting), $0.6043$ on Switzerland ($95\%$ CI $[0.399, 0.808]$, $p = 0.036$), and $0.6461$ on VA Long Beach ($95\%$ CI $[0.562, 0.726]$, $p = 0.025$), accompanied by sharp Brier degradation ($0.4032$ Switzerland, $0.4081$ VA Long Beach).
+
+By contrast, Soft Voting (Calibrated) ($0.8956$ Hungary, $0.7750$ Switzerland, $0.7177$ VA Long Beach), Random Forest ($0.8979$, $0.7620$, $0.7321$), XGBoost ($0.8972$, $0.7636$, $0.7368$), and Logistic Regression ($0.8935$, $0.7478$, $0.7029$) generalized markedly better on Hungary while exhibiting a substantial transportability drop on VA Long Beach ($0.703$--$0.737$). Across all evaluated models, default thresholding ($p = 0.50$) on All-13 features yielded low sensitivity externally ($0.483$--$0.585$ for Soft Voting, corresponding to $44$ missed CAD cases in Hungary, $54$ in Switzerland, and $79$ in VA Long Beach). Subgroup auditing (Table~\ref{tab:subgroup_audit}) revealed lower VA Long Beach discrimination among patients $\le 60$ years ($0.650$--$0.656$) vs.\ $>60$ years ($0.780$) and highlighted numerous small-sample cells (e.g., Swiss females $n = 10$ with $0$ CAD-negative cases, making ROC-AUC undefined).
+
+\input{tables_v2/tab_external_validation}
+\input{tables_v2/tab_subgroup_audit}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{generalization_performance.png}
+\caption{Exploratory cross-hospital generalization performance (ROC-AUC and Brier score with $95\%$ bootstrap confidence intervals) of frozen Cleveland-trained models evaluated across Hungary ($n=294$), Switzerland ($n=123$, only $8$ CAD$-$ records), and VA Long Beach ($n=200$). Source: \texttt{results/cross\_cohort\_v2/figures/}.}
+\label{fig:external_gen}
+\end{figure*}

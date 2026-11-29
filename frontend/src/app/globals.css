@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #060d18;
+  --bg-surface: #0c1626;
+  --bg-elevated: #122035;
+  --border-subtle: #1e314d;
+  --border-strong: #2d466b;
+  --text-primary: #edf2f7;
+  --text-secondary: #9fb0c7;
+  --text-muted: #6c829f;
+  --accent-teal: #14b8a6;
+  --accent-teal-soft: rgba(20, 184, 166, 0.14);
+  --accent-coral: #e06c64;
+  --accent-coral-soft: rgba(224, 108, 100, 0.14);
+  --accent-amber: #d99b43;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  code,
+  pre,
+  .font-mono-num {
+    font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.swiss-grid-line {
+  border-color: var(--border-subtle);
+}
+
+.ecg-trace-path {
+  stroke-dasharray: 480;
+  stroke-dashoffset: 480;
+  animation: ecgSweep 4.8s linear infinite;
+}
+
+@keyframes ecgSweep {
+  0% {
+    stroke-dashoffset: 480;
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.95;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.35;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ecg-trace-path {
+    animation: none;
+    stroke-dashoffset: 0;
+    opacity: 0.75;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Soft Voting (Calibrated)",
+  "slug": "soft_voting_calibrated",
+  "family": "calibrated_ensemble",
+  "needs_scaling": true,
+  "description": "Calibrated soft-voting ensemble (LR, RF, SVM, XGBoost with inner sigmoid calibration).",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "selected_hyperparameters": {
+    "logistic_regression": {
+      "model__C": 0.1
+    },
+    "random_forest": {
+      "model__n_estimators": 300,
+      "model__min_samples_leaf": 4,
+      "model__max_depth": 5
+    },
+    "support_vector_machine": {
+      "model__gamma": 0.01,
+      "model__C": 1.0
+    },
+    "xgboost": {
+      "model__subsample": 0.8,
+      "model__n_estimators": 100,
+      "model__max_depth": 2,
+      "model__learning_rate": 0.03
+    }
+  },
+  "refit_time_sec": 8.572449899977073,
+  "single_sample_inference_ms": 54.23310003243387,
+  "internal_cv_roc_auc_mean": 0.9177171015712682,
+  "internal_cv_brier_mean": 0.11499585362256175,
+  "artifact_path": "artifacts/benchmark_v2/soft_voting_calibrated/pipeline.joblib",
+  "sha256": "2b0168ef214957e64d69a48d5dc5e00b1e64d939907e48b9fe89f1ca23d6fa7d",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

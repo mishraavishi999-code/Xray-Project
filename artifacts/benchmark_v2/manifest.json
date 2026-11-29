@@ -1,0 +1,454 @@
+{
+  "schema_version": "benchmark_v2.0",
+  "generated_utc": "2026-11-29T19:16:34.234379+00:00",
+  "seed": 42,
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "feature_schema": {
+    "age": {
+      "role": "continuous",
+      "unit": "years",
+      "min": 18,
+      "max": 120
+    },
+    "sex": {
+      "role": "binary",
+      "codes": {
+        "0": "Female",
+        "1": "Male"
+      }
+    },
+    "cp": {
+      "role": "nominal",
+      "codes": {
+        "1": "Typical angina",
+        "2": "Atypical angina",
+        "3": "Non-anginal pain",
+        "4": "Asymptomatic"
+      }
+    },
+    "trestbps": {
+      "role": "continuous",
+      "unit": "mm Hg",
+      "min": 60,
+      "max": 260
+    },
+    "chol": {
+      "role": "continuous",
+      "unit": "mg/dl",
+      "min": 50,
+      "max": 700
+    },
+    "fbs": {
+      "role": "binary",
+      "codes": {
+        "0": "<= 120 mg/dl",
+        "1": "> 120 mg/dl"
+      }
+    },
+    "restecg": {
+      "role": "nominal",
+      "codes": {
+        "0": "Normal",
+        "1": "ST-T wave abnormality",
+        "2": "Left ventricular hypertrophy"
+      }
+    },
+    "thalach": {
+      "role": "continuous",
+      "unit": "bpm",
+      "min": 40,
+      "max": 240
+    },
+    "exang": {
+      "role": "binary",
+      "codes": {
+        "0": "No",
+        "1": "Yes"
+      }
+    },
+    "oldpeak": {
+      "role": "continuous",
+      "unit": "mm / ST depression",
+      "min": -5.0,
+      "max": 10.0
+    },
+    "slope": {
+      "role": "nominal",
+      "codes": {
+        "1": "Upsloping",
+        "2": "Flat",
+        "3": "Downsloping"
+      }
+    },
+    "ca": {
+      "role": "continuous",
+      "unit": "vessels (0-3)",
+      "min": 0,
+      "max": 3
+    },
+    "thal": {
+      "role": "nominal",
+      "codes": {
+        "3": "Normal",
+        "6": "Fixed defect",
+        "7": "Reversible defect"
+      }
+    }
+  },
+  "primary_metric": "roc_auc",
+  "models": [
+    {
+      "name": "Dummy Classifier",
+      "slug": "dummy_classifier",
+      "family": "baseline",
+      "needs_scaling": false,
+      "description": "Stratified/prior class-frequency baseline (zero clinical discrimination).",
+      "training_cohort": "UCI Cleveland",
+      "training_samples": 303,
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "selected_hyperparameters": {},
+      "refit_time_sec": 0.00861979997716844,
+      "single_sample_inference_ms": 3.106400021351874,
+      "internal_cv_roc_auc_mean": 0.5,
+      "internal_cv_brier_mean": 0.24831334755954923,
+      "artifact_path": "artifacts/benchmark_v2/dummy_classifier/pipeline.joblib",
+      "sha256": "cfdaa44a865d764d5bac9018349eb4779571fe892b43ed184cfead6607ae7b50",
+      "disclaimer": "Educational research prototype only; not clinically validated."
+    },
+    {
+      "name": "Logistic Regression",
+      "slug": "logistic_regression",
+      "family": "linear",
+      "needs_scaling": true,
+      "description": "L2-regularized logistic regression with standardized numeric features.",
+      "training_cohort": "UCI Cleveland",
+      "training_samples": 303,
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "selected_hyperparameters": {
+        "model__C": 0.1
+      },
+      "refit_time_sec": 0.39658900001086295,
+      "single_sample_inference_ms": 2.8898000018671155,
+      "internal_cv_roc_auc_mean": 0.917047959756293,
+      "internal_cv_brier_mean": 0.11699067160791947,
+      "artifact_path": "artifacts/benchmark_v2/logistic_regression/pipeline.joblib",
+      "sha256": "98af6df62ccad65cf16342f98a9553de0b3adb7e13f6dfe83e276551fb2d8ef2",
+      "disclaimer": "Educational research prototype only; not clinically validated."
+    },
+    {
+      "name": "Random Forest",
+      "slug": "random_forest",
+      "family": "bagging_tree",
+      "needs_scaling": false,
+      "description": "Bootstrap-aggregated decision tree ensemble (unscaled features).",
+      "training_cohort": "UCI Cleveland",
+      "training_samples": 303,
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "selected_hyperparameters": {
+        "model__n_estimators": 200,
+        "model__min_samples_leaf": 4,
+        "model__max_depth": 7
+      },
+      "refit_time_sec": 5.355056200060062,
+      "single_sample_inference_ms": 8.09720007237047,
+      "internal_cv_roc_auc_mean": 0.9089228094436427,
+      "internal_cv_brier_mean": 0.12845927006849128,
+      "artifact_path": "artifacts/benchmark_v2/random_forest/pipeline.joblib",
+      "sha256": "218123446f1a8de2264d04f909179cb7dc550374f4ec81449a4e852db1efc525",
+      "disclaimer": "Educational research prototype only; not clinically validated."
+    },
+    {
+      "name": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "family": "kernel",
+      "needs_scaling": true,
+      "description": "RBF-kernel SVM with internal Platt probability scaling and z-scored inputs.",
+      "training_cohort": "UCI Cleveland",
+      "training_samples": 303,
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "selected_hyperparameters": {
+        "model__gamma": 0.01,
+        "model__C": 0.5
+      },
+      "refit_time_sec": 0.650774999987334,
+      "single_sample_inference_ms": 2.8426999924704432,
+      "internal_cv_roc_auc_mean": 0.9114049723424724,
+      "internal_cv_brier_mean": 0.11546016786633947,
+      "artifact_path": "artifacts/benchmark_v2/support_vector_machine/pipeline.joblib",
+      "sha256": "2344bb682264ce0d77e152ff11808657ac9b0e42b902d5f4265656f24c48f10a",
+      "disclaimer": "Educational research prototype only; not clinically validated."
+    },
+    {
+      "name": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "family": "distance",
+      "needs_scaling": true,
+      "description": "Distance-weighted/uniform k-NN classifier on standardized clinical space.",
+      "training_cohort": "UCI Cleveland",
+      "training_samples": 303,
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "selected_hyperparameters": {
+        "model__weights": "distance",
+        "model__n_neighbors": 15,
+        "model__metric": "manhattan"
+      },
+      "refit_time_sec": 0.8112587999785319,
+      "single_sample_inference_ms": 9.130200021900237,
+      "internal_cv_roc_auc_mean": 0.9166250801667466,
+      "internal_cv_brier_mean": 0.11553026085039612,
+      "artifact_path": "artifacts/benchmark_v2/k_nearest_neighbors/pipeline.joblib",
+      "sha256": "24a68336e95e096b9c9b96748533d59a4754e6a02cab9067e452f209f3214e19",
+      "disclaimer": "Educational research prototype only; not clinically validated."
+    },
+    {
+      "name": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "family": "boosting_tree",
+      "needs_scaling": false,
+      "description": "Scikit-learn shallow-tree gradient boosting classifier.",
+      "training_cohort": "UCI Cleveland",
+      "training_samples": 303,
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "selected_hyperparameters": {
+        "model__subsample": 0.8,
+        "model__n_estimators": 50,
+        "model__max_depth": 2,
+        "model__learning_rate": 0.05
+      },
+      "refit_time_sec": 2.7633202000288293,
+      "single_sample_inference_ms": 2.945499960333109,
+      "internal_cv_roc_auc_mean": 0.8966395101811768,
+      "internal_cv_brier_mean": 0.13429490001838498,
+      "artifact_path": "artifacts/benchmark_v2/gradient_boosting/pipeline.joblib",
+      "sha256": "3fdaa5376c28e3429c05090a35cacaf2d5b6e96cac1a49d58ae04013b7e5c2da",
+      "disclaimer": "Educational research prototype only; not clinically validated."
+    },
+    {
+      "name": "XGBoost",
+      "slug": "xgboost",
+      "family": "boosting_tree",
+      "needs_scaling": false,
+      "description": "Regularized XGBoost gradient-boosted trees.",
+      "training_cohort": "UCI Cleveland",
+      "training_samples": 303,
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "selected_hyperparameters": {
+        "model__subsample": 0.8,
+        "model__n_estimators": 100,
+        "model__max_depth": 2,
+        "model__learning_rate": 0.05
+      },
+      "refit_time_sec": 1.0011053999187425,
+      "single_sample_inference_ms": 3.6503999726846814,
+      "internal_cv_roc_auc_mean": 0.9011614157447492,
+      "internal_cv_brier_mean": 0.1275758266084781,
+      "artifact_path": "artifacts/benchmark_v2/xgboost/pipeline.joblib",
+      "sha256": "d1481ac81f9c0522af4e9dade1c8abe832ba45ebb4248dbe8481aa9473a2e363",
+      "disclaimer": "Educational research prototype only; not clinically validated."
+    },
+    {
+      "name": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "family": "neural",
+      "needs_scaling": true,
+      "description": "L2-regularized shallow multi-layer perceptron on standardized features.",
+      "training_cohort": "UCI Cleveland",
+      "training_samples": 303,
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "selected_hyperparameters": {
+        "model__learning_rate_init": 0.005,
+        "model__hidden_layer_sizes": [
+          64
+        ],
+        "model__alpha": 0.1
+      },
+      "refit_time_sec": 2.579913800000213,
+      "single_sample_inference_ms": 3.457800019532442,
+      "internal_cv_roc_auc_mean": 0.9189120871412537,
+      "internal_cv_brier_mean": 0.11562535781185652,
+      "artifact_path": "artifacts/benchmark_v2/mlp_classifier/pipeline.joblib",
+      "sha256": "88c7e7cda93474a946890521dc992cfef9342f3ecb06bd8ad205668b25cbbb1c",
+      "disclaimer": "Educational research prototype only; not clinically validated."
+    },
+    {
+      "name": "Soft Voting (Calibrated)",
+      "slug": "soft_voting_calibrated",
+      "family": "calibrated_ensemble",
+      "needs_scaling": true,
+      "description": "Calibrated soft-voting ensemble (LR, RF, SVM, XGBoost with inner sigmoid calibration).",
+      "training_cohort": "UCI Cleveland",
+      "training_samples": 303,
+      "feature_names": [
+        "age",
+        "sex",
+        "cp",
+        "trestbps",
+        "chol",
+        "fbs",
+        "restecg",
+        "thalach",
+        "exang",
+        "oldpeak",
+        "slope",
+        "ca",
+        "thal"
+      ],
+      "selected_hyperparameters": {
+        "logistic_regression": {
+          "model__C": 0.1
+        },
+        "random_forest": {
+          "model__n_estimators": 300,
+          "model__min_samples_leaf": 4,
+          "model__max_depth": 5
+        },
+        "support_vector_machine": {
+          "model__gamma": 0.01,
+          "model__C": 1.0
+        },
+        "xgboost": {
+          "model__subsample": 0.8,
+          "model__n_estimators": 100,
+          "model__max_depth": 2,
+          "model__learning_rate": 0.03
+        }
+      },
+      "refit_time_sec": 8.572449899977073,
+      "single_sample_inference_ms": 54.23310003243387,
+      "internal_cv_roc_auc_mean": 0.9177171015712682,
+      "internal_cv_brier_mean": 0.11499585362256175,
+      "artifact_path": "artifacts/benchmark_v2/soft_voting_calibrated/pipeline.joblib",
+      "sha256": "2b0168ef214957e64d69a48d5dc5e00b1e64d939907e48b9fe89f1ca23d6fa7d",
+      "disclaimer": "Educational research prototype only; not clinically validated."
+    }
+  ],
+  "disclaimer": "Internal model development only; not external clinical validation or diagnostic deployment."
+}

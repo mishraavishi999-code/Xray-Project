@@ -1,0 +1,6 @@
+\section{Ethical Considerations}
+\begin{itemize}[leftmargin=*,nosep]
+  \item \textbf{Educational Research Prototype Mandate:} Every CardioLens AI prediction payload, API schema, interactive interface, and manuscript table explicitly discloses that the system is an educational research prototype and must never be used for medical diagnosis, triage, or therapeutic decisions.
+  \item \textbf{Non-Causal Attribution Boundaries:} Post-hoc SHAP values and permutation importance summarize statistical model reliance on historical observational inputs \cite{ghassemi2021false}; they do not establish biological causation or justify clinical intervention on any individual predictor.
+  \item \textbf{Privacy, Local Processing, and Row-Level Safeguards:} All inference and local SHAP computation execute strictly on local host resources with zero external telemetry egress. Downloadable public artifacts cataloged in \texttt{results/manifest.json} contain only aggregate tables and metadata; row-level predictions are explicitly excluded (enforced via HTTP 403 guards). Preloaded interactive examples are synthetic vignettes clearly labeled as non-patient illustrations.
+\end{itemize}

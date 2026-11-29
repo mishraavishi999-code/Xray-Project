@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\caption{Internal nested $5\times 3$ stratified cross-validation performance on the Cleveland development cohort ($n = 303$, threshold $= 0.50$). Uncertainties report outer-fold SD and Nadeau--Bengio corrected 95\% confidence intervals.}
+\label{tab:internal_benchmark}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Model & ROC-AUC (SD) & NB 95\% CI & PR-AUC (AP) & Sens. & Spec. & F1 & MCC & Brier \\
+\midrule
+MLP Classifier & 0.9189 (0.027) & [0.869, 0.968] & 0.9160 & 0.791 & 0.897 & 0.826 & 0.696 & 0.1156 \\
+Soft Voting (Calibrated) & 0.9177 (0.025) & [0.871, 0.964] & 0.9146 & 0.791 & 0.903 & 0.829 & 0.702 & 0.1150 \\
+Logistic Regression & 0.9170 (0.026) & [0.870, 0.965] & 0.9147 & 0.791 & 0.915 & 0.836 & 0.716 & 0.1170 \\
+K-Nearest Neighbors & 0.9166 (0.022) & [0.875, 0.958] & 0.9152 & 0.806 & 0.891 & 0.832 & 0.704 & 0.1155 \\
+Support Vector Machine & 0.9114 (0.028) & [0.859, 0.963] & 0.9120 & 0.813 & 0.909 & 0.846 & 0.729 & 0.1155 \\
+Random Forest & 0.9089 (0.028) & [0.856, 0.961] & 0.9087 & 0.769 & 0.878 & 0.804 & 0.655 & 0.1285 \\
+XGBoost & 0.9012 (0.022) & [0.860, 0.943] & 0.8954 & 0.776 & 0.872 & 0.806 & 0.656 & 0.1276 \\
+Gradient Boosting & 0.8966 (0.018) & [0.863, 0.930] & 0.8934 & 0.748 & 0.866 & 0.785 & 0.621 & 0.1343 \\
+Dummy Classifier & 0.5000 (0.000) & [0.500, 0.500] & 0.4587 & 0.000 & 1.000 & 0.000 & 0.000 & 0.2483 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

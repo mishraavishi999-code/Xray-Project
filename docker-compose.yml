@@ -1,0 +1,27 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: cardiolens-api
+    environment:
+      CARDIOLENS_CORS_ORIGINS: "http://localhost:3000,http://127.0.0.1:3000"
+      CARDIOLENS_MAX_REQUEST_BYTES: "65536"
+      CARDIOLENS_LOG_LEVEL: "INFO"
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        NEXT_PUBLIC_CARDIOLENS_API_URL: "http://localhost:8000"
+    container_name: cardiolens-web
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "3000:3000"
+    restart: unless-stopped

@@ -1,0 +1,14 @@
+\section{Data Preprocessing}
+\subsection{Binary Target Definition and Scope}
+The raw UCI outcome variable (\texttt{num}) indexes angiographic coronary artery narrowing severity on an ordinal scale ($0$: $<50\%$ diameter narrowing; $1$--$4$: $>50\%$ narrowing in one or more major vessels). Following Detrano et al.\ \cite{detrano1989international} and standard UCI classification practice, we define a binary classification target $y = \mathbb{I}(\texttt{num} > 0)$ indicating angiographic CAD presence versus $<50\%$ narrowing at cross-sectional catheterization. This problem formulation represents diagnostic binary classification rather than longitudinal prediction of future cardiovascular events.
+
+\subsection{Missing Values, Invalid Codes, and Zero-Coding Audit}
+All \texttt{?} entries in raw UCI \texttt{.data} files are parsed explicitly as missing (\texttt{NaN}). Because \texttt{chol}=0\,\text{mg/dL} and \texttt{trestbps}=0\,\text{mm\,Hg} are physiologically incompatible with ambulatory life, evaluating them literally under Cleveland-standardized z-scores injects extreme negative outliers ($z < -4.0$). Rather than silently mutating raw hospital files, our pipeline evaluates both \textit{raw external} inputs (preserving literal zeros to benchmark unguarded failure) and \textit{zero-corrected external} inputs (reclassifying \texttt{chol}=0 and \texttt{trestbps}=0 as \texttt{NaN} prior to frozen training-fold imputation). Neither imputation nor scaling is applied globally prior to cross-validation splitting.
+
+\subsection{Leakage-Free Model-Appropriate ColumnTransformer}
+All learned transformations execute strictly inside \texttt{scikit-learn} \texttt{Pipeline} objects via \texttt{ColumnTransformer} \cite{pedregosa2011scikit}, fitted exclusively on each training fold:
+\begin{itemize}[leftmargin=*,nosep]
+  \item \textbf{Continuous Numerical Features} (\texttt{age}, \texttt{trestbps}, \texttt{chol}, \texttt{thalach}, \texttt{oldpeak}, \texttt{ca}): median imputation inside the training fold, followed by \texttt{StandardScaler} for scale-sensitive architectures (Logistic Regression, RBF SVM, KNN, MLP) and identity pass-through for scale-invariant tree ensembles (Random Forest, Gradient Boosting, XGBoost).
+  \item \textbf{Multi-Class Categorical Features} (\texttt{cp}, \texttt{restecg}, \texttt{thal}, plus \texttt{slope}): most-frequent imputation inside the training fold followed by one-hot encoding (\texttt{OneHotEncoder(handle\_unknown="ignore")}).
+  \item \textbf{Binary Indicators} (\texttt{sex}, \texttt{fbs}, \texttt{exang}): most-frequent imputation inside the training fold so external hospitals with missing fasting blood sugar (\texttt{fbs}, missing in $75.0\%$ of Switzerland and $2.7\%$ of Hungary) never fail inference.
+\end{itemize}

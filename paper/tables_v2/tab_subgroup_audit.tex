@@ -1,0 +1,33 @@
+\begin{table*}[t]
+\centering
+\caption{Exploratory subgroup performance audit for \texttt{Soft Voting (Calibrated)} across sex and age strata. Small-sample strata ($n<20$ or $\min(n_+, n_-) < 5$) are explicitly flagged.}
+\label{tab:subgroup_audit}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllrccc}
+\toprule
+Cohort & Axis & Subgroup & $n$ ($+/-$) & ROC-AUC & Brier & Small-Sample \\
+\midrule
+Cleveland OOF & sex & Female & 97 (25/72) & 0.924 & 0.086 & No \\
+Cleveland OOF & sex & Male & 206 (114/92) & 0.899 & 0.129 & No \\
+Cleveland OOF & age\_band & <50 & 87 (26/61) & 0.942 & 0.084 & No \\
+Cleveland OOF & age\_band & 50-60 & 137 (69/68) & 0.912 & 0.120 & No \\
+Cleveland OOF & age\_band & >60 & 79 (44/35) & 0.874 & 0.141 & No \\
+Hungary & sex & Female & 81 (12/69) & 0.835 & 0.088 & No \\
+Hungary & sex & Male & 213 (94/119) & 0.896 & 0.149 & No \\
+Hungary & age\_band & <50 & 161 (52/109) & 0.888 & 0.127 & No \\
+Hungary & age\_band & 50-60 & 124 (49/75) & 0.903 & 0.137 & No \\
+Hungary & age\_band & >60 & 9 (5/4) & 0.900 & 0.152 & Yes \\
+Switzerland & sex & Female & 10 (10/0) & -- & 0.512 & Yes \\
+Switzerland & sex & Male & 113 (105/8) & 0.793 & 0.257 & No \\
+Switzerland & age\_band & <50 & 25 (23/2) & 1.000 & 0.372 & Yes \\
+Switzerland & age\_band & 50-60 & 58 (54/4) & 0.773 & 0.269 & Yes \\
+Switzerland & age\_band & >60 & 40 (38/2) & 0.618 & 0.232 & Yes \\
+VA Long Beach & sex & Female & 6 (3/3) & 0.778 & 0.193 & Yes \\
+VA Long Beach & sex & Male & 194 (146/48) & 0.717 & 0.288 & No \\
+VA Long Beach & age\_band & <50 & 19 (10/9) & 0.656 & 0.294 & Yes \\
+VA Long Beach & age\_band & 50-60 & 88 (65/23) & 0.649 & 0.299 & No \\
+VA Long Beach & age\_band & >60 & 93 (74/19) & 0.780 & 0.270 & No \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

@@ -1,0 +1,38 @@
+{
+  "name": "MLP Classifier",
+  "slug": "mlp_classifier",
+  "family": "neural",
+  "needs_scaling": true,
+  "description": "L2-regularized shallow multi-layer perceptron on standardized features.",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "selected_hyperparameters": {
+    "model__learning_rate_init": 0.005,
+    "model__hidden_layer_sizes": [
+      64
+    ],
+    "model__alpha": 0.1
+  },
+  "refit_time_sec": 2.579913800000213,
+  "single_sample_inference_ms": 3.457800019532442,
+  "internal_cv_roc_auc_mean": 0.9189120871412537,
+  "internal_cv_brier_mean": 0.11562535781185652,
+  "artifact_path": "artifacts/benchmark_v2/mlp_classifier/pipeline.joblib",
+  "sha256": "88c7e7cda93474a946890521dc992cfef9342f3ecb06bd8ad205668b25cbbb1c",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

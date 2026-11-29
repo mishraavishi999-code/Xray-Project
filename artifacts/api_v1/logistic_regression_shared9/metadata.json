@@ -1,0 +1,30 @@
+{
+  "model_id": "logistic_regression_shared9",
+  "base_slug": "logistic_regression",
+  "name": "Logistic Regression (Shared9)",
+  "version": "v2.0.0",
+  "family": "linear",
+  "feature_set": "Shared9",
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak"
+  ],
+  "calibration_status": "uncalibrated_native_logit",
+  "calibration_method": null,
+  "explainer_supported": true,
+  "description": "Reduced 9-feature variant excluding ca, thal, slope, and fbs (Logistic Regression (Shared9)).",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "internal_cv_roc_auc_mean": null,
+  "internal_cv_brier_mean": null,
+  "artifact_path": "artifacts/api_v1/logistic_regression_shared9/pipeline.joblib",
+  "sha256": "1ab5e9d55d7129b55fc99e2b3644d1cf346d8d43fa36f69ccaa0704302ab33d0",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

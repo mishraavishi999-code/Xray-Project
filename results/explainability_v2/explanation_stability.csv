@@ -1,0 +1,12 @@
+model,slug,method,spearman_mean,spearman_min,kendall_mean,top3_jaccard_mean
+Logistic Regression,logistic_regression,permutation_roc_auc,0.6357142857142858,0.3626373626373627,0.49230769230769217,0.56
+Logistic Regression,logistic_regression,shap_mean_abs,0.9489010989010989,0.9065934065934067,0.846153846153846,0.8
+Random Forest,random_forest,permutation_roc_auc,0.6175824175824175,0.41208791208791207,0.4666666666666665,1.0
+Random Forest,random_forest,shap_mean_abs,0.9445054945054945,0.9065934065934067,0.8358974358974358,1.0
+Support Vector Machine,support_vector_machine,permutation_roc_auc,0.5648351648351648,0.2967032967032967,0.41538461538461535,0.53
+K-Nearest Neighbors,k_nearest_neighbors,permutation_roc_auc,0.4230769230769231,0.03296703296703297,0.32820512820512815,0.62
+Gradient Boosting,gradient_boosting,permutation_roc_auc,0.6031170826796106,0.4010989010989011,0.46284956974089997,0.8
+Gradient Boosting,gradient_boosting,shap_mean_abs,0.8474299102900545,0.7812937239906358,0.7043067147319004,1.0
+XGBoost,xgboost,permutation_roc_auc,0.6368131868131868,0.35714285714285715,0.4923076923076922,1.0
+XGBoost,xgboost,shap_mean_abs,0.8824175824175825,0.8131868131868131,0.7589743589743588,1.0
+MLP Classifier,mlp_classifier,permutation_roc_auc,0.6505494505494506,0.32967032967032966,0.48205128205128195,0.56

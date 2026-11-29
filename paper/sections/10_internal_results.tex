@@ -1,0 +1,14 @@
+\section{Internal Validation Results}
+Across Cleveland nested $5\times 3$ stratified cross-validation ($n=303$, threshold $=0.50$), all classical ML learners substantially outperformed the Dummy prior baseline (ROC-AUC $= 0.5000$, Brier $= 0.2483$; Table~\ref{tab:internal_benchmark}). MLP Classifier achieved the highest mean outer ROC-AUC ($0.9189 \pm 0.027$; NB 95\% CI $[0.869, 0.968]$) and PR-AUC ($0.9160$), marginally ahead of Soft Voting (Calibrated) ($0.9177 \pm 0.025$, lowest overall Brier $= 0.1150$), Logistic Regression ($0.9170$, sensitivity $0.791$, specificity $0.915$, MCC $0.716$), K-Nearest Neighbors ($0.9166$), and RBF SVM ($0.9114$, highest F1 $= 0.846$ and MCC $= 0.729$). Tree ensembles ranked slightly lower in linear-separable Cleveland feature space (Random Forest $0.9089$, XGBoost $0.9012$, Gradient Boosting $0.8966$).
+
+Importantly, Nadeau--Bengio 95\% confidence intervals among the top five models overlapped substantially (spanning roughly $[0.859, 0.968]$), and paired OOF bootstrap comparison between Soft Voting (Calibrated) and MLP ($p = 0.364$), Logistic Regression ($p = 0.641$), or RBF SVM ($p = 0.126$) showed no statistically significant internal ROC-AUC difference. Only vs.\ Random Forest did Soft Voting show a modest internal improvement ($\Delta\text{ROC-AUC} = +0.0104$, $p = 0.009$; $\Delta\text{Brier} = -0.0135$, $p < 0.001$). Pooled OOF discrimination curves and outer-fold dispersion appear in Figure~\ref{fig:internal_roc_pr}.
+
+\input{tables_v2/tab_internal_benchmark}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.49\linewidth]{roc_curves.png}\hfill
+\includegraphics[width=0.49\linewidth]{pr_curves.png}
+\caption{Internal nested $5\times 3$ cross-validation pooled out-of-fold ROC curves (left) and Precision--Recall (Average Precision) curves (right) on the Cleveland development cohort ($n=303$). Source: \texttt{results/benchmark\_v2/figures/}.}
+\label{fig:internal_roc_pr}
+\end{figure*}

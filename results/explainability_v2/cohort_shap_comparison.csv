@@ -1,0 +1,157 @@
+cohort,n,model,slug,feature,mean_abs_shap,share_pct,scale,heavily_imputed_cohort
+Cleveland OOF,303,Logistic Regression,logistic_regression,age,0.032079986877563485,1.0889104368880163,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,sex,0.19153298012641934,6.501320024347951,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,cp,0.41392943924461095,14.050257821143301,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,trestbps,0.14108907893394748,4.789072114288882,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,chol,0.06931232663810874,2.3527103103029785,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,fbs,0.014817418312124693,0.5029566099695877,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,restecg,0.132134794448279,4.48513140918441,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,thalach,0.27496289239687643,9.333232099832326,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,exang,0.17362719967144785,5.89353326644,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,oldpeak,0.28800922280973695,9.776071599856845,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,slope,0.23705281779076243,8.046427461808227,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,ca,0.5509215356921946,18.700263575892333,log_odds,False
+Cleveland OOF,303,Logistic Regression,logistic_regression,thal,0.42659325133867987,14.480113270045146,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,age,0.03408920487832246,1.111352986714114,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,sex,0.21912683120165286,7.143823365619681,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,cp,0.4197216166207705,13.683477625393184,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,trestbps,0.15838443515799713,5.163541235125754,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,chol,0.09218687457754687,3.0054135543286344,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,fbs,0.016009682882085794,0.5219367524370208,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,restecg,0.14278096219491287,4.6548474611719985,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,thalach,0.3103932682097704,10.119229442639284,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,exang,0.1989405081186925,6.4857226405044965,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,oldpeak,0.2788508500203538,9.090905057012876,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,slope,0.27041954201644086,8.816033309035737,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,ca,0.5521676297060389,18.001392130764692,log_odds,False
+Hungary,294,Logistic Regression,logistic_regression,thal,0.37428930571493085,12.202324439252521,log_odds,False
+Switzerland,123,Logistic Regression,logistic_regression,age,0.029172312217818124,0.8877456898277877,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,sex,0.18732102858092692,5.700385848580611,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,cp,0.46962861610979156,14.291317625368473,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,trestbps,0.21118587225030466,6.426619406884706,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,chol,0.022609447633578153,0.6880304699960214,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,fbs,0.014564700563910559,0.4432199289758938,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,restecg,0.12983701029206737,3.951083664753458,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,thalach,0.46238266443457693,14.070815310696162,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,exang,0.21739462142261076,6.615558503511062,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,oldpeak,0.2829488933497709,8.61044742142104,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,slope,0.2541873829622719,7.735202885136246,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,ca,0.5578581240005016,16.97623902483726,log_odds,True
+Switzerland,123,Logistic Regression,logistic_regression,thal,0.4470207150726699,13.603334220011273,log_odds,True
+VA Long Beach,200,Logistic Regression,logistic_regression,age,0.02881009419522251,0.9682989948261065,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,sex,0.17891945992453862,6.013431682166791,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,cp,0.4749097413978853,15.961580066786272,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,trestbps,0.12487693804866729,4.197078036958935,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,chol,0.06843265346677169,2.3000018367224406,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,fbs,0.030364750253640473,1.0205505386241154,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,restecg,0.08894768781595262,2.9895062515476116,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,thalach,0.33845816664769907,11.375481813245862,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,exang,0.22226536167473793,7.470274995838053,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,oldpeak,0.2365147330001437,7.949192275240159,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,slope,0.2374847324230432,7.981793677367168,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,ca,0.5521676297060369,18.558195512895303,log_odds,False
+VA Long Beach,200,Logistic Regression,logistic_regression,thal,0.39317843484613246,13.214614317781182,log_odds,False
+Cleveland OOF,303,Random Forest,random_forest,age,0.02140250362980817,4.270584021674692,probability,False
+Cleveland OOF,303,Random Forest,random_forest,sex,0.01847642648903867,3.6867243714348015,probability,False
+Cleveland OOF,303,Random Forest,random_forest,cp,0.08784230860349392,17.527760585290963,probability,False
+Cleveland OOF,303,Random Forest,random_forest,trestbps,0.009151580877200123,1.8260758527709127,probability,False
+Cleveland OOF,303,Random Forest,random_forest,chol,0.012310648359528054,2.4564256168345984,probability,False
+Cleveland OOF,303,Random Forest,random_forest,fbs,0.0011132389399795698,0.22213197631521364,probability,False
+Cleveland OOF,303,Random Forest,random_forest,restecg,0.012577540944092943,2.509680470886292,probability,False
+Cleveland OOF,303,Random Forest,random_forest,thalach,0.034025492503142164,6.789333020420721,probability,False
+Cleveland OOF,303,Random Forest,random_forest,exang,0.03244594463875108,6.474155320287355,probability,False
+Cleveland OOF,303,Random Forest,random_forest,oldpeak,0.0425715261536418,8.494580004034717,probability,False
+Cleveland OOF,303,Random Forest,random_forest,slope,0.04009817765190653,8.001056312870258,probability,False
+Cleveland OOF,303,Random Forest,random_forest,ca,0.07794712366999725,15.553308465135629,probability,False
+Cleveland OOF,303,Random Forest,random_forest,thal,0.11119853533014472,22.188183982043842,probability,False
+Hungary,294,Random Forest,random_forest,age,0.022217812740335793,4.158832016387977,probability,False
+Hungary,294,Random Forest,random_forest,sex,0.021938563173878434,4.106560802694788,probability,False
+Hungary,294,Random Forest,random_forest,cp,0.08464882988001654,15.844955935544148,probability,False
+Hungary,294,Random Forest,random_forest,trestbps,0.009836471709779655,1.8412358566988234,probability,False
+Hungary,294,Random Forest,random_forest,chol,0.01765075051810711,3.3039483780828314,probability,False
+Hungary,294,Random Forest,random_forest,fbs,0.0006276017616961607,0.11747737414965907,probability,False
+Hungary,294,Random Forest,random_forest,restecg,0.010863156821607762,2.0334154813865357,probability,False
+Hungary,294,Random Forest,random_forest,thalach,0.04963539882985664,9.29098143963717,probability,False
+Hungary,294,Random Forest,random_forest,exang,0.04029675628377673,7.542931527427265,probability,False
+Hungary,294,Random Forest,random_forest,oldpeak,0.04318014946014922,8.082658277214936,probability,False
+Hungary,294,Random Forest,random_forest,slope,0.044181985068973854,8.270186458041366,probability,False
+Hungary,294,Random Forest,random_forest,ca,0.07648654735687925,14.317102483867501,probability,False
+Hungary,294,Random Forest,random_forest,thal,0.11266800723403365,21.089713968867013,probability,False
+Switzerland,123,Random Forest,random_forest,age,0.019493042037653487,3.4106778051770696,probability,True
+Switzerland,123,Random Forest,random_forest,sex,0.019677336632632193,3.4429236436405484,probability,True
+Switzerland,123,Random Forest,random_forest,cp,0.09767034821873644,17.089281819127514,probability,True
+Switzerland,123,Random Forest,random_forest,trestbps,0.010965868448861087,1.9186868863657482,probability,True
+Switzerland,123,Random Forest,random_forest,chol,0.005422765590686855,0.9488157983298529,probability,True
+Switzerland,123,Random Forest,random_forest,fbs,0.0007438823560064595,0.13015634175482813,probability,True
+Switzerland,123,Random Forest,random_forest,restecg,0.010567413318096994,1.848969596051034,probability,True
+Switzerland,123,Random Forest,random_forest,thalach,0.05760605683983334,10.079273369844916,probability,True
+Switzerland,123,Random Forest,random_forest,exang,0.04670655859613191,8.172199210996292,probability,True
+Switzerland,123,Random Forest,random_forest,oldpeak,0.05158257746287131,9.025351289275738,probability,True
+Switzerland,123,Random Forest,random_forest,slope,0.044410934636112176,7.770536213792059,probability,True
+Switzerland,123,Random Forest,random_forest,ca,0.08498636793738247,14.869978647085253,probability,True
+Switzerland,123,Random Forest,random_forest,thal,0.12169670653740916,21.293149378559143,probability,True
+VA Long Beach,200,Random Forest,random_forest,age,0.024065773118139986,4.366162044564169,probability,False
+VA Long Beach,200,Random Forest,random_forest,sex,0.021179308044732118,3.8424816215581865,probability,False
+VA Long Beach,200,Random Forest,random_forest,cp,0.0980906125566238,17.79620822361852,probability,False
+VA Long Beach,200,Random Forest,random_forest,trestbps,0.008434828837623415,1.5302990409839383,probability,False
+VA Long Beach,200,Random Forest,random_forest,chol,0.015368365193647837,2.788224274620453,probability,False
+VA Long Beach,200,Random Forest,random_forest,fbs,0.0010474554570223723,0.19003587532267766,probability,False
+VA Long Beach,200,Random Forest,random_forest,restecg,0.00734253404223866,1.3321281343742901,probability,False
+VA Long Beach,200,Random Forest,random_forest,thalach,0.04838812096065997,8.778873469349083,probability,False
+VA Long Beach,200,Random Forest,random_forest,exang,0.04667732951491188,8.468491058614893,probability,False
+VA Long Beach,200,Random Forest,random_forest,oldpeak,0.03994694528109367,7.247422944876214,probability,False
+VA Long Beach,200,Random Forest,random_forest,slope,0.04207384224274804,7.633297802961467,probability,False
+VA Long Beach,200,Random Forest,random_forest,ca,0.0840009490174969,15.239973945865545,probability,False
+VA Long Beach,200,Random Forest,random_forest,thal,0.1145722075495334,20.786401563290568,probability,False
+Cleveland OOF,303,XGBoost,xgboost,age,0.1305536654671783,3.5198041193972776,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,sex,0.25777268550503174,6.9497042236382915,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,cp,0.7018808792083964,18.923124074099515,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,trestbps,0.0776311627815081,2.0929821125600494,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,chol,0.1607838339393608,4.334827360128975,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,fbs,0.0028158181626272848,0.07591612485810202,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,restecg,0.06680977551678423,1.8012311047605474,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,thalach,0.21662416508599575,5.840315749865888,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,exang,0.18534721411985927,4.997070633316705,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,oldpeak,0.3322716261323222,8.958239772390032,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,slope,0.24968071579287696,6.7315399290935245,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,ca,0.745794386556833,20.107058232586002,log_odds,False
+Cleveland OOF,303,XGBoost,xgboost,thal,0.5811514270894549,15.668186563305083,log_odds,False
+Hungary,294,XGBoost,xgboost,age,0.10506123129981665,3.116608474063394,log_odds,False
+Hungary,294,XGBoost,xgboost,sex,0.16828306769432666,4.992064421183283,log_odds,False
+Hungary,294,XGBoost,xgboost,cp,0.6271515684186475,18.604254571106633,log_odds,False
+Hungary,294,XGBoost,xgboost,trestbps,0.048703958061808834,1.444787639911531,log_odds,False
+Hungary,294,XGBoost,xgboost,chol,0.19784213952264007,5.868925015770003,log_odds,False
+Hungary,294,XGBoost,xgboost,fbs,0.0053922808150995245,0.15996031909153888,log_odds,False
+Hungary,294,XGBoost,xgboost,restecg,0.06985491977966561,2.072224285274528,log_odds,False
+Hungary,294,XGBoost,xgboost,thalach,0.16980865027606615,5.037320349971747,log_odds,False
+Hungary,294,XGBoost,xgboost,exang,0.2387619908062779,7.082799569591477,log_odds,False
+Hungary,294,XGBoost,xgboost,oldpeak,0.28862472504874703,8.56196194145225,log_odds,False
+Hungary,294,XGBoost,xgboost,slope,0.23838646581307762,7.0716597384515705,log_odds,False
+Hungary,294,XGBoost,xgboost,ca,0.6441025258529753,19.107099406729706,log_odds,False
+Hungary,294,XGBoost,xgboost,thal,0.5690380160500403,16.88033426740233,log_odds,False
+Switzerland,123,XGBoost,xgboost,age,0.1086418700548328,3.2522199529525206,log_odds,True
+Switzerland,123,XGBoost,xgboost,sex,0.12641721866964326,3.784329197819131,log_odds,True
+Switzerland,123,XGBoost,xgboost,cp,0.6408253732341819,19.18325838959308,log_odds,True
+Switzerland,123,XGBoost,xgboost,trestbps,0.08477159773900621,2.5376577324314638,log_odds,True
+Switzerland,123,XGBoost,xgboost,chol,0.05000688237842263,1.4969677949576248,log_odds,True
+Switzerland,123,XGBoost,xgboost,fbs,0.00527459172516819,0.15789614486212689,log_odds,True
+Switzerland,123,XGBoost,xgboost,restecg,0.06297258614766889,1.8850991892454079,log_odds,True
+Switzerland,123,XGBoost,xgboost,thalach,0.18194987337157978,5.4467122879749565,log_odds,True
+Switzerland,123,XGBoost,xgboost,exang,0.27308451111723736,8.174849120781095,log_odds,True
+Switzerland,123,XGBoost,xgboost,oldpeak,0.3273242881930456,9.798529614872454,log_odds,True
+Switzerland,123,XGBoost,xgboost,slope,0.1946078189232243,5.825630867576613,log_odds,True
+Switzerland,123,XGBoost,xgboost,ca,0.6803184573243304,20.365493157981984,log_odds,True
+Switzerland,123,XGBoost,xgboost,thal,0.6043499012182398,18.091356548951566,log_odds,True
+VA Long Beach,200,XGBoost,xgboost,age,0.1250798294087872,3.7266051844561248,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,sex,0.1260389891266823,3.7551822107786297,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,cp,0.6709257194201927,19.98943615604735,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,trestbps,0.04975557911442593,1.4824084743307966,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,chol,0.1614183926861733,4.809269583226726,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,fbs,0.011230278678704053,0.3345928351898237,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,restecg,0.0678249683137983,2.020764496949468,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,thalach,0.15074927276582456,4.491395807761195,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,exang,0.27334276143461467,8.143923418432696,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,oldpeak,0.27770129878481387,8.273780869971215,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,slope,0.20712331527844072,6.170993550173101,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,ca,0.6757413236796856,20.1329113741104,log_odds,False
+VA Long Beach,200,XGBoost,xgboost,thal,0.5594696934521198,16.668736038572476,log_odds,False

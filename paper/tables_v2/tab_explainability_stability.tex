@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Five-fold cross-validation rank stability comparing analytical SHAP importance against held-out permutation ROC-AUC drops on Cleveland ($n=303$).}
+\label{tab:explainability_stability}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llcccc}
+\toprule
+Model & Attribution Method & Mean $\rho$ & Min $\rho$ & Mean $\tau$ & Top-3 Jaccard \\
+\midrule
+Logistic Regression & permutation\_roc\_auc & 0.6357 & 0.3626 & 0.4923 & 0.56 \\
+Logistic Regression & shap\_mean\_abs & 0.9489 & 0.9066 & 0.8462 & 0.80 \\
+Random Forest & permutation\_roc\_auc & 0.6176 & 0.4121 & 0.4667 & 1.00 \\
+Random Forest & shap\_mean\_abs & 0.9445 & 0.9066 & 0.8359 & 1.00 \\
+Support Vector Machine & permutation\_roc\_auc & 0.5648 & 0.2967 & 0.4154 & 0.53 \\
+K-Nearest Neighbors & permutation\_roc\_auc & 0.4231 & 0.0330 & 0.3282 & 0.62 \\
+Gradient Boosting & permutation\_roc\_auc & 0.6031 & 0.4011 & 0.4628 & 0.80 \\
+Gradient Boosting & shap\_mean\_abs & 0.8474 & 0.7813 & 0.7043 & 1.00 \\
+XGBoost & permutation\_roc\_auc & 0.6368 & 0.3571 & 0.4923 & 1.00 \\
+XGBoost & shap\_mean\_abs & 0.8824 & 0.8132 & 0.7590 & 1.00 \\
+MLP Classifier & permutation\_roc\_auc & 0.6505 & 0.3297 & 0.4821 & 0.56 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

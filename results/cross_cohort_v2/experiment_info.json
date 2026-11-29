@@ -1,0 +1,61 @@
+{
+  "timestamp_utc": "2026-11-29T19:31:41.039283+00:00",
+  "seed": 42,
+  "decision_threshold": 0.5,
+  "bootstrap_replicates": 2000,
+  "development_cohort": "UCI Cleveland (n = 303)",
+  "external_cohorts": {
+    "Hungary": 294,
+    "Switzerland": 123,
+    "VA Long Beach": 200
+  },
+  "zero_coded_fields_reclassified_as_missing": [
+    "chol",
+    "trestbps"
+  ],
+  "ablation_configurations": {
+    "F0_All13": {
+      "excluded": [],
+      "justification": "Complete 13-feature Cleveland reference schema."
+    },
+    "F1_No_ca": {
+      "excluded": [
+        "ca"
+      ],
+      "justification": "Excludes fluoroscopy vessel count (ca), missing in 98.98% Hungary, 95.93% Switzerland, and 99.00% VA."
+    },
+    "F2_No_ca_thal": {
+      "excluded": [
+        "ca",
+        "thal"
+      ],
+      "justification": "Excludes ca and thallium stress defect (thal), missing in 90.48% Hungary, 42.28% Switzerland, and 83.00% VA."
+    },
+    "F3_No_ca_thal_slope": {
+      "excluded": [
+        "ca",
+        "thal",
+        "slope"
+      ],
+      "justification": "Excludes ca, thal, and exercise ST slope (slope), missing in 64.63% Hungary, 13.82% Switzerland, and 51.00% VA."
+    },
+    "F4_Shared9": {
+      "excluded": [
+        "ca",
+        "thal",
+        "slope",
+        "fbs"
+      ],
+      "justification": "Retains the 9 consistently collected clinical predictors (excluding fbs, missing in 60.98% Switzerland)."
+    }
+  },
+  "simulated_missingness_assumption": "Controlled MCAR masking applied exclusively to Cleveland held-out outer CV folds; separated from natural hospital missingness.",
+  "exploratory_disclosure": "Hungary, Switzerland, and VA Long Beach cohorts were previously inspected when formulating Shared9, ablation subsets, masking probabilities, and zero-correction rules. Accordingly, all Phase 4 external results are exploratory cross-cohort robustness evaluations and must not be used retrospectively to select deployment models or optimize thresholds.",
+  "software_versions": {
+    "python": "3.11.9",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0",
+    "pandas": "2.3.3",
+    "numpy": "2.3.3"
+  }
+}

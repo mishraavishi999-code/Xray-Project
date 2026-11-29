@@ -1,0 +1,14 @@
+\section{Explainability Analysis}
+Using \texttt{ModelExplainabilityEngine}, analytical SHAP additivity passed within floating-point precision across all folds ($\max |\sum \phi_j + \phi_0 - f(x)| \le 3.16 \times 10^{-6}$; $\le 8.88 \times 10^{-16}$ for Logistic Regression and $1.33 \times 10^{-15}$ for Random Forest). Top five global OOF SHAP drivers converged consistently on \texttt{ca} ($0.5509$ log-odds in LR; $0.0779$ prob.\ in RF), \texttt{thal} ($0.4266$; $0.1112$), \texttt{cp} ($0.4139$; $0.0878$), \texttt{oldpeak} ($0.2880$; $0.0426$), and \texttt{thalach} / \texttt{slope}. Across the five outer CV folds (Table~\ref{tab:explainability_stability}), analytical SHAP importance proved substantially more rank-stable (Spearman $\rho = 0.8474$--$0.9489$; Top-3 Jaccard $0.80$--$1.00$) than held-out permutation ROC-AUC drops ($\rho = 0.4231$--$0.6505$).
+
+Cross-cohort explanation auditing quantified the exact mechanical cause of \texttt{All13} external underprediction (Figure~\ref{fig:shap_audit}): because median training imputation assigns \texttt{ca} $= 0$ (normal fluoroscopy) whenever \texttt{ca} is unrecorded ($99.0\%$ of Hungary and VA records), Logistic Regression applies a constant negative log-odds offset of $\phi_{\texttt{ca}} \approx -0.552$ per imputed patient, retaining $18.00\%$ attribution share in Hungary ($18.56\%$ VA Long Beach; $16.98\%$ Switzerland) and $14.32\%$--$15.24\%$ in Random Forest---directly driving the elevated false-negative counts observed prior to \texttt{F1\_No\_ca}--\texttt{F4\_Shared9} exclusion. In accordance with transparent guardrails, non-analytical models (Soft Voting, SVM, KNN, MLP) return \texttt{status="unavailable"} for exact SHAP attributions, and all explanations are documented strictly as \textit{model-reliance associations}, never causal physiological effects \cite{ghassemi2021false}.
+
+\input{tables_v2/tab_explainability_stability}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.49\linewidth]{shap_stability_folds.png}\hfill
+\includegraphics[width=0.49\linewidth]{cohort_explanation_shift.png}
+\caption{Left: Cross-fold rank stability ($\rho$, Top-3 Jaccard) contrasting analytical SHAP with held-out permutation ROC-AUC importance. Right: Attribution share (\%) shifts across cohorts showing heavy attribution weight retained by median-imputed \texttt{ca} in external hospitals. Source: \texttt{results/explainability\_v2/figures/}.}
+\label{fig:shap_audit}
+\end{figure*}

@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-11-29T19:16:34.234379+00:00",
+  "seed": 42,
+  "development_cohort": "UCI Cleveland (data/heart_cleveland.csv)",
+  "samples": 303,
+  "positive_cases": 139,
+  "positive_prevalence": 0.45874587458745875,
+  "outer_cv": "5-fold StratifiedKFold(shuffle=True, random_state=42)",
+  "inner_cv": "3-fold StratifiedKFold(shuffle=True, random_state=42+fold)",
+  "primary_selection_metric": "roc_auc",
+  "pr_auc_definition": "average_precision_score (weighted mean precision across recall thresholds)",
+  "decision_threshold": 0.5,
+  "uncertainty_methods": {
+    "fold_ci": "Nadeau & Bengio (2003) corrected resampled t-interval (df = K - 1 = 4)",
+    "oof_ci": "Stratified patient-level bootstrap on pooled OOF predictions (2000 resamples, conditional on OOF predictions)"
+  },
+  "external_data_used_for_selection": false,
+  "software_versions": {
+    "python": "3.11.9",
+    "scikit_learn": "1.7.2",
+    "xgboost": "3.2.0",
+    "pandas": "2.3.3",
+    "numpy": "2.3.3"
+  },
+  "disclaimer": "Internal model development only; not external clinical validation or diagnostic deployment."
+}

@@ -1,0 +1,20 @@
+\section{Proposed Methodology}
+\subsection{Shared Nine-Model Benchmarking Registry}
+To avoid arbitrary baseline selection, \texttt{src/models/benchmark\_registry.py} defines a deterministic seed-pinned ($\texttt{SEED}=42$) registry spanning nine estimators:
+\begin{enumerate}[leftmargin=*,nosep]
+  \item \textbf{Dummy Classifier (\texttt{prior}):} class-prevalence reference floor verifying metric baselines.
+  \item \textbf{Logistic Regression:} $L_2$-penalized linear log-odds model (\texttt{C} tuned over $\{0.05, 0.2, 1.0, 5.0\}$).
+  \item \textbf{Random Forest:} variance-reducing bagged ensemble (\texttt{n\_estimators}, \texttt{max\_depth}, \texttt{min\_samples\_leaf}).
+  \item \textbf{Support Vector Machine (RBF):} radial-basis margin classifier with inner Platt probability estimates (\texttt{probability=True}).
+  \item \textbf{K-Nearest Neighbors:} distance-weighted Euclidean neighborhood classifier ($k \in \{5, 9, 15, 21\}$).
+  \item \textbf{Gradient Boosting:} depth-constrained shallow sequential trees with shrinkage.
+  \item \textbf{XGBoost:} regularized histogram gradient-boosted decision trees \cite{chen2016xgboost}.
+  \item \textbf{MLP Classifier:} L2-regularized two-layer feedforward neural network with early stopping.
+  \item \textbf{Soft Voting (Calibrated) Ensemble:} equal-weighted probability average over four top diverse base learners---Logistic Regression, RBF SVM, Random Forest, and Gradient Boosting---each calibrated inside nested folds via 3-fold inner Platt sigmoid scaling (\texttt{CalibratedClassifierCV}) before averaging.
+\end{enumerate}
+
+\subsection{Predefined Feature-Availability Variants}
+Motivated by external missingness audits showing near-complete absence of \texttt{ca} ($95.9\%$--$99.0\%$) and \texttt{thal} ($42.3\%$--$90.5\%$), we evaluate five progressive schemas defined strictly from schema structure (labeled \textit{exploratory} in external testing): \texttt{F0\_All13} (all 13 features), \texttt{F1\_No\_ca} ($12$ features), \texttt{F2\_No\_ca\_thal} ($11$ features), \texttt{F3\_No\_ca\_thal\_slope} ($10$ features), and \texttt{F4\_Shared9} ($9$ universally shared predictors excluding \texttt{fbs}, \texttt{slope}, \texttt{ca}, and \texttt{thal}). Each variant uses an independently constructed subset \texttt{ColumnTransformer} re-trained solely on Cleveland ($n=303$).
+
+\subsection{Modular Explainability Engine (\texttt{ModelExplainabilityEngine})}
+In \texttt{src/explainability\_v2.py}, we map post-hoc feature attributions back from transformed design-matrix columns to the original 13 clinical variables by summing one-hot indicator contributions per parent variable. We compute analytical SHAP values using \texttt{shap.LinearExplainer} (interventional correlation-aware on Logistic Regression in log-odds space) and \texttt{shap.TreeExplainer} (exact/interventional tree-path expectations for Random Forest, Gradient Boosting, and XGBoost in probability or log-odds margin space), cross-checked against additivity errors ($|\sum \phi_j + \phi_0 - f(x)|$). Architectures lacking exact analytical support inside the validated engine (e.g., Soft Voting (Calibrated), RBF SVM, KNN, MLP) explicitly return \texttt{status="unavailable"} for SHAP while still reporting model-agnostic 5-fold permutation ROC-AUC importance.

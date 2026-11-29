@@ -1,0 +1,9 @@
+\section{Limitations}
+Following TRIPOD+AI reporting discipline \cite{collins2024tripodai}, several critical limitations constrain interpretation of these results:
+\begin{enumerate}[leftmargin=*,nosep]
+  \item \textbf{Historical Cohort Provenance:} All four cohorts were collected in 1988--1989 during angiographic referral evaluations \cite{detrano1989international}; contemporary risk factor distributions, diagnostic modalities (coronary CT angiography, high-sensitivity troponin), and preventive therapies differ substantially.
+  \item \textbf{Small Sample Sizes and Event Imbalance:} Cleveland provides only $303$ observations ($139$ CAD$+$) for development, and Switzerland includes only $8$ CAD-negative cases among $123$ patients, resulting in wide external ROC-AUC intervals ($[0.602, 0.932]$ for Soft Voting) and undefined female ROC-AUC strata \cite{riley2021minimum_ext}.
+  \item \textbf{Referral Selection Bias and Male Predominance:} Cohorts skew heavily male ($68.0\%$ Cleveland to $97.0\%$ VA Long Beach), limiting generalizability to female patients and primary-care screening populations.
+  \item \textbf{Exploratory External Comparisons:} Because \texttt{F1\_No\_ca}--\texttt{F4\_Shared9} feature-exclusion variants and physiological zero audits were informed by observed cross-hospital missingness audits, external results are strictly \textit{exploratory} rather than confirmatory validation.
+  \item \textbf{Absence of Prospective Clinical Validation:} No prospective trial, clinical workflow impact evaluation, or clinician decision-making study was performed; all findings quantify retrospective offline statistical behavior only.
+\end{enumerate}

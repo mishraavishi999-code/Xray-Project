@@ -1,0 +1,30 @@
+{
+  "model_id": "random_forest_shared9",
+  "base_slug": "random_forest",
+  "name": "Random Forest (Shared9)",
+  "version": "v2.0.0",
+  "family": "bagging_tree",
+  "feature_set": "Shared9",
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak"
+  ],
+  "calibration_status": "uncalibrated",
+  "calibration_method": null,
+  "explainer_supported": true,
+  "description": "Reduced 9-feature variant excluding ca, thal, slope, and fbs (Random Forest (Shared9)).",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "internal_cv_roc_auc_mean": null,
+  "internal_cv_brier_mean": null,
+  "artifact_path": "artifacts/api_v1/random_forest_shared9/pipeline.joblib",
+  "sha256": "f5ac726afb936b7aa10d863f645953146aaeb3069b39192fbe674f1ad8948764",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

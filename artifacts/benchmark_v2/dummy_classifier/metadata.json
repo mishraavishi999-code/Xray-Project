@@ -1,0 +1,32 @@
+{
+  "name": "Dummy Classifier",
+  "slug": "dummy_classifier",
+  "family": "baseline",
+  "needs_scaling": false,
+  "description": "Stratified/prior class-frequency baseline (zero clinical discrimination).",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "selected_hyperparameters": {},
+  "refit_time_sec": 0.00861979997716844,
+  "single_sample_inference_ms": 3.106400021351874,
+  "internal_cv_roc_auc_mean": 0.5,
+  "internal_cv_brier_mean": 0.24831334755954923,
+  "artifact_path": "artifacts/benchmark_v2/dummy_classifier/pipeline.joblib",
+  "sha256": "cfdaa44a865d764d5bac9018349eb4779571fe892b43ed184cfead6607ae7b50",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

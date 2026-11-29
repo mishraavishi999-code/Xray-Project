@@ -1,218 +1,111 @@
-# Heart Disease Risk Prediction
+# CardioLens AI — Explainable Multi-Cohort Heart Disease Classification Platform
 
-> **INT4203 Individual AI Assignment**
-> Avishi Mishra (i26041925)
+> **Clinical Safety Notice:** CardioLens AI is an **educational research prototype** developed on historical 1988–1989 angiographic referral cohorts (`n = 920` across four centers). It is **not clinically validated** and must **never** be used for medical diagnosis, clinical triage, or patient care.
 
-An end-to-end machine learning pipeline that predicts the risk of heart disease
-using the UCI Cleveland Heart Disease dataset. Includes model training,
-comparative evaluation, SHAP explainability, and an interactive Streamlit web
-application.
+CardioLens AI combines a leakage-free multi-cohort ML benchmark (`Cleveland`, `Hungary`, `Switzerland`, `VA Long Beach`), a modular FastAPI + Pydantic v2 inference/research backend, a Next.js + TypeScript + Tailwind CSS + Recharts + GSAP research web platform, and a reproducible 21-section TRIPOD+AI aligned LaTeX manuscript backed by deterministic automated table and manifest pipelines.
 
 ---
 
-## Quick Start
+## 1. Repository Architecture
 
-```bash
-# 1. Clone the repository
-git clone https://github.com/mishraavishi999-code/Xray-Project.git
-cd Xray-Project
-
-# 2. Create a virtual environment (recommended)
-python -m venv venv
-venv\Scripts\activate        # Windows
-# source venv/bin/activate   # macOS/Linux
-
-# 3. Install dependencies
-pip install -r requirements.txt
-
-# 4. Run the Streamlit app
-streamlit run app.py
-```
-
-The app opens at **http://localhost:8501**. The dataset is downloaded
-automatically on first run.
+- `data/` — Raw unaltered UCI Heart Disease cohorts (`heart_cleveland.csv` `n=303`, and `data/external/processed.{hungarian,switzerland,va}.data`).
+- `src/` — Reproducible ML pipelines (`benchmark_v2.py`, `cross_cohort_metrics.py`, `cross_cohort_v2.py`, `explainability_v2.py`, `export_api_artifacts.py`, `build_results_manifest.py`, `build_manuscript_tables.py`).
+- `artifacts/api_v1/` — `16` pre-trained, SHA-256 checksummed `scikit-learn` / `XGBoost` pipelines (`All13`, `Shared9`, and inner-CV Platt `sigmoid`-calibrated variants) + `manifest.json`. Zero runtime training occurs at API startup or inference time.
+- `results/` — Versioned benchmark, cross-cohort generalization, feature ablation, MCAR robustness, calibration, and SHAP outputs + shared `results/manifest.json` (`55` public aggregate artifacts, `2` manuscript assets, `7` row-level prediction CSVs blocked from public download).
+- `backend/` — Independently deployable FastAPI service (`backend/app/`, `backend/Dockerfile`, `backend/API_DOCS.md`).
+- `frontend/` — Independently deployable Next.js 15 + TypeScript web application (`frontend/src/app/` routes `/`, `/predict`, `/models`, `/compare`, `/research`, `/methodology`, `/about`, `frontend/Dockerfile`, `frontend/e2e/cardiolens.spec.ts`).
+- `paper/` — Modular 21-section LaTeX manuscript (`paper/main.tex`, `paper/sections/*.tex`, `paper/references.bib`), auto-generated `booktabs` tables (`paper/tables_v2/`), `literature_comparison_matrix.md`, `research_evidence_matrix.md`, and legacy `paper/manuscript.md`.
+- `tests/` — Offline ML, explainability, backend service/parity, FastAPI HTTP contract, paper-sync linter, and Phase 10 QA/security audit suites.
 
 ---
 
-## Project Structure
+## 2. Verified Key Experimental Findings
 
+| Experiment | Model / Scope | Key Verified Outcome | Artifact Source |
+|---|---|---|---|
+| **Internal Nested 5x3 CV** (Cleveland, `n=303`) | `MLP Classifier` / `Soft Voting (Calibrated)` / `Logistic Regression` | ROC-AUC `0.9189` / `0.9177` (lowest Brier `0.1150`) / `0.9170` | `results/benchmark_v2/model_comparison.csv` |
+| **Exploratory External** (`Hungary n=294`, `Switzerland n=123 [neg=8]`, `VA n=200`) | `Soft Voting (Calibrated)` (Zero-Corrected `All13`) vs. `MLP Classifier` | Soft Voting: `0.8956` / `0.7750` / `0.7177`; MLP collapses externally (`0.6043` Switz., `0.6461` VA) | `results/cross_cohort_v2/external_validation.csv` |
+| **Missingness & Zero Sanitization** (`F0_All13` $\to$ `F4_Shared9`) | `Soft Voting (Calibrated)` on VA Long Beach | Zero-corrected `All13` FN `77` $\to$ `Shared9` FN `26` (Sens `0.483` $\to$ `0.826`, Spec `0.843` $\to$ `0.490`) | `results/cross_cohort_v2/feature_ablation.csv` |
+| **Calibration (Development-Only)** | `Logistic Regression` & `Random Forest` (Platt Sigmoid) | Cleveland OOF ECE improves (`0.077 -> 0.052` LR; `0.099 -> 0.054` RF); isotonic overfits (`slope < 1`); external prevalence shift yields positive intercepts | `results/cross_cohort_v2/calibration_metrics.csv` |
+| **SHAP Stability & Imputation Offset** | `Logistic Regression` & `Random Forest` | 5-fold SHAP Spearman $\rho = 0.8474$–$0.9489$ vs. permutation $\rho = 0.4231$–$0.6505$; median-imputing missing `ca=0` imposes `-0.552` log-odds (`18.0%` Hungary share) | `results/explainability_v2/` |
+
+---
+
+## 3. Reproducing Experiments, Artifacts & Manuscript Tables
+
+Activate `.venv` from the repository root (`SEED = 42` deterministic across all scripts):
+
+```powershell
+# Phase 3: Internal Nested 5x3 CV Benchmark
+.venv\Scripts\python.exe -m src.benchmark_v2
+
+# Phase 4: Exploratory External Validation, Ablation, MCAR & Calibration
+.venv\Scripts\python.exe -m src.cross_cohort_v2
+
+# Phase 5: SHAP & Permutation Explainability Engine
+.venv\Scripts\python.exe -m src.explainability_v2
+
+# Phase 6/8/9: Export Serving Artifacts, Results Manifest & LaTeX Tables
+.venv\Scripts\python.exe -m src.export_api_artifacts
+.venv\Scripts\python.exe -m src.build_manuscript_tables
+.venv\Scripts\python.exe -m src.build_results_manifest
 ```
-AvishiMishra_i26041925_AI/
-|
-|-- app.py                          # Streamlit web application (Stage 9)
-|-- requirements.txt                # Pinned Python dependencies
-|-- README.md                       # This file
-|-- REPORT_NOTES.md                 # Running methodology notes for the report
-|
-|-- data/
-|   |-- heart_cleveland.csv         # UCI Cleveland dataset (auto-downloaded)
-|
-|-- src/
-|   |-- __init__.py
-|   |-- data_loader.py              # Stage 1: Data loading & binarisation
-|   |-- preprocessing.py            # Stage 2: Imputation, scaling, encoding
-|   |-- split.py                    # Stage 3: Stratified train/test split
-|   |-- explainability.py           # Stage 8: SHAP analysis & fairness
-|   |-- evaluation.py               # Stage 7: Model comparison & figures
-|   |
-|   |-- models/
-|       |-- __init__.py
-|       |-- logistic_regression.py  # Stage 4: Baseline LR with CV tuning
-|       |-- random_forest.py        # Stage 5: RF with grid search
-|       |-- xgboost_model.py        # Stage 6: XGBoost with grid search
-|
-|-- figures/                        # Generated plots (for report)
-    |-- roc_curves.png
-    |-- confusion_matrices.png
-    |-- metrics_comparison.png
-    |-- feature_importance.png
-    |-- cv_scores_boxplot.png
-    |-- shap_summary_beeswarm.png
-    |-- shap_bar.png
-    |-- shap_waterfall_tp.png
-    |-- shap_waterfall_fn.png
-    |-- streamlit_app_screenshot.png
+
+### Compiling the LaTeX Manuscript (`paper/main.tex` $\to$ `paper/main.pdf`)
+
+Requires a local TeXLive or MiKTeX installation (`pdflatex` and `bibtex`):
+
+```powershell
+cd paper
+pdflatex main.tex
+bibtex main
+pdflatex main.tex
+pdflatex main.tex
 ```
 
 ---
 
-## Dataset
+## 4. Local Development & Deployment
 
-**UCI Heart Disease (Cleveland subset)**
+### Option A: Local Backend + Frontend Servers
 
-- **Source**: [UCI ML Repository](https://archive.ics.uci.edu/ml/datasets/Heart+Disease)
-- **Samples**: 303 patients
-- **Features**: 13 clinical attributes (age, sex, chest pain type, blood
-  pressure, cholesterol, ECG results, etc.)
-- **Target**: Binary — 0 (no disease) vs 1 (disease present)
-- **Class balance**: 54.1% no disease / 45.9% disease
+**Backend (FastAPI, port `8000`)**:
+```powershell
+.venv\Scripts\pip.exe install -r backend\requirements-api.txt
+.venv\Scripts\uvicorn.exe backend.app.main:app --host 127.0.0.1 --port 8000
+# Health check: http://127.0.0.1:8000/api/health
+```
 
-The dataset is downloaded automatically from the UCI archive on first run and
-cached in `data/heart_cleveland.csv`.
+**Frontend (Next.js 15, port `3000`)**:
+```powershell
+cd frontend
+npm install
+$env:NEXT_PUBLIC_CARDIOLENS_API_URL="http://127.0.0.1:8000"
+npm run dev
+```
 
----
+### Option B: Independent Containers via Docker Compose
 
-## Pipeline Overview
+```powershell
+docker compose up --build
+```
 
-| Stage | Module | Description |
+- `backend/Dockerfile` serves `uvicorn backend.app.main:app` on port `8000` with healthcheck on `GET /api/health` and reads pre-trained `artifacts/api_v1/` + `results/`.
+- `frontend/Dockerfile` builds and serves Next.js on port `3000` targeting `NEXT_PUBLIC_CARDIOLENS_API_URL`.
+
+### Key Environment Variables
+
+| Variable | Default | Purpose |
 |---|---|---|
-| 1 | `data_loader.py` | Downloads UCI Cleveland dataset, assigns column names, binarises target |
-| 2 | `preprocessing.py` | Imputes 6 missing values, scales continuous features (StandardScaler), one-hot encodes nominals |
-| 3 | `split.py` | 80/20 stratified split (seed=42), 5-fold StratifiedKFold CV |
-| 4 | `logistic_regression.py` | L2-regularised LR baseline, grid search over C |
-| 5 | `random_forest.py` | 100-tree RF, grid search over 81 hyperparameter combos |
-| 6 | `xgboost_model.py` | XGBoost with conservative lr=0.01, grid search over 54 combos |
-| 7 | `evaluation.py` | Generates 5 comparison figures (ROC, confusion matrices, bar chart, feature importance, CV boxplot) |
-| 8 | `explainability.py` | SHAP TreeExplainer on RF: beeswarm, bar, waterfall plots + sex/age fairness analysis |
-| 9 | `app.py` | Streamlit app: patient input -> risk prediction + SHAP explanation |
+| `CARDIOLENS_ARTIFACTS_DIR` | `artifacts/api_v1` | Path to SHA-256 verified model artifacts |
+| `CARDIOLENS_RESULTS_DIR` | `results` | Path to serialized experiment outputs & `manifest.json` |
+| `CARDIOLENS_CORS_ORIGINS` | `http://localhost:3000,http://127.0.0.1:3000` | Explicit allowed origins (no wildcard `*`) |
+| `CARDIOLENS_MAX_REQUEST_BYTES` | `65536` | Payload cap (`64 KB`, returns HTTP `413` if exceeded) |
+| `CARDIOLENS_DEFAULT_MODEL_ID` | `soft_voting_calibrated` | Default prediction endpoint model |
+| `NEXT_PUBLIC_CARDIOLENS_API_URL` | `http://127.0.0.1:8000` | Backend base URL used by Next.js `apiClient` |
 
 ---
 
-## Model Results
+## 5. Verification Status
 
-All models trained on 242 samples, evaluated on 61 held-out test samples
-using the same stratified split.
-
-| Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
-|---|---|---|---|---|---|
-| Logistic Regression | 0.8852 | 0.8387 | **0.9286** | 0.8814 | 0.9578 |
-| **Random Forest** | **0.9016** | 0.8667 | **0.9286** | **0.8966** | **0.9643** |
-| XGBoost | 0.8852 | **0.8889** | 0.8571 | 0.8727 | 0.9491 |
-
-**Best model: Random Forest** — highest accuracy (90.2%), F1 (89.7%), and
-ROC-AUC (96.4%). XGBoost underperformed due to the small dataset size (242
-training samples limit boosting's sequential error-correction advantage).
-
----
-
-## Running Individual Stages
-
-Each module can be run standalone to reproduce its results:
-
-```bash
-# Stage 1: Data loading
-python -m src.data_loader
-
-# Stage 2: Preprocessing
-python -m src.preprocessing
-
-# Stage 3: Train/test split
-python -m src.split
-
-# Stage 4: Logistic Regression
-python -m src.models.logistic_regression
-
-# Stage 5: Random Forest
-python -m src.models.random_forest
-
-# Stage 6: XGBoost
-python -m src.models.xgboost_model
-
-# Stage 7: Evaluation & figures
-python -m src.evaluation
-
-# Stage 8: SHAP explainability
-python -m src.explainability
-```
-
----
-
-## Explainability (SHAP)
-
-SHAP (SHapley Additive exPlanations) provides:
-
-- **Global explanations**: Which features matter most across all patients
-  (beeswarm + bar plots)
-- **Local explanations**: Why a specific patient was classified as high/low
-  risk (waterfall plots)
-- **Fairness analysis**: SHAP value differences across sex and age subgroups
-
-Top 3 features by SHAP importance:
-1. `ca` — number of major vessels coloured by fluoroscopy
-2. `cp_4.0` — asymptomatic chest pain type
-3. `thal_7.0` — reversible thallium defect
-
----
-
-## Ethical Considerations
-
-- **Sex bias**: The `sex` feature has ~2x higher SHAP impact on female
-  predictions (0.049) vs male (0.026), suggesting the model relies more on
-  sex when predicting for women. The training data is 67% male.
-- **Age gradient**: Model predictions show a monotonic increase in risk with
-  age (mean SHAP sum: -0.14 for <50, +0.16 for >60). Younger patients with
-  atypical presentations may be under-detected.
-- **Dataset limitations**: The Cleveland dataset was collected in 1988 and
-  contains only 303 patients from a single hospital. Modern, diverse patient
-  populations may show different risk patterns.
-- **Not for clinical use**: This is a research prototype. Clinical deployment
-  would require validation on contemporary datasets, regulatory approval,
-  and integration with clinical workflows.
-
----
-
-## Requirements
-
-- Python 3.11+
-- See `requirements.txt` for exact package versions
-
----
-
-## Acknowledgements
-
-This project was developed as part of the INT4203 AI module. The UCI Heart
-Disease dataset was contributed by:
-- Robert Detrano, M.D., Ph.D. (Cleveland Clinic Foundation)
-- Hungarian Institute of Cardiology, Budapest
-- V.A. Medical Center, Long Beach
-- University Hospital, Zurich
-
-SHAP methodology: Lundberg, S.M. & Lee, S.I. (2017). "A Unified Approach to
-Interpreting Model Predictions." NeurIPS.
-
----
-
-## License
-
-This project is for academic purposes only. The UCI Heart Disease dataset is
-publicly available for research use.
+Offline Python test suites (`36` passed, `3` HTTP `TestClient` tests skipped cleanly without `fastapi`/`httpx`) confirm ML zero-leakage, SHA-256 artifact & manifest integrity, prediction parity (`1e-12`), row-level download `PermissionError`/403 guards, secret hygiene, `.gitignore` rules, Docker configs, deterministic LaTeX table parity, and frontend route/import structure. Live Uvicorn HTTP `TestClient`, `npm install`/`next build`, Playwright E2E browser runs, and `pdflatex` PDF compilation remain pending online package installation and local TeX toolchain availability (details in `FINAL_VERIFICATION_REPORT.md`).

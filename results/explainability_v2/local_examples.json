@@ -1,0 +1,1618 @@
+{
+  "generated_utc": "2026-11-29T19:38:13.981252+00:00",
+  "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease.",
+  "cases": [
+    {
+      "case_type": "True Positive",
+      "cleveland_row_index": 1,
+      "actual_target": 1,
+      "clinical_inputs": {
+        "age": 67.0,
+        "sex": 1.0,
+        "cp": 4.0,
+        "trestbps": 160.0,
+        "chol": 286.0,
+        "fbs": 0.0,
+        "restecg": 2.0,
+        "thalach": 108.0,
+        "exang": 1.0,
+        "oldpeak": 1.5,
+        "slope": 2.0,
+        "ca": 3.0,
+        "thal": 3.0
+      },
+      "explanations": {
+        "logistic_regression": {
+          "status": "available",
+          "model_name": "Logistic Regression",
+          "slug": "logistic_regression",
+          "explanation_method": "exact_linear_shap",
+          "explanation_scale": "log_odds",
+          "reference_distribution": "Cleveland training reference mean (n=303)",
+          "base_value": -0.11972299882926529,
+          "raw_model_output": 3.796926547381211,
+          "predicted_probability": 0.9780528528011603,
+          "additivity_check_abs_diff": 0.0,
+          "contributions": [
+            {
+              "feature": "ca",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": 1.7809350310236995,
+              "abs_contribution": 1.7809350310236995,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 108.0,
+              "is_missing": false,
+              "contribution": 0.6126029824122765,
+              "abs_contribution": 0.6126029824122765,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "cp",
+              "raw_value": 4.0,
+              "is_missing": false,
+              "contribution": 0.45964350110738705,
+              "abs_contribution": 0.45964350110738705,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "thal",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": -0.37345387207876324,
+              "abs_contribution": 0.37345387207876324,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 160.0,
+              "is_missing": false,
+              "contribution": 0.34667118308648043,
+              "abs_contribution": 0.34667118308648043,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.293345147387979,
+              "abs_contribution": 0.293345147387979,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.28930184529059294,
+              "abs_contribution": 0.28930184529059294,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.17400633974354396,
+              "abs_contribution": 0.17400633974354396,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 1.5,
+              "is_missing": false,
+              "contribution": 0.17163157972882576,
+              "abs_contribution": 0.17163157972882576,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.13103432086224626,
+              "abs_contribution": 0.13103432086224626,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 286.0,
+              "is_missing": false,
+              "contribution": 0.06687385434628251,
+              "abs_contribution": 0.06687385434628251,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 67.0,
+              "is_missing": false,
+              "contribution": -0.04836148745820994,
+              "abs_contribution": 0.04836148745820994,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": 0.012419120758135165,
+              "abs_contribution": 0.012419120758135165,
+              "direction": "increases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "random_forest": {
+          "status": "available",
+          "model_name": "Random Forest",
+          "slug": "random_forest",
+          "explanation_method": "tree_shap_path_dependent",
+          "explanation_scale": "probability",
+          "reference_distribution": "Tree path-dependent training node expectation (Cleveland training cohort)",
+          "base_value": 0.4590594059405942,
+          "raw_model_output": 0.9042334219086474,
+          "predicted_probability": 0.9042334219086474,
+          "additivity_check_abs_diff": 2.220446049250313e-16,
+          "contributions": [
+            {
+              "feature": "ca",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": 0.12446439562292673,
+              "abs_contribution": 0.12446439562292673,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "cp",
+              "raw_value": 4.0,
+              "is_missing": false,
+              "contribution": 0.11204227099542496,
+              "abs_contribution": 0.11204227099542496,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "thal",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": -0.08654606709428572,
+              "abs_contribution": 0.08654606709428572,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 108.0,
+              "is_missing": false,
+              "contribution": 0.07389514407000207,
+              "abs_contribution": 0.07389514407000207,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.049111859098658416,
+              "abs_contribution": 0.049111859098658416,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.04888577182369898,
+              "abs_contribution": 0.04888577182369898,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.026023816488828788,
+              "abs_contribution": 0.026023816488828788,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 1.5,
+              "is_missing": false,
+              "contribution": 0.02600213606649739,
+              "abs_contribution": 0.02600213606649739,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 286.0,
+              "is_missing": false,
+              "contribution": 0.019861375609594386,
+              "abs_contribution": 0.019861375609594386,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 67.0,
+              "is_missing": false,
+              "contribution": 0.018379563166121278,
+              "abs_contribution": 0.018379563166121278,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 160.0,
+              "is_missing": false,
+              "contribution": 0.0167376880473506,
+              "abs_contribution": 0.0167376880473506,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.015828087389907913,
+              "abs_contribution": 0.015828087389907913,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": 0.000487974683327276,
+              "abs_contribution": 0.000487974683327276,
+              "direction": "increases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "xgboost": {
+          "status": "available",
+          "model_name": "XGBoost",
+          "slug": "xgboost",
+          "explanation_method": "tree_shap",
+          "explanation_scale": "log_odds",
+          "reference_distribution": "Tree path-dependent training node expectation (Cleveland training cohort)",
+          "base_value": -0.1543440967798233,
+          "raw_model_output": 2.5761117935180664,
+          "predicted_probability": 0.9293082356452942,
+          "additivity_check_abs_diff": 4.2282044887542725e-07,
+          "contributions": [
+            {
+              "feature": "ca",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": 1.0134049654006958,
+              "abs_contribution": 1.0134049654006958,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "cp",
+              "raw_value": 4.0,
+              "is_missing": false,
+              "contribution": 0.7651443984359503,
+              "abs_contribution": 0.7651443984359503,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "thal",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": -0.47201327979564667,
+              "abs_contribution": 0.47201327979564667,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.3009445369243622,
+              "abs_contribution": 0.3009445369243622,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.25155135057866573,
+              "abs_contribution": 0.25155135057866573,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 286.0,
+              "is_missing": false,
+              "contribution": 0.24494251608848572,
+              "abs_contribution": 0.24494251608848572,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 108.0,
+              "is_missing": false,
+              "contribution": 0.18070676922798157,
+              "abs_contribution": 0.18070676922798157,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 1.5,
+              "is_missing": false,
+              "contribution": 0.17665444314479828,
+              "abs_contribution": 0.17665444314479828,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.15861093997955322,
+              "abs_contribution": 0.15861093997955322,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 160.0,
+              "is_missing": false,
+              "contribution": 0.10789793729782104,
+              "abs_contribution": 0.10789793729782104,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 67.0,
+              "is_missing": false,
+              "contribution": -0.09330248087644577,
+              "abs_contribution": 0.09330248087644577,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.09152959287166595,
+              "abs_contribution": 0.09152959287166595,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": 0.00438377819955349,
+              "abs_contribution": 0.00438377819955349,
+              "direction": "increases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "soft_voting_calibrated": {
+          "status": "unavailable",
+          "slug": "soft_voting_calibrated",
+          "reason": "Exact analytical SHAP explainer is unavailable for 'soft_voting_calibrated'. CardioLens AI refuses to fabricate local feature attributions for unsupported black-box/ensemble architectures.",
+          "explanation_method": null,
+          "explanation_scale": null,
+          "reference_distribution": null,
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease.",
+          "model_name": "Soft Voting (Calibrated)",
+          "predicted_probability": 0.9508367797808984,
+          "contributions": []
+        },
+        "mlp_classifier": {
+          "status": "unavailable",
+          "slug": "mlp_classifier",
+          "reason": "Exact analytical SHAP explainer is unavailable for 'mlp_classifier'. CardioLens AI refuses to fabricate local feature attributions for unsupported black-box/ensemble architectures.",
+          "explanation_method": null,
+          "explanation_scale": null,
+          "reference_distribution": null,
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease.",
+          "model_name": "MLP Classifier",
+          "predicted_probability": 0.9999929416497667,
+          "contributions": []
+        }
+      }
+    },
+    {
+      "case_type": "True Negative",
+      "cleveland_row_index": 0,
+      "actual_target": 0,
+      "clinical_inputs": {
+        "age": 63.0,
+        "sex": 1.0,
+        "cp": 1.0,
+        "trestbps": 145.0,
+        "chol": 233.0,
+        "fbs": 1.0,
+        "restecg": 2.0,
+        "thalach": 150.0,
+        "exang": 0.0,
+        "oldpeak": 2.3,
+        "slope": 3.0,
+        "ca": 0.0,
+        "thal": 6.0
+      },
+      "explanations": {
+        "logistic_regression": {
+          "status": "available",
+          "model_name": "Logistic Regression",
+          "slug": "logistic_regression",
+          "explanation_method": "exact_linear_shap",
+          "explanation_scale": "log_odds",
+          "reference_distribution": "Cleveland training reference mean (n=303)",
+          "base_value": -0.11972299882926529,
+          "raw_model_output": -0.45583421971946897,
+          "predicted_probability": 0.38797452677904193,
+          "additivity_check_abs_diff": 1.1102230246251565e-16,
+          "contributions": [
+            {
+              "feature": "ca",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.5521676297060378,
+              "abs_contribution": 0.5521676297060378,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 2.3,
+              "is_missing": false,
+              "contribution": 0.4282769325943595,
+              "abs_contribution": 0.4282769325943595,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "cp",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": -0.4094839723455583,
+              "abs_contribution": 0.4094839723455583,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.17400633974354396,
+              "abs_contribution": 0.17400633974354396,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 145.0,
+              "is_missing": false,
+              "contribution": 0.17015836074102197,
+              "abs_contribution": 0.17015836074102197,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.15795507936275793,
+              "abs_contribution": 0.15795507936275793,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.13103432086224626,
+              "abs_contribution": 0.13103432086224626,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "thal",
+              "raw_value": 6.0,
+              "is_missing": false,
+              "contribution": 0.08564740746139254,
+              "abs_contribution": 0.08564740746139254,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": -0.06520038398020961,
+              "abs_contribution": 0.06520038398020961,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": -0.03871883228325938,
+              "abs_contribution": 0.03871883228325938,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 233.0,
+              "is_missing": false,
+              "contribution": -0.03851759020777557,
+              "abs_contribution": 0.03851759020777557,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 63.0,
+              "is_missing": false,
+              "contribution": -0.03207815834770154,
+              "abs_contribution": 0.03207815834770154,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 150.0,
+              "is_missing": false,
+              "contribution": -0.031112936059467647,
+              "abs_contribution": 0.031112936059467647,
+              "direction": "decreases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "random_forest": {
+          "status": "available",
+          "model_name": "Random Forest",
+          "slug": "random_forest",
+          "explanation_method": "tree_shap_path_dependent",
+          "explanation_scale": "probability",
+          "reference_distribution": "Tree path-dependent training node expectation (Cleveland training cohort)",
+          "base_value": 0.4590594059405942,
+          "raw_model_output": 0.3678193714703004,
+          "predicted_probability": 0.3678193714703004,
+          "additivity_check_abs_diff": 0.0,
+          "contributions": [
+            {
+              "feature": "ca",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.09509506384507851,
+              "abs_contribution": 0.09509506384507851,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "cp",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": -0.083334854661687,
+              "abs_contribution": 0.083334854661687,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 2.3,
+              "is_missing": false,
+              "contribution": 0.06569774517886566,
+              "abs_contribution": 0.06569774517886566,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.029398926921740256,
+              "abs_contribution": 0.029398926921740256,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "thal",
+              "raw_value": 6.0,
+              "is_missing": false,
+              "contribution": 0.025809188740214067,
+              "abs_contribution": 0.025809188740214067,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 63.0,
+              "is_missing": false,
+              "contribution": 0.02165891682620787,
+              "abs_contribution": 0.02165891682620787,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.017950534103017942,
+              "abs_contribution": 0.017950534103017942,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.012475547948150452,
+              "abs_contribution": 0.012475547948150452,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": -0.011072516208638302,
+              "abs_contribution": 0.011072516208638302,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 233.0,
+              "is_missing": false,
+              "contribution": -0.010021859526842578,
+              "abs_contribution": 0.010021859526842578,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 150.0,
+              "is_missing": false,
+              "contribution": -0.006548510590110317,
+              "abs_contribution": 0.006548510590110317,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 145.0,
+              "is_missing": false,
+              "contribution": 0.004760802386113108,
+              "abs_contribution": 0.004760802386113108,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": -0.004121037898765913,
+              "abs_contribution": 0.004121037898765913,
+              "direction": "decreases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "xgboost": {
+          "status": "available",
+          "model_name": "XGBoost",
+          "slug": "xgboost",
+          "explanation_method": "tree_shap",
+          "explanation_scale": "log_odds",
+          "reference_distribution": "Tree path-dependent training node expectation (Cleveland training cohort)",
+          "base_value": -0.1543440967798233,
+          "raw_model_output": -0.8539363145828247,
+          "predicted_probability": 0.2986077666282654,
+          "additivity_check_abs_diff": 1.0617077350616455e-07,
+          "contributions": [
+            {
+              "feature": "cp",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": -0.7005537077784538,
+              "abs_contribution": 0.7005537077784538,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "ca",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.657545268535614,
+              "abs_contribution": 0.657545268535614,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "thal",
+              "raw_value": 6.0,
+              "is_missing": false,
+              "contribution": 0.31540361046791077,
+              "abs_contribution": 0.31540361046791077,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 2.3,
+              "is_missing": false,
+              "contribution": 0.26605430245399475,
+              "abs_contribution": 0.26605430245399475,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 63.0,
+              "is_missing": false,
+              "contribution": 0.1689961850643158,
+              "abs_contribution": 0.1689961850643158,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.1639222502708435,
+              "abs_contribution": 0.1639222502708435,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.12688560783863068,
+              "abs_contribution": 0.12688560783863068,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 233.0,
+              "is_missing": false,
+              "contribution": -0.078524649143219,
+              "abs_contribution": 0.078524649143219,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": -0.0670582465827465,
+              "abs_contribution": 0.0670582465827465,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 145.0,
+              "is_missing": false,
+              "contribution": 0.042121365666389465,
+              "abs_contribution": 0.042121365666389465,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 150.0,
+              "is_missing": false,
+              "contribution": 0.04015962406992912,
+              "abs_contribution": 0.04015962406992912,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.03468910604715347,
+              "abs_contribution": 0.03468910604715347,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": -0.026297790929675102,
+              "abs_contribution": 0.026297790929675102,
+              "direction": "decreases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "soft_voting_calibrated": {
+          "status": "unavailable",
+          "slug": "soft_voting_calibrated",
+          "reason": "Exact analytical SHAP explainer is unavailable for 'soft_voting_calibrated'. CardioLens AI refuses to fabricate local feature attributions for unsupported black-box/ensemble architectures.",
+          "explanation_method": null,
+          "explanation_scale": null,
+          "reference_distribution": null,
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease.",
+          "model_name": "Soft Voting (Calibrated)",
+          "predicted_probability": 0.3844355685658228,
+          "contributions": []
+        },
+        "mlp_classifier": {
+          "status": "unavailable",
+          "slug": "mlp_classifier",
+          "reason": "Exact analytical SHAP explainer is unavailable for 'mlp_classifier'. CardioLens AI refuses to fabricate local feature attributions for unsupported black-box/ensemble architectures.",
+          "explanation_method": null,
+          "explanation_scale": null,
+          "reference_distribution": null,
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease.",
+          "model_name": "MLP Classifier",
+          "predicted_probability": 0.00024052056279344377,
+          "contributions": []
+        }
+      }
+    },
+    {
+      "case_type": "False Negative",
+      "cleveland_row_index": 16,
+      "actual_target": 1,
+      "clinical_inputs": {
+        "age": 48.0,
+        "sex": 1.0,
+        "cp": 2.0,
+        "trestbps": 110.0,
+        "chol": 229.0,
+        "fbs": 0.0,
+        "restecg": 0.0,
+        "thalach": 168.0,
+        "exang": 0.0,
+        "oldpeak": 1.0,
+        "slope": 3.0,
+        "ca": 0.0,
+        "thal": 7.0
+      },
+      "explanations": {
+        "logistic_regression": {
+          "status": "available",
+          "model_name": "Logistic Regression",
+          "slug": "logistic_regression",
+          "explanation_method": "exact_linear_shap",
+          "explanation_scale": "log_odds",
+          "reference_distribution": "Cleveland training reference mean (n=303)",
+          "base_value": -0.11972299882926529,
+          "raw_model_output": -1.0444688763800447,
+          "predicted_probability": 0.2602886420364138,
+          "additivity_check_abs_diff": 0.0,
+          "contributions": [
+            {
+              "feature": "thal",
+              "raw_value": 7.0,
+              "is_missing": false,
+              "contribution": 0.6574249752793409,
+              "abs_contribution": 0.6574249752793409,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "ca",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.5521676297060378,
+              "abs_contribution": 0.5521676297060378,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 168.0,
+              "is_missing": false,
+              "contribution": -0.30699118683307236,
+              "abs_contribution": 0.30699118683307236,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "cp",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": -0.2911029343708251,
+              "abs_contribution": 0.2911029343708251,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 110.0,
+              "is_missing": false,
+              "contribution": -0.2417048913983811,
+              "abs_contribution": 0.2417048913983811,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.17400633974354396,
+              "abs_contribution": 0.17400633974354396,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.17369665788716365,
+              "abs_contribution": 0.17369665788716365,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.15795507936275793,
+              "abs_contribution": 0.15795507936275793,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 229.0,
+              "is_missing": false,
+              "contribution": -0.04647166149487429,
+              "abs_contribution": 0.04647166149487429,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": -0.03871883228325938,
+              "abs_contribution": 0.03871883228325938,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 48.0,
+              "is_missing": false,
+              "contribution": 0.02898432581670494,
+              "abs_contribution": 0.02898432581670494,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": 0.012419120758135165,
+              "abs_contribution": 0.012419120758135165,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.011228234187867102,
+              "abs_contribution": 0.011228234187867102,
+              "direction": "increases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "random_forest": {
+          "status": "available",
+          "model_name": "Random Forest",
+          "slug": "random_forest",
+          "explanation_method": "tree_shap_path_dependent",
+          "explanation_scale": "probability",
+          "reference_distribution": "Tree path-dependent training node expectation (Cleveland training cohort)",
+          "base_value": 0.4590594059405942,
+          "raw_model_output": 0.4111492187551013,
+          "predicted_probability": 0.4111492187551013,
+          "additivity_check_abs_diff": 5.551115123125783e-17,
+          "contributions": [
+            {
+              "feature": "thal",
+              "raw_value": 7.0,
+              "is_missing": false,
+              "contribution": 0.18718986221060605,
+              "abs_contribution": 0.18718986221060605,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "cp",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": -0.09147203482906659,
+              "abs_contribution": 0.09147203482906659,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "ca",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.0841559534989287,
+              "abs_contribution": 0.0841559534989287,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 168.0,
+              "is_missing": false,
+              "contribution": -0.05172538981366147,
+              "abs_contribution": 0.05172538981366147,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.028722265359253187,
+              "abs_contribution": 0.028722265359253187,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.023405918453228668,
+              "abs_contribution": 0.023405918453228668,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.014712070496410861,
+              "abs_contribution": 0.014712070496410861,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.012889237791098863,
+              "abs_contribution": 0.012889237791098863,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 110.0,
+              "is_missing": false,
+              "contribution": -0.007374176618469785,
+              "abs_contribution": 0.007374176618469785,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": 0.0025800417555492563,
+              "abs_contribution": 0.0025800417555492563,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": 0.001981492737373866,
+              "abs_contribution": 0.001981492737373866,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 48.0,
+              "is_missing": false,
+              "contribution": -0.0017161762078091688,
+              "abs_contribution": 0.0017161762078091688,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 229.0,
+              "is_missing": false,
+              "contribution": 0.00027566127962605535,
+              "abs_contribution": 0.00027566127962605535,
+              "direction": "increases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "xgboost": {
+          "status": "available",
+          "model_name": "XGBoost",
+          "slug": "xgboost",
+          "explanation_method": "tree_shap",
+          "explanation_scale": "log_odds",
+          "reference_distribution": "Tree path-dependent training node expectation (Cleveland training cohort)",
+          "base_value": -0.1543440967798233,
+          "raw_model_output": -0.9460403919219971,
+          "predicted_probability": 0.27968183159828186,
+          "additivity_check_abs_diff": 6.28642737865448e-08,
+          "contributions": [
+            {
+              "feature": "thal",
+              "raw_value": 7.0,
+              "is_missing": false,
+              "contribution": 0.8190356194972992,
+              "abs_contribution": 0.8190356194972992,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "cp",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": -0.6707154712639749,
+              "abs_contribution": 0.6707154712639749,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "ca",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.6398323774337769,
+              "abs_contribution": 0.6398323774337769,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 168.0,
+              "is_missing": false,
+              "contribution": -0.16961520910263062,
+              "abs_contribution": 0.16961520910263062,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.13481681048870087,
+              "abs_contribution": 0.13481681048870087,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.11417971551418304,
+              "abs_contribution": 0.11417971551418304,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.09875178337097168,
+              "abs_contribution": 0.09875178337097168,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 229.0,
+              "is_missing": false,
+              "contribution": -0.06745697557926178,
+              "abs_contribution": 0.06745697557926178,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 110.0,
+              "is_missing": false,
+              "contribution": -0.0498272106051445,
+              "abs_contribution": 0.0498272106051445,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.04724956303834915,
+              "abs_contribution": 0.04724956303834915,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 3.0,
+              "is_missing": false,
+              "contribution": -0.03741902485489845,
+              "abs_contribution": 0.03741902485489845,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 48.0,
+              "is_missing": false,
+              "contribution": -0.011114612221717834,
+              "abs_contribution": 0.011114612221717834,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": 0.00438377819955349,
+              "abs_contribution": 0.00438377819955349,
+              "direction": "increases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "soft_voting_calibrated": {
+          "status": "unavailable",
+          "slug": "soft_voting_calibrated",
+          "reason": "Exact analytical SHAP explainer is unavailable for 'soft_voting_calibrated'. CardioLens AI refuses to fabricate local feature attributions for unsupported black-box/ensemble architectures.",
+          "explanation_method": null,
+          "explanation_scale": null,
+          "reference_distribution": null,
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease.",
+          "model_name": "Soft Voting (Calibrated)",
+          "predicted_probability": 0.2616116854313561,
+          "contributions": []
+        },
+        "mlp_classifier": {
+          "status": "unavailable",
+          "slug": "mlp_classifier",
+          "reason": "Exact analytical SHAP explainer is unavailable for 'mlp_classifier'. CardioLens AI refuses to fabricate local feature attributions for unsupported black-box/ensemble architectures.",
+          "explanation_method": null,
+          "explanation_scale": null,
+          "reference_distribution": null,
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease.",
+          "model_name": "MLP Classifier",
+          "predicted_probability": 0.9437581702734192,
+          "contributions": []
+        }
+      }
+    },
+    {
+      "case_type": "False Positive",
+      "cleveland_row_index": 33,
+      "actual_target": 0,
+      "clinical_inputs": {
+        "age": 59.0,
+        "sex": 1.0,
+        "cp": 4.0,
+        "trestbps": 135.0,
+        "chol": 234.0,
+        "fbs": 0.0,
+        "restecg": 0.0,
+        "thalach": 161.0,
+        "exang": 0.0,
+        "oldpeak": 0.5,
+        "slope": 2.0,
+        "ca": 0.0,
+        "thal": 7.0
+      },
+      "explanations": {
+        "logistic_regression": {
+          "status": "available",
+          "model_name": "Logistic Regression",
+          "slug": "logistic_regression",
+          "explanation_method": "exact_linear_shap",
+          "explanation_scale": "log_odds",
+          "reference_distribution": "Cleveland training reference mean (n=303)",
+          "base_value": -0.11972299882926529,
+          "raw_model_output": 0.2405323488404244,
+          "predicted_probability": 0.5598448340971743,
+          "additivity_check_abs_diff": 0.0,
+          "contributions": [
+            {
+              "feature": "thal",
+              "raw_value": 7.0,
+              "is_missing": false,
+              "contribution": 0.6574249752793409,
+              "abs_contribution": 0.6574249752793409,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "ca",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.5521676297060378,
+              "abs_contribution": 0.5521676297060378,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "cp",
+              "raw_value": 4.0,
+              "is_missing": false,
+              "contribution": 0.45964350110738705,
+              "abs_contribution": 0.45964350110738705,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.28930184529059294,
+              "abs_contribution": 0.28930184529059294,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 161.0,
+              "is_missing": false,
+              "contribution": -0.19970520042111498,
+              "abs_contribution": 0.19970520042111498,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.17400633974354396,
+              "abs_contribution": 0.17400633974354396,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.17369665788716365,
+              "abs_contribution": 0.17369665788716365,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.15795507936275793,
+              "abs_contribution": 0.15795507936275793,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 0.5,
+              "is_missing": false,
+              "contribution": -0.14917511135309156,
+              "abs_contribution": 0.14917511135309156,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 135.0,
+              "is_missing": false,
+              "contribution": 0.052483145844049665,
+              "abs_contribution": 0.052483145844049665,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 234.0,
+              "is_missing": false,
+              "contribution": -0.03652907238600089,
+              "abs_contribution": 0.03652907238600089,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 59.0,
+              "is_missing": false,
+              "contribution": -0.01579482923719314,
+              "abs_contribution": 0.01579482923719314,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": 0.012419120758135165,
+              "abs_contribution": 0.012419120758135165,
+              "direction": "increases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "random_forest": {
+          "status": "available",
+          "model_name": "Random Forest",
+          "slug": "random_forest",
+          "explanation_method": "tree_shap_path_dependent",
+          "explanation_scale": "probability",
+          "reference_distribution": "Tree path-dependent training node expectation (Cleveland training cohort)",
+          "base_value": 0.4590594059405942,
+          "raw_model_output": 0.4614005087007853,
+          "predicted_probability": 0.4614005087007853,
+          "additivity_check_abs_diff": 2.220446049250313e-16,
+          "contributions": [
+            {
+              "feature": "thal",
+              "raw_value": 7.0,
+              "is_missing": false,
+              "contribution": 0.1530940508330514,
+              "abs_contribution": 0.1530940508330514,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "ca",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.10933441216592327,
+              "abs_contribution": 0.10933441216592327,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "cp",
+              "raw_value": 4.0,
+              "is_missing": false,
+              "contribution": 0.09007761963277583,
+              "abs_contribution": 0.09007761963277583,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 0.5,
+              "is_missing": false,
+              "contribution": -0.06819856006829618,
+              "abs_contribution": 0.06819856006829618,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 161.0,
+              "is_missing": false,
+              "contribution": -0.042819264489890464,
+              "abs_contribution": 0.042819264489890464,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.039681198869125404,
+              "abs_contribution": 0.039681198869125404,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.03423890001715301,
+              "abs_contribution": 0.03423890001715301,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.0231490310438178,
+              "abs_contribution": 0.0231490310438178,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 234.0,
+              "is_missing": false,
+              "contribution": -0.012174223952089227,
+              "abs_contribution": 0.012174223952089227,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.011986094547564033,
+              "abs_contribution": 0.011986094547564033,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 59.0,
+              "is_missing": false,
+              "contribution": 0.01129363890508127,
+              "abs_contribution": 0.01129363890508127,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 135.0,
+              "is_missing": false,
+              "contribution": -0.003288485376126531,
+              "abs_contribution": 0.003288485376126531,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": 0.0002959747898346561,
+              "abs_contribution": 0.0002959747898346561,
+              "direction": "increases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "xgboost": {
+          "status": "available",
+          "model_name": "XGBoost",
+          "slug": "xgboost",
+          "explanation_method": "tree_shap",
+          "explanation_scale": "log_odds",
+          "reference_distribution": "Tree path-dependent training node expectation (Cleveland training cohort)",
+          "base_value": -0.1543440967798233,
+          "raw_model_output": -0.11109361797571182,
+          "predicted_probability": 0.4722551703453064,
+          "additivity_check_abs_diff": 1.0244548320770264e-08,
+          "contributions": [
+            {
+              "feature": "ca",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.7226051688194275,
+              "abs_contribution": 0.7226051688194275,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "thal",
+              "raw_value": 7.0,
+              "is_missing": false,
+              "contribution": 0.6634848862886429,
+              "abs_contribution": 0.6634848862886429,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "cp",
+              "raw_value": 4.0,
+              "is_missing": false,
+              "contribution": 0.5224128160625696,
+              "abs_contribution": 0.5224128160625696,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "oldpeak",
+              "raw_value": 0.5,
+              "is_missing": false,
+              "contribution": -0.46713289618492126,
+              "abs_contribution": 0.46713289618492126,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "exang",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.21058568358421326,
+              "abs_contribution": 0.21058568358421326,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "slope",
+              "raw_value": 2.0,
+              "is_missing": false,
+              "contribution": 0.17234845273196697,
+              "abs_contribution": 0.17234845273196697,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "sex",
+              "raw_value": 1.0,
+              "is_missing": false,
+              "contribution": 0.11917993426322937,
+              "abs_contribution": 0.11917993426322937,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "age",
+              "raw_value": 59.0,
+              "is_missing": false,
+              "contribution": 0.11547334492206573,
+              "abs_contribution": 0.11547334492206573,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "chol",
+              "raw_value": 234.0,
+              "is_missing": false,
+              "contribution": -0.06130414456129074,
+              "abs_contribution": 0.06130414456129074,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "restecg",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": -0.05412161350250244,
+              "abs_contribution": 0.05412161350250244,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "thalach",
+              "raw_value": 161.0,
+              "is_missing": false,
+              "contribution": -0.04484725371003151,
+              "abs_contribution": 0.04484725371003151,
+              "direction": "decreases_risk"
+            },
+            {
+              "feature": "trestbps",
+              "raw_value": 135.0,
+              "is_missing": false,
+              "contribution": 0.006564036943018436,
+              "abs_contribution": 0.006564036943018436,
+              "direction": "increases_risk"
+            },
+            {
+              "feature": "fbs",
+              "raw_value": 0.0,
+              "is_missing": false,
+              "contribution": 0.00438377819955349,
+              "abs_contribution": 0.00438377819955349,
+              "direction": "increases_risk"
+            }
+          ],
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease."
+        },
+        "soft_voting_calibrated": {
+          "status": "unavailable",
+          "slug": "soft_voting_calibrated",
+          "reason": "Exact analytical SHAP explainer is unavailable for 'soft_voting_calibrated'. CardioLens AI refuses to fabricate local feature attributions for unsupported black-box/ensemble architectures.",
+          "explanation_method": null,
+          "explanation_scale": null,
+          "reference_distribution": null,
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease.",
+          "model_name": "Soft Voting (Calibrated)",
+          "predicted_probability": 0.524765735407192,
+          "contributions": []
+        },
+        "mlp_classifier": {
+          "status": "unavailable",
+          "slug": "mlp_classifier",
+          "reason": "Exact analytical SHAP explainer is unavailable for 'mlp_classifier'. CardioLens AI refuses to fabricate local feature attributions for unsupported black-box/ensemble architectures.",
+          "explanation_method": null,
+          "explanation_scale": null,
+          "reference_distribution": null,
+          "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease.",
+          "model_name": "MLP Classifier",
+          "predicted_probability": 0.03954410514299643,
+          "contributions": []
+        }
+      }
+    }
+  ]
+}

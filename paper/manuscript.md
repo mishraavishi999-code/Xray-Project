@@ -169,17 +169,28 @@ Preprocessing steps, including imputation, categorical encoding and scaling wher
 
 Performance estimates were summarized using the mean and standard deviation across outer folds.
 
+### 3.4.1 Standardized Multi-Model Registry and Preprocessing Benchmark (Benchmark v2)
+
+To expand algorithm coverage and isolate preprocessing effects, a reproducible benchmark (`benchmark_v2`) evaluated eight registered classifiers on the Cleveland cohort (`n = 303`) using shared five-fold outer (`StratifiedKFold`, `random_state=42`) and three-fold inner (`random_state=42+fold`) nested cross-validation, with **mean outer-fold ROC-AUC** prespecified as the primary model-selection metric:
+
+1. Dummy Classifier (`strategy='prior'`, baseline reference)
+2. Logistic Regression (`L2`, scaled continuous features)
+3. Random Forest (unscaled continuous features)
+4. Support Vector Machine with RBF kernel (`probability=True`, scaled continuous features)
+5. K-Nearest Neighbors (scaled continuous features)
+6. Gradient Boosting Classifier (unscaled continuous features)
+7. XGBoost (unscaled continuous features)
+8. Multi-Layer Perceptron (`MLPClassifier`, scaled continuous features)
+
+Within every training fold, a `ColumnTransformer` applied median imputation to continuous/ordinal predictors (`age`, `trestbps`, `chol`, `thalach`, `oldpeak`, `ca`), most-frequent imputation to binary indicators (`sex`, `fbs`, `exang`), and most-frequent imputation plus one-hot encoding (`handle_unknown='ignore'`) to nominal predictors (`cp`, `restecg`, `slope`, `thal`). `StandardScaler` was applied strictly inside the pipeline and only for scale-sensitive models (Logistic Regression, SVM, KNN, MLP). Inner `RandomizedSearchCV` evaluated up to 12 candidate hyperparameter sets per outer fold without inspecting external cohorts.
+
 ## 3.5 Ensemble Learning
 
-Two ensemble approaches were investigated using Logistic Regression, Support Vector Machine, Random Forest and CatBoost as component classifiers.
+Two exploratory ensemble approaches were first investigated using Logistic Regression, Support Vector Machine, Random Forest and CatBoost as component classifiers (`ensemble_experiment`).
 
-Soft voting combined predicted class probabilities from the individual classifiers.
+Soft voting combined predicted class probabilities from the individual classifiers, while stacking employed a meta-classifier trained on cross-validated predictions generated from the component models. Those earlier ensemble configurations used fixed parameters without an identical hyperparameter-search budget as the nested-tuned individual models.
 
-Stacking employed a meta-classifier trained on cross-validated predictions generated from the component models.
-
-Both approaches were evaluated using the same outer validation folds employed in the individual-model benchmark.
-
-The ensemble configurations were exploratory and were not subjected to an identical hyperparameter-search budget as the nested-tuned individual models.
+In `benchmark_v2`, a separately evaluated **Soft Voting (Calibrated)** ensemble combined tuned Logistic Regression, Random Forest, Support Vector Machine, and XGBoost pipelines. Within each outer training fold, every component pipeline underwent inner 3-fold hyperparameter tuning and inner 3-fold sigmoid calibration (`CalibratedClassifierCV`) prior to equal-weight probability averaging on the untouched outer validation fold. After internal nested-CV evaluation concluded, final production-demo pipelines for all models and the calibrated ensemble were refitted on the complete Cleveland cohort (`n = 303`) using 3-fold inner CV (`artifacts/benchmark_v2/`).
 
 ## 3.6 External Validation
 
@@ -245,20 +256,23 @@ The study examined changes in ROC-AUC, sensitivity, specificity and Brier score.
 
 Predictive performance was assessed using:
 
-- ROC-AUC and precision-recall AUC for discrimination.
-- Accuracy, balanced accuracy and F1-score for classification performance.
+- ROC-AUC and precision-recall AUC, explicitly defined as Average Precision ($\mathrm{AP} = \sum_n (R_n - R_{n-1}) P_n$ via `average_precision_score`, where baseline AP equals the positive-class prevalence, 0.4587 in Cleveland), for discrimination.
+- Accuracy, balanced accuracy, F1-score, and Matthews correlation coefficient (MCC) for thresholded classification performance.
 - Sensitivity and specificity for disease-positive and disease-negative classification.
 - False-positive and false-negative counts for threshold-dependent errors.
 - Brier score for overall probabilistic prediction error.
 - Calibration curves for exploratory assessment of probability reliability.
+- Mean fold fit time (including inner tuning) and per-sample inference latency (`ms/sample`) in `benchmark_v2`.
 
-A decision threshold of 0.5 was used in the reported feature-ablation comparisons.
+A decision threshold of 0.5 was used in the reported internal and feature-ablation comparisons.
 
 Threshold sensitivity analyses examined the effects of alternative thresholds without treating thresholds optimized on external data as independently validated.
 
 ## 3.11 Statistical Analysis
 
-Paired bootstrap resampling with 2,000 iterations was used to estimate 95% confidence intervals for selected external performance differences.
+Because cross-validation training folds overlap substantially (~75% shared samples in 5-fold CV), treating fold metrics as independent observations underestimates variance. For `benchmark_v2` internal CV summaries, 95% confidence intervals for fold-level means were estimated using the **Nadeau and Bengio (2003) corrected resampled $t$-interval** ($\mathrm{SE}_{\mathrm{NB}} = s \sqrt{1/K + n_{\mathrm{test}}/n_{\mathrm{train}}}$, $\mathrm{df} = 4$), supplemented by stratified patient-level bootstrap 95% confidence intervals (2,000 resamples) computed on pooled out-of-fold predictions (`n = 303`).
+
+For external validation comparisons, paired bootstrap resampling with 2,000 iterations was used to estimate 95% confidence intervals for selected external performance differences.
 
 Comparisons were performed using paired observations from the same hospital and model configurations.
 
@@ -270,13 +284,14 @@ Statistical findings were interpreted cautiously, particularly for Switzerland, 
 
 ## 3.12 Model Interpretability
 
-Permutation feature importance was evaluated for Logistic Regression and Random Forest using a stratified 80/20 split of the Cleveland dataset.
+Model interpretability was evaluated in two stages: an initial held-out 80/20 permutation importance analysis (`results/explainability/`) and an expanded leakage-free modular explainability framework (`explainability_v2`) supporting global, local, cross-cohort, and stability diagnostics.
 
-The models were fitted using the training portion of the split, and importance was assessed using the held-out test records.
+1. **Five-Fold Held-Out Permutation Importance**: Across all seven active `benchmark_v2` classifiers, raw clinical predictors were permuted 30 times on each untouched outer validation fold (`n ≈ 61`) using the fold-fitted `Pipeline` (`ColumnTransformer` + estimator), measuring mean ROC-AUC decrease.
+2. **Model-Specific Analytical SHAP Attributions**: Exact analytical SHAP values were computed strictly for mathematically compatible architectures: `shap.LinearExplainer` (standardized additive log-odds scale, reference = Cleveland training fold transformed mean) for Logistic Regression; `shap.TreeExplainer` (probability space for Random Forest; log-odds margin space for XGBoost and Gradient Boosting). Unsupported architectures (`Support Vector Machine`, `K-Nearest Neighbors`, `MLP Classifier`, `Soft Voting (Calibrated)`, `Dummy Classifier`) explicitly return `status="unavailable"` rather than fabricated or approximated attributions.
+3. **One-Hot Aggregation & Consistency Verification**: Additive Shapley values across one-hot encoded dummy columns (`cp`, `restecg`, `slope`, `thal`) were summed back to the 13 original clinical variables, preserving exact local accuracy (`base_value + sum(clinical_SHAP) == model_raw_output`, verified across all 303 Cleveland OOF rows with max error `< 1e-6`).
+4. **Explanation Stability & Cross-Cohort Comparison**: Five-fold rank stability was quantified via pairwise Spearman $\rho$, Kendall $\tau$, and Top-3 Jaccard overlap across all $\binom{5}{2} = 10$ fold pairs. Cohort-level explanation alignment compared Cleveland OOF mean `|SHAP|` profiles against zero-corrected Hungary (`n = 294`), VA Long Beach (`n = 200`), and heavily imputed Switzerland (`n = 123`).
 
-Each clinical predictor was permuted 30 times, and the resulting changes in ROC-AUC were summarized.
-
-Permutation importance was interpreted as a measure of model reliance rather than evidence of a causal relationship between clinical variables and disease.
+All attributions quantify statistical model reliance in historical observational data and do not establish causality or imply that modifying an attributed clinical variable would prevent coronary disease.
 
 ## 3.13 Reproducibility
 
@@ -329,6 +344,24 @@ Although Logistic Regression ranked first in several metrics, the differences be
 
 **Figure 1:** Nested cross-validation ROC-AUC comparison.
 
+### 4.1.1 Standardized 8-Model and Calibrated Ensemble Internal Results (Benchmark v2)
+
+In the expanded `benchmark_v2` nested cross-validation on Cleveland (`n = 303`, 5 outer x 3 inner folds), **MLP Classifier** achieved the highest outer-fold mean ROC-AUC (`0.9189 ± 0.0265`, Nadeau–Bengio 95% CI `[0.8695, 0.9683]`), closely followed by **Soft Voting (Calibrated)** (`0.9177 ± 0.0251`, NB 95% CI `[0.8710, 0.9644]`), **Logistic Regression** (`0.9170 ± 0.0255`, NB 95% CI `[0.8695, 0.9646]`), **K-Nearest Neighbors** (`0.9166 ± 0.0225`), and **Support Vector Machine** (`0.9114 ± 0.0279`). All seven active classifiers substantially outperformed the **Dummy Classifier** baseline (`0.5000` ROC-AUC, `0.4587` AP, `0.2483` Brier).
+
+| Model | ROC-AUC (mean ± SD) | NB 95% CI (ROC-AUC) | PR-AUC (AP) | Bal. Acc. | Sensitivity | Specificity | F1-score | MCC | Brier |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| MLP Classifier | 0.9189 ± 0.0265 | [0.8695, 0.9683] | 0.9160 | 0.8439 | 0.7910 | 0.8968 | 0.8263 | 0.6962 | 0.1156 |
+| Soft Voting (Calibrated) | 0.9177 ± 0.0251 | [0.8710, 0.9644] | 0.9146 | 0.8468 | 0.7910 | 0.9027 | 0.8290 | 0.7016 | **0.1150** |
+| Logistic Regression | 0.9170 ± 0.0255 | [0.8695, 0.9646] | 0.9147 | 0.8530 | 0.7910 | **0.9150** | 0.8359 | 0.7161 | 0.1170 |
+| K-Nearest Neighbors | 0.9166 ± 0.0225 | [0.8748, 0.9585] | 0.9152 | 0.8481 | 0.8056 | 0.8907 | 0.8324 | 0.7035 | 0.1155 |
+| Support Vector Machine | 0.9114 ± 0.0279 | [0.8594, 0.9634] | 0.9120 | **0.8608** | **0.8127** | 0.9089 | **0.8456** | **0.7289** | 0.1155 |
+| Random Forest | 0.9089 ± 0.0282 | [0.8564, 0.9615] | 0.9087 | 0.8239 | 0.7693 | 0.8784 | 0.8045 | 0.6553 | 0.1285 |
+| XGBoost | 0.9012 ± 0.0222 | [0.8597, 0.9426] | 0.8954 | 0.8244 | 0.7765 | 0.8723 | 0.8059 | 0.6563 | 0.1276 |
+| Gradient Boosting | 0.8966 ± 0.0180 | [0.8631, 0.9302] | 0.8934 | 0.8070 | 0.7479 | 0.8661 | 0.7846 | 0.6213 | 0.1343 |
+| Dummy Classifier | 0.5000 ± 0.0000 | [0.5000, 0.5000] | 0.4587 | 0.5000 | 0.0000 | 1.0000 | 0.0000 | 0.0000 | 0.2483 |
+
+**Soft Voting (Calibrated)** achieved the lowest outer-fold mean Brier score (`0.1150`) and the highest pooled out-of-fold ROC-AUC (`0.9156`, stratified bootstrap 95% CI `[0.8842, 0.9464]`), while **Support Vector Machine** achieved the highest thresholded balanced accuracy (`0.8608`), sensitivity (`0.8127`), F1-score (`0.8456`), and MCC (`0.7289`). Mean fold tuning/fit wall times ranged from `0.0068 s` (Dummy) and `0.3084 s` (Logistic Regression) to `3.6810 s` (MLP), `4.1740 s` (Random Forest), and `6.0969 s` (Soft Voting Calibrated), with per-sample inference below `0.8 ms/sample` across all candidates. Overlapping Nadeau–Bengio and OOF bootstrap confidence intervals across the top five models indicate comparable internal performance rather than statistically decisive separation on `n = 303`.
+
 ## 4.2 Ensemble Learning Results
 
 Soft Voting and Stacking were compared against the leading individual classifiers.
@@ -374,6 +407,31 @@ However, the improvements in sensitivity were accompanied by decreases in specif
 For example, in VA Long Beach, Shared9 Logistic Regression increased sensitivity from 0.5235 to 0.7651, while specificity decreased from 0.7647 to 0.5294.
 
 Thus, reduced-feature modeling changed the balance between disease-positive detection and false-positive classifications rather than uniformly improving all evaluation metrics.
+
+### 4.3.1 Standardized Frozen-Model Cross-Cohort Generalization (Phase 4 Exploratory Audit)
+
+When the frozen Cleveland-trained `benchmark_v2` pipelines (`n = 303`, zero external tuning or threshold adjustment) were evaluated on zero-corrected external hospital cohorts (`chol=0` and `trestbps=0` reclassified as missing), internal rankings did not preserve external robustness. Although **MLP Classifier** led internal Cleveland nested CV (`0.9189` ROC-AUC), it suffered the sharpest external degradation (Hungary `0.8337`, Switzerland `0.6043`, VA Long Beach `0.6461`; Brier up to `0.4081` in VA Long Beach and `0.6842` on raw uncleaned Switzerland). By contrast, **Soft Voting (Calibrated)** (`0.8956` Hungary, `0.7750` Switzerland, `0.7177` VA Long Beach), **Random Forest** (`0.8979`, `0.7620`, `0.7321`), and **Logistic Regression** (`0.8935`, `0.7478`, `0.7029`) retained markedly stronger discrimination and lower probability error.
+
+| Hospital (Zero-Corrected) | Model | ROC-AUC | Sensitivity | Specificity | Brier | ECE | False Negatives |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Hungary (`n=294`, pos=106) | Soft Voting (Calibrated) | 0.8956 | 0.5849 | 0.9574 | **0.1323** | 0.1008 | 44 |
+| Hungary (`n=294`, pos=106) | Logistic Regression | 0.8935 | 0.5849 | 0.9628 | 0.1326 | **0.0895** | 44 |
+| Hungary (`n=294`, pos=106) | Random Forest | **0.8979** | 0.4906 | **0.9681** | 0.1421 | 0.1074 | 54 |
+| Hungary (`n=294`, pos=106) | MLP Classifier | 0.8337 | **0.6321** | 0.8883 | 0.1713 | 0.1404 | **39** |
+| Switzerland (`n=123`, pos=115) | Soft Voting (Calibrated) | **0.7750** | **0.5304** | **0.8750** | 0.2777 | **0.4251** | **54** |
+| Switzerland (`n=123`, pos=115) | Logistic Regression | 0.7478 | 0.5217 | **0.8750** | **0.2724** | 0.4256 | 55 |
+| Switzerland (`n=123`, pos=115) | Random Forest | 0.7620 | 0.4696 | 0.7500 | 0.2813 | 0.4478 | 61 |
+| Switzerland (`n=123`, pos=115) | MLP Classifier | 0.6043 | 0.5130 | 0.5000 | 0.4032 | 0.4669 | 56 |
+| VA Long Beach (`n=200`, pos=149) | Soft Voting (Calibrated) | 0.7177 | 0.4698 | 0.8431 | **0.2849** | 0.3236 | 79 |
+| VA Long Beach (`n=200`, pos=149) | Logistic Regression | 0.7029 | **0.4832** | 0.8431 | 0.2881 | **0.3223** | **77** |
+| VA Long Beach (`n=200`, pos=149) | Random Forest | **0.7321** | 0.4698 | **0.8824** | 0.2853 | 0.3434 | 79 |
+| VA Long Beach (`n=200`, pos=149) | MLP Classifier | 0.6461 | 0.4430 | 0.8039 | 0.4081 | 0.3984 | 83 |
+
+Consistent with the earlier sensitivity analysis, reclassifying implausible `chol=0` and `trestbps=0` measurements as missing reduced false negatives and Brier error in Switzerland and VA Long Beach across the evaluated models (e.g., Soft Voting Calibrated Switzerland false negatives fell from 67 to 54 and Brier from `0.3276` to `0.2777`; Logistic Regression false negatives fell from 70 to 55 and Brier from `0.3589` to `0.2724`).
+
+In the expanded predefined feature-availability ablation (`F0_All13` through `F4_Shared9`, zero-corrected externals), excluding `ca`, `thal`, `slope`, and `fbs` substantially reduced false negatives across all three hospitals for Soft Voting (Calibrated) (VA Long Beach FN: `77 -> 26`, sensitivity `0.4832 -> 0.8255`, Brier `0.2852 -> 0.1780`; Switzerland FN: `54 -> 28`, Brier `0.2785 -> 0.1639`) and Logistic Regression (VA Long Beach FN: `77 -> 22`, sensitivity `0.4832 -> 0.8523`), accompanied by expected specificity reductions (`0.8431 -> 0.4902` in VA Long Beach).
+
+In the separate simulated missingness experiment conducted strictly on Cleveland 5-fold outer validation folds (`auxiliary_mcar` and `clinical_mcar`, 0% to 70% MCAR masking, 10 seeds per fold), train-fold mask augmentation (`All13_mask_augmented`) reduced Brier error relative to `All13_standard` at 70% auxiliary MCAR missingness for both Logistic Regression (`0.1336` vs. `0.1574`) and Random Forest (`0.1462` vs. `0.1737`), whereas MLP Classifier performed worse under mask augmentation (`0.2330` Brier vs. `0.1573`). Under severe global `clinical_mcar` (70% missingness across all 11 non-demographic clinical features), discrimination degraded across all strategies (`0.7768`–`0.7939` ROC-AUC).
 
 ## 4.4 Feature-Ablation Analysis
 
@@ -445,15 +503,40 @@ Nevertheless, permutation importance is not a causal analysis. The reported resu
 
 **Figure 5:** Permutation importance for Logistic Regression and Random Forest.
 
+### 4.7.1 Modular SHAP, Stability, and Cross-Cohort Explanation Findings (`explainability_v2`)
+
+Across all 303 Cleveland out-of-fold patients, analytical SHAP explanations satisfied exact local additivity (`max_fold_additivity_error < 1e-6` across Logistic Regression, Random Forest, XGBoost, and Gradient Boosting). Global SHAP importance and 5-fold held-out permutation importance converged on the same dominant predictors (`ca`, `thal`, `cp`, `oldpeak`, `thalach`), with `thalach` exhibiting consistent inverse association with predicted risk (Spearman correlation with SHAP value: `-0.9957` in Logistic Regression, `-0.9278` in Random Forest):
+
+| Model | Explanation Scale | Top-1 (`mean \|SHAP\|`) | Top-2 (`mean \|SHAP\|`) | Top-3 (`mean \|SHAP\|`) | Top-4 (`mean \|SHAP\|`) | SHAP 5-Fold Spearman $\rho$ | Perm. 5-Fold Spearman $\rho$ |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Logistic Regression | `log_odds` | `ca` (0.5509) | `thal` (0.4266) | `cp` (0.4139) | `oldpeak` (0.2880) | **0.9489** | 0.6357 |
+| Random Forest | `probability` | `thal` (0.1112) | `cp` (0.0878) | `ca` (0.0780) | `oldpeak` (0.0426) | **0.9445** | 0.6176 |
+| XGBoost | `log_odds` | `ca` (0.7458) | `cp` (0.7019) | `thal` (0.5812) | `oldpeak` (0.3323) | 0.8824 | 0.6368 |
+| Gradient Boosting | `log_odds` | `ca` (0.6448) | `cp` (0.6219) | `thal` (0.5510) | `oldpeak` (0.3210) | 0.8474 | 0.6031 |
+
+Global SHAP rankings demonstrated substantially higher cross-fold stability (Spearman $\rho = 0.8474$–$0.9489$; Top-3 Jaccard `0.80`–`1.00`) than held-out permutation ROC-AUC drops ($\rho = 0.5648$–$0.6505$ for linear/tree/SVM/MLP; `0.4231` for KNN), reflecting the higher variance of single-fold ROC-AUC permutation on ~61-patient test folds.
+
+Cross-cohort explanation comparison revealed why external missingness systematically depressed sensitivity under `All13` models: because `ca` is missing in 98.98% of Hungary and 99.00% of VA Long Beach records, median imputation sets `ca = 0.0`, producing a nearly constant negative log-odds offset (`-0.552` relative to the Cleveland training mean; `18.00%`–`18.56%` of total attribution share in Logistic Regression) even though `ca` was virtually unmeasured. Local patient-level inspections (e.g., Cleveland True Positive Row #1, `LR p = 0.978`, driven by `ca=+1.781`, `thalach=+0.613`, `cp=+0.460`; False Negative Row #16, `LR p = 0.260`, pulled down by `ca=-0.552` and `thalach=-0.307`) illustrated signed positive/negative clinical contributions, while unsupported architectures (`Soft Voting (Calibrated)`, `MLP Classifier`, `SVM`, `KNN`) explicitly returned `status="unavailable"`. Overall feature attributions confirm strong model reliance on `ca` and `thal` without implying causal mechanisms.
+
+## 4.8 Calibration Analysis (Development-Fitted Post-Hoc Calibration)
+
+Post-hoc probability calibration (`sigmoid` and `isotonic`) was fitted strictly via 3-fold internal CV within Cleveland training data (`n = 303`) and evaluated both internally on Cleveland outer OOF predictions and externally on zero-corrected hospital cohorts. Internally on Cleveland OOF, **sigmoid (Platt) scaling** improved Brier score, ECE, and recalibration slope toward `1.0` for Random Forest (Brier `0.1294 -> 0.1193`, ECE `0.0994 -> 0.0544`, slope `1.6644 -> 1.1529`), Logistic Regression (Brier `0.1170 -> 0.1142`, ECE `0.0768 -> 0.0517`, slope `1.4275 -> 1.1949`), Support Vector Machine (`0.1246 -> 0.1188`), and XGBoost (`0.1301 -> 0.1273`), whereas `isotonic` calibration tended to overfit small-sample folds (raising Random Forest log loss from `0.4150` to `0.4961` and depressing slopes to `0.54`–`0.78`). Externally, positive calibration intercepts persisted across hospitals (`+0.70` to `+1.06` in Hungary; `+1.50` to `+1.77` in VA Long Beach; `+2.95` to `+3.68` in Switzerland), demonstrating that development-cohort calibration cannot correct prevalence shift across institutions (`36.1%` Hungary, `45.9%` Cleveland, `74.5%` VA, `93.5%` Switzerland).
+
+## 4.9 Paired Ensemble vs. Individual Baseline Comparisons
+
+Using 2,000-resample paired stratified bootstrap comparisons and McNemar tests (`threshold = 0.50`), **Soft Voting (Calibrated)** achieved statistically consistent improvements over **MLP Classifier** across all three external cohorts in paired ROC-AUC (Hungary `+0.0619`, 95% CI `[0.0290, 0.1011]`; Switzerland `+0.1707`, `[0.0098, 0.3467]`; VA Long Beach `+0.0716`, `[0.0128, 0.1308]`) and Brier score (`-0.0391`, `-0.1255`, `-0.1232`), and improved over **Random Forest** on Cleveland OOF (`+0.0104` ROC-AUC `[0.0023, 0.0194]`, `-0.0135` Brier `[-0.0196, -0.0073]`). Conversely, Soft Voting (Calibrated) remained statistically indistinguishable from **Logistic Regression** on Cleveland OOF (`delta_roc_auc = +0.0013` `[-0.0045, 0.0077]`, McNemar `p = 0.7266`) and Hungary (`+0.0021` `[-0.0040, 0.0085]`, McNemar `p = 1.0000`).
+
+## 4.10 Age and Recorded-Sex Subgroup Audit
+
+Stratified evaluation across recorded sex (`Female`, `Male`) and age bands (`<50`, `50–60`, `>60`) revealed acute cohort-level sample constraints that preclude broad fairness claims. In Switzerland, all 10 female patients were disease-positive (`0` negative), rendering ROC-AUC and specificity undefined (`NaN`). VA Long Beach included only 6 female records (`3` positive, `3` negative), and Hungary contained only 9 patients aged `>60`. Within Cleveland OOF, Soft Voting (Calibrated) achieved ROC-AUC `0.9239` in females (`n = 97`) vs. `0.8986` in males (`n = 206`), whereas in Hungary (`n = 81` females, only `12` positive), external sensitivity for females fell to `0.4167` vs. `0.6064` in males (`n = 213`). These descriptive differences reflect prevalence shift, missingness heterogeneity, and small subgroup counts rather than causal or inherent algorithmic bias.
+
 # 5. Discussion
 
 ## 5.1 Main Findings
 
 The central finding of this study is that predictive performance within a development cohort does not guarantee comparable performance across hospital datasets.
 
-Although Logistic Regression achieved the highest mean internal ROC-AUC, externally evaluated models experienced substantial variation in discrimination, sensitivity and probability accuracy.
-
-The results also suggest that increasing model complexity does not necessarily improve predictive performance in small tabular clinical datasets.
+Although MLP Classifier achieved the highest mean internal ROC-AUC in `benchmark_v2` (`0.9189`), it experienced the sharpest cross-hospital degradation on external cohorts (`0.6043` in Switzerland, `0.6461` in VA Long Beach), whereas simpler Logistic Regression, Random Forest, and Soft Voting (Calibrated) generalized substantially better. This reinforces that model complexity selected solely on small single-center data (`n = 303`) can amplify vulnerability to domain shift.
 
 Feature availability emerged as an important practical consideration. The strong reliance of the full-feature models on `ca`, combined with its extensive missingness in external hospitals, provides a plausible explanation for some of the observed performance differences.
 
@@ -461,7 +544,9 @@ Feature availability emerged as an important practical consideration. The strong
 
 Feature reduction and simulated missingness augmentation offered different advantages.
 
-Reduced-feature models frequently improved disease-positive detection, but these gains often occurred alongside lower specificity.
+Separating simulated Cleveland MCAR missingness from natural external-hospital missingness clarified that train-time mask augmentation improves probability accuracy (Brier score) under high missingness of auxiliary tests (`ca`, `thal`, `slope`, `fbs`) for Logistic Regression and Random Forest, while `Shared9` remains immune to missingness in those four tests at the cost of lower peak performance when all 13 predictors are genuinely available (`0.8836` vs. `0.9170` Cleveland Logistic Regression ROC-AUC).
+
+Reduced-feature models frequently improved disease-positive detection externally, but these gains often occurred alongside lower specificity.
 
 Missingness augmentation improved Brier scores compared with full-feature training in several evaluations, but it did not consistently surpass reduced-feature approaches.
 
@@ -499,11 +584,11 @@ First, the datasets are relatively small, particularly the Switzerland cohort, w
 
 Second, the cohorts are historical and may not reflect modern diagnostic practices or contemporary patient populations.
 
-Third, the external datasets were examined repeatedly while developing feature-reduction, augmentation and cleaning experiments. As a result, these analyses are exploratory rather than independent confirmation of an optimized methodology.
+Third, the external datasets were examined repeatedly while developing feature-reduction, augmentation and cleaning experiments. As a result, these analyses are **exploratory cross-cohort robustness evaluations** rather than independent confirmation from untouched unseen test data, and deployment candidates must never be selected retrospectively from external test outcomes.
 
-Fourth, the bootstrap confidence intervals are conditional on fitted models and do not fully capture training-sample or model-selection uncertainty.
+Fourth, the bootstrap confidence intervals are conditional on fitted models and do not fully capture training-sample or model-selection uncertainty, while subgroup audits in Switzerland (`n = 10` females, `0` negatives) and VA Long Beach (`n = 6` females) suffer from extreme small-sample limitations.
 
-Fifth, model configurations differed in their hyperparameter tuning procedures, limiting some direct comparisons.
+Fifth, model configurations differed in their earlier exploratory hyperparameter tuning procedures, although `benchmark_v2` standardized nested tuning across all eight candidates and the calibrated soft-voting ensemble.
 
 Finally, although permutation importance provides information about model reliance, it cannot identify causal relationships between clinical features and disease.
 

@@ -1,0 +1,30 @@
+{
+  "model_id": "soft_voting_calibrated_shared9",
+  "base_slug": "soft_voting_calibrated",
+  "name": "Soft Voting Calibrated (Shared9)",
+  "version": "v2.0.0",
+  "family": "calibrated_ensemble",
+  "feature_set": "Shared9",
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak"
+  ],
+  "calibration_status": "sigmoid_calibrated_ensemble",
+  "calibration_method": "sigmoid",
+  "explainer_supported": false,
+  "description": "Reduced 9-feature variant excluding ca, thal, slope, and fbs (Soft Voting Calibrated (Shared9)).",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "internal_cv_roc_auc_mean": null,
+  "internal_cv_brier_mean": null,
+  "artifact_path": "artifacts/api_v1/soft_voting_calibrated_shared9/pipeline.joblib",
+  "sha256": "fa79c80263e714663783c084298354f024b2fb289b1b6484015e1e323416dad3",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

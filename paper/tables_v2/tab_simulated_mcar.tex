@@ -1,0 +1,50 @@
+\begin{table*}[t]
+\centering
+\caption{Isolated held-out simulated MCAR missingness stress test on Cleveland 5-fold CV (auxiliary tests vs.\ clinical predictors), comparing standard \texttt{All13}, train-time mask-augmented \texttt{All13}, and \texttt{Shared9}.}
+\label{tab:simulated_mcar}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrllcc}
+\toprule
+Scenario & Masked & Model & Strategy & ROC-AUC (Mean) & Brier (Mean) \\
+\midrule
+auxiliary\_mcar & 0\% & Logistic Regression & All13\_mask\_augmented & 0.9120 & 0.1235 \\
+auxiliary\_mcar & 0\% & Logistic Regression & All13\_standard & 0.9170 & 0.1170 \\
+auxiliary\_mcar & 0\% & Logistic Regression & Shared9\_standard & 0.8836 & 0.1388 \\
+auxiliary\_mcar & 0\% & MLP Classifier & All13\_mask\_augmented & 0.8276 & 0.2204 \\
+auxiliary\_mcar & 0\% & MLP Classifier & All13\_standard & 0.9200 & 0.1139 \\
+auxiliary\_mcar & 0\% & MLP Classifier & Shared9\_standard & 0.8804 & 0.1438 \\
+auxiliary\_mcar & 0\% & Random Forest & All13\_mask\_augmented & 0.8949 & 0.1349 \\
+auxiliary\_mcar & 0\% & Random Forest & All13\_standard & 0.9109 & 0.1294 \\
+auxiliary\_mcar & 0\% & Random Forest & Shared9\_standard & 0.8672 & 0.1541 \\
+auxiliary\_mcar & 70\% & Logistic Regression & All13\_mask\_augmented & 0.8886 & 0.1336 \\
+auxiliary\_mcar & 70\% & Logistic Regression & All13\_standard & 0.8801 & 0.1574 \\
+auxiliary\_mcar & 70\% & Logistic Regression & Shared9\_standard & 0.8836 & 0.1388 \\
+auxiliary\_mcar & 70\% & MLP Classifier & All13\_mask\_augmented & 0.8025 & 0.2330 \\
+auxiliary\_mcar & 70\% & MLP Classifier & All13\_standard & 0.8768 & 0.1573 \\
+auxiliary\_mcar & 70\% & MLP Classifier & Shared9\_standard & 0.8804 & 0.1438 \\
+auxiliary\_mcar & 70\% & Random Forest & All13\_mask\_augmented & 0.8721 & 0.1462 \\
+auxiliary\_mcar & 70\% & Random Forest & All13\_standard & 0.8655 & 0.1737 \\
+auxiliary\_mcar & 70\% & Random Forest & Shared9\_standard & 0.8672 & 0.1541 \\
+\midrule
+clinical\_mcar & 0\% & Logistic Regression & All13\_mask\_augmented & 0.9120 & 0.1235 \\
+clinical\_mcar & 0\% & Logistic Regression & All13\_standard & 0.9170 & 0.1170 \\
+clinical\_mcar & 0\% & Logistic Regression & Shared9\_standard & 0.8836 & 0.1388 \\
+clinical\_mcar & 0\% & MLP Classifier & All13\_mask\_augmented & 0.8276 & 0.2204 \\
+clinical\_mcar & 0\% & MLP Classifier & All13\_standard & 0.9200 & 0.1139 \\
+clinical\_mcar & 0\% & MLP Classifier & Shared9\_standard & 0.8804 & 0.1438 \\
+clinical\_mcar & 0\% & Random Forest & All13\_mask\_augmented & 0.8949 & 0.1349 \\
+clinical\_mcar & 0\% & Random Forest & All13\_standard & 0.9109 & 0.1294 \\
+clinical\_mcar & 0\% & Random Forest & Shared9\_standard & 0.8672 & 0.1541 \\
+clinical\_mcar & 70\% & Logistic Regression & All13\_mask\_augmented & 0.7939 & 0.1885 \\
+clinical\_mcar & 70\% & Logistic Regression & All13\_standard & 0.7868 & 0.2048 \\
+clinical\_mcar & 70\% & Logistic Regression & Shared9\_standard & 0.7768 & 0.1965 \\
+clinical\_mcar & 70\% & MLP Classifier & All13\_mask\_augmented & 0.7298 & 0.2617 \\
+clinical\_mcar & 70\% & MLP Classifier & All13\_standard & 0.7815 & 0.2028 \\
+clinical\_mcar & 70\% & MLP Classifier & Shared9\_standard & 0.7733 & 0.2005 \\
+clinical\_mcar & 70\% & Random Forest & All13\_mask\_augmented & 0.7869 & 0.1907 \\
+clinical\_mcar & 70\% & Random Forest & All13\_standard & 0.7860 & 0.2095 \\
+clinical\_mcar & 70\% & Random Forest & Shared9\_standard & 0.7709 & 0.2058 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

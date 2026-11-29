@@ -1,0 +1,36 @@
+{
+  "tables": [
+    {
+      "file": "tab_cohorts.tex",
+      "sha256": "1af888bc6c040d823df0f35f5e82115f028f6b9f0cb4655f1e27308ba4c03e5b"
+    },
+    {
+      "file": "tab_internal_benchmark.tex",
+      "sha256": "8656e8898fcd53b2f47ad3708fa3548be7b516e14154f66f2b7ffb5d4c5fb2d3"
+    },
+    {
+      "file": "tab_external_validation.tex",
+      "sha256": "648c114d2660664f3e3577ef67daef512b3b2a86578152e0e4f2a224c2e5d672"
+    },
+    {
+      "file": "tab_feature_ablation.tex",
+      "sha256": "69ed8a5ed1b20e382cbc32a2f6b4107b1b3de4f3aafa20f4ad35587d0c3e1fa6"
+    },
+    {
+      "file": "tab_simulated_mcar.tex",
+      "sha256": "b6c4949fc778b212f69066679231b27fcd16bee19548a97aa4706e549f2c57a7"
+    },
+    {
+      "file": "tab_calibration.tex",
+      "sha256": "69b2d5533d00782ac938f55024b02c19e92313670888eea67fae084652bba398"
+    },
+    {
+      "file": "tab_subgroup_audit.tex",
+      "sha256": "452c7543da2976b75ac8257419e26c27c3e62a7132be600cdc2e815dca3c25fc"
+    },
+    {
+      "file": "tab_explainability_stability.tex",
+      "sha256": "d6eb070925046dd6467eb3d97aab9ebf24260c42de47d85b242edb004362090c"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Support Vector Machine",
+  "slug": "support_vector_machine",
+  "family": "kernel",
+  "needs_scaling": true,
+  "description": "RBF-kernel SVM with internal Platt probability scaling and z-scored inputs.",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "selected_hyperparameters": {
+    "model__gamma": 0.01,
+    "model__C": 0.5
+  },
+  "refit_time_sec": 0.650774999987334,
+  "single_sample_inference_ms": 2.8426999924704432,
+  "internal_cv_roc_auc_mean": 0.9114049723424724,
+  "internal_cv_brier_mean": 0.11546016786633947,
+  "artifact_path": "artifacts/benchmark_v2/support_vector_machine/pipeline.joblib",
+  "sha256": "2344bb682264ce0d77e152ff11808657ac9b0e42b902d5f4265656f24c48f10a",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

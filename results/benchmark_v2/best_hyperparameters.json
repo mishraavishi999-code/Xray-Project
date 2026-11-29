@@ -1,0 +1,501 @@
+{
+  "nested_cv_folds": {
+    "Dummy Classifier": [
+      {
+        "fold": 1,
+        "best_params": {}
+      },
+      {
+        "fold": 2,
+        "best_params": {}
+      },
+      {
+        "fold": 3,
+        "best_params": {}
+      },
+      {
+        "fold": 4,
+        "best_params": {}
+      },
+      {
+        "fold": 5,
+        "best_params": {}
+      }
+    ],
+    "Logistic Regression": [
+      {
+        "fold": 1,
+        "best_params": {
+          "model__C": 0.1
+        }
+      },
+      {
+        "fold": 2,
+        "best_params": {
+          "model__C": 0.1
+        }
+      },
+      {
+        "fold": 3,
+        "best_params": {
+          "model__C": 0.1
+        }
+      },
+      {
+        "fold": 4,
+        "best_params": {
+          "model__C": 0.05
+        }
+      },
+      {
+        "fold": 5,
+        "best_params": {
+          "model__C": 0.1
+        }
+      }
+    ],
+    "Random Forest": [
+      {
+        "fold": 1,
+        "best_params": {
+          "model__n_estimators": 300,
+          "model__min_samples_leaf": 4,
+          "model__max_depth": null
+        }
+      },
+      {
+        "fold": 2,
+        "best_params": {
+          "model__n_estimators": 300,
+          "model__min_samples_leaf": 1,
+          "model__max_depth": 7
+        }
+      },
+      {
+        "fold": 3,
+        "best_params": {
+          "model__n_estimators": 200,
+          "model__min_samples_leaf": 4,
+          "model__max_depth": 3
+        }
+      },
+      {
+        "fold": 4,
+        "best_params": {
+          "model__n_estimators": 100,
+          "model__min_samples_leaf": 2,
+          "model__max_depth": 3
+        }
+      },
+      {
+        "fold": 5,
+        "best_params": {
+          "model__n_estimators": 200,
+          "model__min_samples_leaf": 4,
+          "model__max_depth": 7
+        }
+      }
+    ],
+    "Support Vector Machine": [
+      {
+        "fold": 1,
+        "best_params": {
+          "model__gamma": 0.01,
+          "model__C": 1.0
+        }
+      },
+      {
+        "fold": 2,
+        "best_params": {
+          "model__gamma": 0.01,
+          "model__C": 1.0
+        }
+      },
+      {
+        "fold": 3,
+        "best_params": {
+          "model__gamma": 0.01,
+          "model__C": 5.0
+        }
+      },
+      {
+        "fold": 4,
+        "best_params": {
+          "model__gamma": 0.01,
+          "model__C": 1.0
+        }
+      },
+      {
+        "fold": 5,
+        "best_params": {
+          "model__gamma": 0.01,
+          "model__C": 1.0
+        }
+      }
+    ],
+    "K-Nearest Neighbors": [
+      {
+        "fold": 1,
+        "best_params": {
+          "model__weights": "distance",
+          "model__n_neighbors": 21,
+          "model__metric": "manhattan"
+        }
+      },
+      {
+        "fold": 2,
+        "best_params": {
+          "model__weights": "distance",
+          "model__n_neighbors": 15,
+          "model__metric": "manhattan"
+        }
+      },
+      {
+        "fold": 3,
+        "best_params": {
+          "model__weights": "distance",
+          "model__n_neighbors": 21,
+          "model__metric": "manhattan"
+        }
+      },
+      {
+        "fold": 4,
+        "best_params": {
+          "model__weights": "distance",
+          "model__n_neighbors": 21,
+          "model__metric": "manhattan"
+        }
+      },
+      {
+        "fold": 5,
+        "best_params": {
+          "model__weights": "distance",
+          "model__n_neighbors": 11,
+          "model__metric": "manhattan"
+        }
+      }
+    ],
+    "Gradient Boosting": [
+      {
+        "fold": 1,
+        "best_params": {
+          "model__subsample": 0.8,
+          "model__n_estimators": 100,
+          "model__max_depth": 3,
+          "model__learning_rate": 0.1
+        }
+      },
+      {
+        "fold": 2,
+        "best_params": {
+          "model__subsample": 0.8,
+          "model__n_estimators": 100,
+          "model__max_depth": 2,
+          "model__learning_rate": 0.03
+        }
+      },
+      {
+        "fold": 3,
+        "best_params": {
+          "model__subsample": 0.8,
+          "model__n_estimators": 50,
+          "model__max_depth": 2,
+          "model__learning_rate": 0.03
+        }
+      },
+      {
+        "fold": 4,
+        "best_params": {
+          "model__subsample": 0.8,
+          "model__n_estimators": 50,
+          "model__max_depth": 2,
+          "model__learning_rate": 0.05
+        }
+      },
+      {
+        "fold": 5,
+        "best_params": {
+          "model__subsample": 1.0,
+          "model__n_estimators": 100,
+          "model__max_depth": 2,
+          "model__learning_rate": 0.05
+        }
+      }
+    ],
+    "XGBoost": [
+      {
+        "fold": 1,
+        "best_params": {
+          "model__subsample": 0.8,
+          "model__n_estimators": 100,
+          "model__max_depth": 2,
+          "model__learning_rate": 0.05
+        }
+      },
+      {
+        "fold": 2,
+        "best_params": {
+          "model__subsample": 1.0,
+          "model__n_estimators": 250,
+          "model__max_depth": 2,
+          "model__learning_rate": 0.05
+        }
+      },
+      {
+        "fold": 3,
+        "best_params": {
+          "model__subsample": 0.8,
+          "model__n_estimators": 100,
+          "model__max_depth": 2,
+          "model__learning_rate": 0.03
+        }
+      },
+      {
+        "fold": 4,
+        "best_params": {
+          "model__subsample": 0.8,
+          "model__n_estimators": 100,
+          "model__max_depth": 2,
+          "model__learning_rate": 0.05
+        }
+      },
+      {
+        "fold": 5,
+        "best_params": {
+          "model__subsample": 0.8,
+          "model__n_estimators": 100,
+          "model__max_depth": 2,
+          "model__learning_rate": 0.05
+        }
+      }
+    ],
+    "MLP Classifier": [
+      {
+        "fold": 1,
+        "best_params": {
+          "model__learning_rate_init": 0.001,
+          "model__hidden_layer_sizes": [
+            32
+          ],
+          "model__alpha": 3.0
+        }
+      },
+      {
+        "fold": 2,
+        "best_params": {
+          "model__learning_rate_init": 0.001,
+          "model__hidden_layer_sizes": [
+            32
+          ],
+          "model__alpha": 3.0
+        }
+      },
+      {
+        "fold": 3,
+        "best_params": {
+          "model__learning_rate_init": 0.001,
+          "model__hidden_layer_sizes": [
+            64
+          ],
+          "model__alpha": 3.0
+        }
+      },
+      {
+        "fold": 4,
+        "best_params": {
+          "model__learning_rate_init": 0.001,
+          "model__hidden_layer_sizes": [
+            32
+          ],
+          "model__alpha": 1.0
+        }
+      },
+      {
+        "fold": 5,
+        "best_params": {
+          "model__learning_rate_init": 0.005,
+          "model__hidden_layer_sizes": [
+            32
+          ],
+          "model__alpha": 3.0
+        }
+      }
+    ],
+    "Soft Voting (Calibrated)": [
+      {
+        "fold": 1,
+        "base_params": {
+          "logistic_regression": {
+            "model__C": 0.1
+          },
+          "random_forest": {
+            "model__n_estimators": 200,
+            "model__min_samples_leaf": 4,
+            "model__max_depth": 3
+          },
+          "support_vector_machine": {
+            "model__gamma": 0.01,
+            "model__C": 5.0
+          },
+          "xgboost": {
+            "model__subsample": 0.8,
+            "model__n_estimators": 100,
+            "model__max_depth": 2,
+            "model__learning_rate": 0.05
+          }
+        }
+      },
+      {
+        "fold": 2,
+        "base_params": {
+          "logistic_regression": {
+            "model__C": 0.1
+          },
+          "random_forest": {
+            "model__n_estimators": 200,
+            "model__min_samples_leaf": 1,
+            "model__max_depth": 7
+          },
+          "support_vector_machine": {
+            "model__gamma": 0.01,
+            "model__C": 1.0
+          },
+          "xgboost": {
+            "model__subsample": 1.0,
+            "model__n_estimators": 200,
+            "model__max_depth": 2,
+            "model__learning_rate": 0.03
+          }
+        }
+      },
+      {
+        "fold": 3,
+        "base_params": {
+          "logistic_regression": {
+            "model__C": 0.1
+          },
+          "random_forest": {
+            "model__n_estimators": 100,
+            "model__min_samples_leaf": 2,
+            "model__max_depth": 3
+          },
+          "support_vector_machine": {
+            "model__gamma": 0.01,
+            "model__C": 1.0
+          },
+          "xgboost": {
+            "model__subsample": 1.0,
+            "model__n_estimators": 100,
+            "model__max_depth": 2,
+            "model__learning_rate": 0.03
+          }
+        }
+      },
+      {
+        "fold": 4,
+        "base_params": {
+          "logistic_regression": {
+            "model__C": 0.05
+          },
+          "random_forest": {
+            "model__n_estimators": 100,
+            "model__min_samples_leaf": 4,
+            "model__max_depth": 3
+          },
+          "support_vector_machine": {
+            "model__gamma": 0.01,
+            "model__C": 1.0
+          },
+          "xgboost": {
+            "model__subsample": 0.8,
+            "model__n_estimators": 200,
+            "model__max_depth": 2,
+            "model__learning_rate": 0.03
+          }
+        }
+      },
+      {
+        "fold": 5,
+        "base_params": {
+          "logistic_regression": {
+            "model__C": 0.1
+          },
+          "random_forest": {
+            "model__n_estimators": 100,
+            "model__min_samples_leaf": 4,
+            "model__max_depth": 7
+          },
+          "support_vector_machine": {
+            "model__gamma": 0.01,
+            "model__C": 1.0
+          },
+          "xgboost": {
+            "model__subsample": 0.8,
+            "model__n_estimators": 100,
+            "model__max_depth": 2,
+            "model__learning_rate": 0.05
+          }
+        }
+      }
+    ]
+  },
+  "final_cleveland_refit": {
+    "Dummy Classifier": {},
+    "Logistic Regression": {
+      "model__C": 0.1
+    },
+    "Random Forest": {
+      "model__n_estimators": 200,
+      "model__min_samples_leaf": 4,
+      "model__max_depth": 7
+    },
+    "Support Vector Machine": {
+      "model__gamma": 0.01,
+      "model__C": 0.5
+    },
+    "K-Nearest Neighbors": {
+      "model__weights": "distance",
+      "model__n_neighbors": 15,
+      "model__metric": "manhattan"
+    },
+    "Gradient Boosting": {
+      "model__subsample": 0.8,
+      "model__n_estimators": 50,
+      "model__max_depth": 2,
+      "model__learning_rate": 0.05
+    },
+    "XGBoost": {
+      "model__subsample": 0.8,
+      "model__n_estimators": 100,
+      "model__max_depth": 2,
+      "model__learning_rate": 0.05
+    },
+    "MLP Classifier": {
+      "model__learning_rate_init": 0.005,
+      "model__hidden_layer_sizes": [
+        64
+      ],
+      "model__alpha": 0.1
+    },
+    "Soft Voting (Calibrated)": {
+      "logistic_regression": {
+        "model__C": 0.1
+      },
+      "random_forest": {
+        "model__n_estimators": 300,
+        "model__min_samples_leaf": 4,
+        "model__max_depth": 5
+      },
+      "support_vector_machine": {
+        "model__gamma": 0.01,
+        "model__C": 1.0
+      },
+      "xgboost": {
+        "model__subsample": 0.8,
+        "model__n_estimators": 100,
+        "model__max_depth": 2,
+        "model__learning_rate": 0.03
+      }
+    }
+  }
+}

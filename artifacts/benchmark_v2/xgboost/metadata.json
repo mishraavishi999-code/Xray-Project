@@ -1,0 +1,37 @@
+{
+  "name": "XGBoost",
+  "slug": "xgboost",
+  "family": "boosting_tree",
+  "needs_scaling": false,
+  "description": "Regularized XGBoost gradient-boosted trees.",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "selected_hyperparameters": {
+    "model__subsample": 0.8,
+    "model__n_estimators": 100,
+    "model__max_depth": 2,
+    "model__learning_rate": 0.05
+  },
+  "refit_time_sec": 1.0011053999187425,
+  "single_sample_inference_ms": 3.6503999726846814,
+  "internal_cv_roc_auc_mean": 0.9011614157447492,
+  "internal_cv_brier_mean": 0.1275758266084781,
+  "artifact_path": "artifacts/benchmark_v2/xgboost/pipeline.joblib",
+  "sha256": "d1481ac81f9c0522af4e9dade1c8abe832ba45ebb4248dbe8481aa9473a2e363",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

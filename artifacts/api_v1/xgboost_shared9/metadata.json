@@ -1,0 +1,30 @@
+{
+  "model_id": "xgboost_shared9",
+  "base_slug": "xgboost",
+  "name": "XGBoost (Shared9)",
+  "version": "v2.0.0",
+  "family": "boosting_tree",
+  "feature_set": "Shared9",
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak"
+  ],
+  "calibration_status": "uncalibrated",
+  "calibration_method": null,
+  "explainer_supported": true,
+  "description": "Reduced 9-feature variant excluding ca, thal, slope, and fbs (XGBoost (Shared9)).",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "internal_cv_roc_auc_mean": null,
+  "internal_cv_brier_mean": null,
+  "artifact_path": "artifacts/api_v1/xgboost_shared9/pipeline.joblib",
+  "sha256": "52c5e3f93f6bccf7e65b902b7ba18ef6d8e6d16c1123595b57f5bafe60b3d19f",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

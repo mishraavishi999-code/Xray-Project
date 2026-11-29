@@ -31,3 +31,30 @@ build/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Node / Next.js / Playwright
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+playwright-report/
+test-results/
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# LaTeX intermediate artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.synctex.gz

@@ -1,0 +1,16 @@
+\section{Research Questions and Contributions}
+We organize our investigation around five explicit research questions:
+\begin{itemize}[leftmargin=*,nosep]
+  \item \textbf{RQ1 (Internal Benchmark):} Under strict nested $5\times 3$ cross-validation with zero training-validation leakage, how do regularized linear models, kernel methods, neighborhood models, bagged/boosted tree ensembles, neural networks, and calibrated soft voting compare on discrimination, thresholded errors, and Brier error in Cleveland ($n=303$)?
+  \item \textbf{RQ2 (Exploratory Cross-Hospital Transport):} When Cleveland-fitted pipelines remain completely frozen, how severely do discrimination and calibration degrade across Hungary ($n=294$), Switzerland ($n=123$), and VA Long Beach ($n=200$), and do simpler or ensemble models generalize better than high-capacity baselines?
+  \item \textbf{RQ3 (Feature Availability and Missingness Shift):} How do structural missingness ($\ge 83\%$ missing \texttt{ca} and \texttt{thal}), physiological zero-coding (\texttt{chol}=0, \texttt{trestbps}=0), progressive feature ablation (\texttt{F0\_All13} $\to$ \texttt{F4\_Shared9}), and isolated simulated MCAR masking affect false-negative burden and calibration?
+  \item \textbf{RQ4 (Probability Calibration):} How effectively do development-fitted Platt sigmoid and isotonic calibration reduce internal and exploratory external calibration error without overfitting small development cohorts?
+  \item \textbf{RQ5 (Explainability Stability and Imputation Bias):} How stable are SHAP versus permutation feature rankings across outer CV folds, how does median imputation of absent predictors alter log-odds attributions externally, and which model architectures require explicit \texttt{unavailable} attribution reporting?
+\end{itemize}
+
+\subsection*{Key Empirical and Engineering Contributions}
+\begin{enumerate}[leftmargin=*,nosep]
+  \item \textbf{Zero-Leakage Experimental Separation:} Confirmatory nested $5\times 3$ CV on Cleveland ($n=303$) is strictly isolated from exploratory external validation ($n=617$ across three external centers) and isolated Cleveland MCAR masking, preventing cross-site leakage or SMOTE-induced optimism.
+  \item \textbf{Empirical Anatomy of External False Negatives:} We demonstrate mechanically via zero-value sanitization and cohort SHAP comparison how literal \texttt{chol}=0 records and median-imputed \texttt{ca}=0 ($-0.552$ log-odds offset) suppress external sensitivity, and quantify the sensitivity--specificity trade-off of reduced-feature \texttt{Shared9} models.
+  \item \textbf{Reproducible Programmatic Pipeline \& Software Platform:} All tables, figures, checksummed model artifacts (\texttt{artifacts/api\_v1/}), manifest indexes (\texttt{results/manifest.json}), and interactive research visualizations are generated deterministically without manual numeric transcription or runtime training.
+\end{enumerate}

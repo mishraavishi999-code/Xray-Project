@@ -1,0 +1,479 @@
+cohort,data_mode,model,calibration,bin_index,n,mean_predicted,observed_fraction
+Cleveland OOF,internal_oof,Logistic Regression,uncalibrated,0,38,0.07120591277131447,0.05263157894736842
+Cleveland OOF,internal_oof,Logistic Regression,uncalibrated,1,38,0.12472276065178249,0.02631578947368421
+Cleveland OOF,internal_oof,Logistic Regression,uncalibrated,2,38,0.21529953011714784,0.23684210526315788
+Cleveland OOF,internal_oof,Logistic Regression,uncalibrated,3,37,0.3270758348039471,0.24324324324324326
+Cleveland OOF,internal_oof,Logistic Regression,uncalibrated,4,38,0.4655018448673855,0.42105263157894735
+Cleveland OOF,internal_oof,Logistic Regression,uncalibrated,5,38,0.666529211197278,0.8157894736842105
+Cleveland OOF,internal_oof,Logistic Regression,uncalibrated,6,38,0.858921049135389,0.8947368421052632
+Cleveland OOF,internal_oof,Logistic Regression,uncalibrated,7,38,0.9457602882207402,0.9736842105263158
+Cleveland OOF,internal_oof,Logistic Regression,sigmoid,0,38,0.046472305060685254,0.02631578947368421
+Cleveland OOF,internal_oof,Logistic Regression,sigmoid,1,38,0.09313786729266212,0.02631578947368421
+Cleveland OOF,internal_oof,Logistic Regression,sigmoid,2,38,0.1762550409872532,0.2631578947368421
+Cleveland OOF,internal_oof,Logistic Regression,sigmoid,3,37,0.3061512956303457,0.24324324324324326
+Cleveland OOF,internal_oof,Logistic Regression,sigmoid,4,38,0.46733994697054454,0.39473684210526316
+Cleveland OOF,internal_oof,Logistic Regression,sigmoid,5,38,0.7062976958981944,0.8421052631578947
+Cleveland OOF,internal_oof,Logistic Regression,sigmoid,6,38,0.8984929881857388,0.8947368421052632
+Cleveland OOF,internal_oof,Logistic Regression,sigmoid,7,38,0.9678947839368214,0.9736842105263158
+Cleveland OOF,internal_oof,Logistic Regression,isotonic,0,36,0.006909841678652913,0.027777777777777776
+Cleveland OOF,internal_oof,Logistic Regression,isotonic,1,40,0.03179581846432333,0.025
+Cleveland OOF,internal_oof,Logistic Regression,isotonic,2,38,0.1559980295888037,0.2631578947368421
+Cleveland OOF,internal_oof,Logistic Regression,isotonic,3,37,0.27802417310871413,0.2702702702702703
+Cleveland OOF,internal_oof,Logistic Regression,isotonic,4,37,0.4519959071612151,0.3783783783783784
+Cleveland OOF,internal_oof,Logistic Regression,isotonic,5,32,0.7632273466576156,0.8125
+Cleveland OOF,internal_oof,Logistic Regression,isotonic,6,45,0.9252211489089279,0.8888888888888888
+Cleveland OOF,internal_oof,Logistic Regression,isotonic,7,38,1.0,0.9736842105263158
+Cleveland OOF,internal_oof,Random Forest,uncalibrated,0,38,0.07665702624804722,0.02631578947368421
+Cleveland OOF,internal_oof,Random Forest,uncalibrated,1,38,0.16831293730364463,0.05263157894736842
+Cleveland OOF,internal_oof,Random Forest,uncalibrated,2,38,0.2566284425139365,0.2894736842105263
+Cleveland OOF,internal_oof,Random Forest,uncalibrated,3,37,0.36659978902086,0.13513513513513514
+Cleveland OOF,internal_oof,Random Forest,uncalibrated,4,38,0.47995951345931853,0.5
+Cleveland OOF,internal_oof,Random Forest,uncalibrated,5,38,0.630396534294554,0.7368421052631579
+Cleveland OOF,internal_oof,Random Forest,uncalibrated,6,38,0.7698741087247774,0.9736842105263158
+Cleveland OOF,internal_oof,Random Forest,uncalibrated,7,38,0.9118780639827646,0.9473684210526315
+Cleveland OOF,internal_oof,Random Forest,sigmoid,0,38,0.056186236926255524,0.02631578947368421
+Cleveland OOF,internal_oof,Random Forest,sigmoid,1,38,0.09700425328577093,0.05263157894736842
+Cleveland OOF,internal_oof,Random Forest,sigmoid,2,38,0.1663530363467331,0.2631578947368421
+Cleveland OOF,internal_oof,Random Forest,sigmoid,3,37,0.29737125119591845,0.13513513513513514
+Cleveland OOF,internal_oof,Random Forest,sigmoid,4,38,0.5028503669766958,0.5
+Cleveland OOF,internal_oof,Random Forest,sigmoid,5,38,0.7275623679485282,0.7894736842105263
+Cleveland OOF,internal_oof,Random Forest,sigmoid,6,38,0.8818748716981878,0.9473684210526315
+Cleveland OOF,internal_oof,Random Forest,sigmoid,7,38,0.9495835230946476,0.9473684210526315
+Cleveland OOF,internal_oof,Random Forest,isotonic,0,34,0.00023160290384237158,0.029411764705882353
+Cleveland OOF,internal_oof,Random Forest,isotonic,1,42,0.03881689201878085,0.023809523809523808
+Cleveland OOF,internal_oof,Random Forest,isotonic,2,38,0.14368077518840752,0.2631578947368421
+Cleveland OOF,internal_oof,Random Forest,isotonic,3,37,0.31559769571328794,0.24324324324324326
+Cleveland OOF,internal_oof,Random Forest,isotonic,4,38,0.4982050578872869,0.42105263157894735
+Cleveland OOF,internal_oof,Random Forest,isotonic,5,38,0.76820659386748,0.7894736842105263
+Cleveland OOF,internal_oof,Random Forest,isotonic,6,35,0.9368680508921213,0.9428571428571428
+Cleveland OOF,internal_oof,Random Forest,isotonic,7,41,0.9978319783197832,0.9512195121951219
+Cleveland OOF,internal_oof,MLP Classifier,uncalibrated,0,38,0.04369874095998355,0.05263157894736842
+Cleveland OOF,internal_oof,MLP Classifier,uncalibrated,1,38,0.0810069176205464,0.0
+Cleveland OOF,internal_oof,MLP Classifier,uncalibrated,2,38,0.17191405085731443,0.23684210526315788
+Cleveland OOF,internal_oof,MLP Classifier,uncalibrated,3,37,0.2959038318452087,0.24324324324324326
+Cleveland OOF,internal_oof,MLP Classifier,uncalibrated,4,38,0.46833781387098883,0.42105263157894735
+Cleveland OOF,internal_oof,MLP Classifier,uncalibrated,5,38,0.7488326140956517,0.8421052631578947
+Cleveland OOF,internal_oof,MLP Classifier,uncalibrated,6,38,0.9070957242099629,0.868421052631579
+Cleveland OOF,internal_oof,MLP Classifier,uncalibrated,7,38,0.969084561651404,1.0
+Cleveland OOF,internal_oof,MLP Classifier,sigmoid,0,38,0.08851605705361419,0.02631578947368421
+Cleveland OOF,internal_oof,MLP Classifier,sigmoid,1,38,0.12317147514612706,0.07894736842105263
+Cleveland OOF,internal_oof,MLP Classifier,sigmoid,2,38,0.1652081718787847,0.2631578947368421
+Cleveland OOF,internal_oof,MLP Classifier,sigmoid,3,37,0.2692159455594195,0.1891891891891892
+Cleveland OOF,internal_oof,MLP Classifier,sigmoid,4,38,0.44830347758769473,0.39473684210526316
+Cleveland OOF,internal_oof,MLP Classifier,sigmoid,5,38,0.7612383201944309,0.8157894736842105
+Cleveland OOF,internal_oof,MLP Classifier,sigmoid,6,38,0.8552059163592903,0.9736842105263158
+Cleveland OOF,internal_oof,MLP Classifier,sigmoid,7,38,0.9042793116163752,0.9210526315789473
+Cleveland OOF,internal_oof,MLP Classifier,isotonic,0,36,0.00487096153880218,0.027777777777777776
+Cleveland OOF,internal_oof,MLP Classifier,isotonic,1,38,0.05798085442357774,0.07894736842105263
+Cleveland OOF,internal_oof,MLP Classifier,isotonic,2,40,0.17714329958184502,0.225
+Cleveland OOF,internal_oof,MLP Classifier,isotonic,3,36,0.31341338976833844,0.2222222222222222
+Cleveland OOF,internal_oof,MLP Classifier,isotonic,4,39,0.44566322262093405,0.4358974358974359
+Cleveland OOF,internal_oof,MLP Classifier,isotonic,5,38,0.772635280092417,0.7894736842105263
+Cleveland OOF,internal_oof,MLP Classifier,isotonic,6,36,0.9127201788422641,0.9166666666666666
+Cleveland OOF,internal_oof,MLP Classifier,isotonic,7,40,0.9849986990430676,0.95
+Cleveland OOF,internal_oof,Support Vector Machine,uncalibrated,0,38,0.037231230365100745,0.05263157894736842
+Cleveland OOF,internal_oof,Support Vector Machine,uncalibrated,1,38,0.08031998309753885,0.05263157894736842
+Cleveland OOF,internal_oof,Support Vector Machine,uncalibrated,2,38,0.16033913094820082,0.23684210526315788
+Cleveland OOF,internal_oof,Support Vector Machine,uncalibrated,3,37,0.2967122675560173,0.24324324324324326
+Cleveland OOF,internal_oof,Support Vector Machine,uncalibrated,4,38,0.5195954847866533,0.4473684210526316
+Cleveland OOF,internal_oof,Support Vector Machine,uncalibrated,5,38,0.7820269037249914,0.7631578947368421
+Cleveland OOF,internal_oof,Support Vector Machine,uncalibrated,6,38,0.9249247836834106,0.868421052631579
+Cleveland OOF,internal_oof,Support Vector Machine,uncalibrated,7,38,0.9809228888560765,1.0
+Cleveland OOF,internal_oof,Support Vector Machine,sigmoid,0,38,0.0518233807644916,0.02631578947368421
+Cleveland OOF,internal_oof,Support Vector Machine,sigmoid,1,38,0.09675431864775459,0.05263157894736842
+Cleveland OOF,internal_oof,Support Vector Machine,sigmoid,2,38,0.17329910371558976,0.23684210526315788
+Cleveland OOF,internal_oof,Support Vector Machine,sigmoid,3,37,0.2979057047653732,0.21621621621621623
+Cleveland OOF,internal_oof,Support Vector Machine,sigmoid,4,38,0.4717744538946085,0.4473684210526316
+Cleveland OOF,internal_oof,Support Vector Machine,sigmoid,5,38,0.7152581694650717,0.8157894736842105
+Cleveland OOF,internal_oof,Support Vector Machine,sigmoid,6,38,0.8901946624349315,0.8947368421052632
+Cleveland OOF,internal_oof,Support Vector Machine,sigmoid,7,38,0.9613889559576422,0.9736842105263158
+Cleveland OOF,internal_oof,Support Vector Machine,isotonic,0,31,0.0022943905722112444,0.03225806451612903
+Cleveland OOF,internal_oof,Support Vector Machine,isotonic,1,44,0.03798240751682794,0.06818181818181818
+Cleveland OOF,internal_oof,Support Vector Machine,isotonic,2,38,0.15732447203118735,0.21052631578947367
+Cleveland OOF,internal_oof,Support Vector Machine,isotonic,3,37,0.2657877983687586,0.21621621621621623
+Cleveland OOF,internal_oof,Support Vector Machine,isotonic,4,39,0.44414522784227256,0.4358974358974359
+Cleveland OOF,internal_oof,Support Vector Machine,isotonic,5,38,0.7932201054525535,0.8157894736842105
+Cleveland OOF,internal_oof,Support Vector Machine,isotonic,6,38,0.9280475807642651,0.868421052631579
+Cleveland OOF,internal_oof,Support Vector Machine,isotonic,7,38,0.9980452921742308,1.0
+Cleveland OOF,internal_oof,XGBoost,uncalibrated,0,38,0.032049929576092644,0.0
+Cleveland OOF,internal_oof,XGBoost,uncalibrated,1,38,0.0769763121283368,0.07894736842105263
+Cleveland OOF,internal_oof,XGBoost,uncalibrated,2,38,0.15078769114456678,0.2631578947368421
+Cleveland OOF,internal_oof,XGBoost,uncalibrated,3,37,0.2843822840903256,0.2702702702702703
+Cleveland OOF,internal_oof,XGBoost,uncalibrated,4,38,0.4728732767858003,0.4473684210526316
+Cleveland OOF,internal_oof,XGBoost,uncalibrated,5,38,0.7421566216569198,0.7631578947368421
+Cleveland OOF,internal_oof,XGBoost,uncalibrated,6,38,0.8952869835652804,0.9210526315789473
+Cleveland OOF,internal_oof,XGBoost,uncalibrated,7,38,0.9733651860764152,0.9210526315789473
+Cleveland OOF,internal_oof,XGBoost,sigmoid,0,38,0.08611987397132703,0.05263157894736842
+Cleveland OOF,internal_oof,XGBoost,sigmoid,1,38,0.11121277926658601,0.05263157894736842
+Cleveland OOF,internal_oof,XGBoost,sigmoid,2,38,0.16464319211817094,0.2631578947368421
+Cleveland OOF,internal_oof,XGBoost,sigmoid,3,37,0.27665968340295954,0.1891891891891892
+Cleveland OOF,internal_oof,XGBoost,sigmoid,4,38,0.476660241208917,0.47368421052631576
+Cleveland OOF,internal_oof,XGBoost,sigmoid,5,38,0.7649318728596396,0.7631578947368421
+Cleveland OOF,internal_oof,XGBoost,sigmoid,6,38,0.868763321260686,0.8947368421052632
+Cleveland OOF,internal_oof,XGBoost,sigmoid,7,38,0.9135181172589674,0.9736842105263158
+Cleveland OOF,internal_oof,XGBoost,isotonic,0,33,0.009578111496838656,0.030303030303030304
+Cleveland OOF,internal_oof,XGBoost,isotonic,1,42,0.0621071962698821,0.047619047619047616
+Cleveland OOF,internal_oof,XGBoost,isotonic,2,39,0.1650789267837237,0.2564102564102564
+Cleveland OOF,internal_oof,XGBoost,isotonic,3,35,0.253689848170394,0.2571428571428571
+Cleveland OOF,internal_oof,XGBoost,isotonic,4,40,0.47042494273434077,0.425
+Cleveland OOF,internal_oof,XGBoost,isotonic,5,37,0.777481710051631,0.7837837837837838
+Cleveland OOF,internal_oof,XGBoost,isotonic,6,39,0.9287725187774396,0.8974358974358975
+Cleveland OOF,internal_oof,XGBoost,isotonic,7,38,0.9979443738335058,0.9473684210526315
+Hungary,zero_corrected_external,Logistic Regression,uncalibrated,0,37,0.05355420083240905,0.08108108108108109
+Hungary,zero_corrected_external,Logistic Regression,uncalibrated,1,37,0.08264611578612024,0.0
+Hungary,zero_corrected_external,Logistic Regression,uncalibrated,2,36,0.11349207077974266,0.05555555555555555
+Hungary,zero_corrected_external,Logistic Regression,uncalibrated,3,37,0.15184130202686089,0.21621621621621623
+Hungary,zero_corrected_external,Logistic Regression,uncalibrated,4,37,0.22453407558139138,0.24324324324324326
+Hungary,zero_corrected_external,Logistic Regression,uncalibrated,5,36,0.3492095213974216,0.5277777777777778
+Hungary,zero_corrected_external,Logistic Regression,uncalibrated,6,37,0.5740865963797469,0.7837837837837838
+Hungary,zero_corrected_external,Logistic Regression,uncalibrated,7,37,0.7717387079388072,0.972972972972973
+Hungary,zero_corrected_external,Logistic Regression,sigmoid,0,37,0.047222633531489526,0.08108108108108109
+Hungary,zero_corrected_external,Logistic Regression,sigmoid,1,37,0.07334502329226973,0.0
+Hungary,zero_corrected_external,Logistic Regression,sigmoid,2,36,0.10197829213608937,0.08333333333333333
+Hungary,zero_corrected_external,Logistic Regression,sigmoid,3,37,0.14317319741648474,0.1891891891891892
+Hungary,zero_corrected_external,Logistic Regression,sigmoid,4,37,0.21852400477020179,0.24324324324324326
+Hungary,zero_corrected_external,Logistic Regression,sigmoid,5,36,0.359378878792122,0.5555555555555556
+Hungary,zero_corrected_external,Logistic Regression,sigmoid,6,37,0.598103176904614,0.7567567567567568
+Hungary,zero_corrected_external,Logistic Regression,sigmoid,7,37,0.809675509574211,0.972972972972973
+Hungary,zero_corrected_external,Logistic Regression,isotonic,0,37,0.016369321046785158,0.08108108108108109
+Hungary,zero_corrected_external,Logistic Regression,isotonic,1,2,0.030502270256417413,0.0
+Hungary,zero_corrected_external,Logistic Regression,isotonic,2,68,0.0460777479156463,0.058823529411764705
+Hungary,zero_corrected_external,Logistic Regression,isotonic,3,40,0.10538541105980617,0.125
+Hungary,zero_corrected_external,Logistic Regression,isotonic,4,36,0.19692247783011918,0.2777777777777778
+Hungary,zero_corrected_external,Logistic Regression,isotonic,5,37,0.33185912486113583,0.5405405405405406
+Hungary,zero_corrected_external,Logistic Regression,isotonic,6,37,0.705541037730104,0.7837837837837838
+Hungary,zero_corrected_external,Logistic Regression,isotonic,7,37,0.8587447885753435,0.9459459459459459
+Switzerland,zero_corrected_external,Logistic Regression,uncalibrated,0,16,0.1339394546280387,0.8125
+Switzerland,zero_corrected_external,Logistic Regression,uncalibrated,1,15,0.26132372878251037,0.8666666666666667
+Switzerland,zero_corrected_external,Logistic Regression,uncalibrated,2,15,0.37363333975102503,0.9333333333333333
+Switzerland,zero_corrected_external,Logistic Regression,uncalibrated,3,15,0.45926291184607265,0.9333333333333333
+Switzerland,zero_corrected_external,Logistic Regression,uncalibrated,4,16,0.5510877037885944,1.0
+Switzerland,zero_corrected_external,Logistic Regression,uncalibrated,5,15,0.6693505571256995,1.0
+Switzerland,zero_corrected_external,Logistic Regression,uncalibrated,6,15,0.7700523491776263,0.9333333333333333
+Switzerland,zero_corrected_external,Logistic Regression,uncalibrated,7,16,0.8552520325593327,1.0
+Switzerland,zero_corrected_external,Logistic Regression,sigmoid,0,16,0.11537902073896841,0.8125
+Switzerland,zero_corrected_external,Logistic Regression,sigmoid,1,15,0.24361114216536864,0.8666666666666667
+Switzerland,zero_corrected_external,Logistic Regression,sigmoid,2,15,0.36894321715402817,0.9333333333333333
+Switzerland,zero_corrected_external,Logistic Regression,sigmoid,3,15,0.4724033584298863,0.9333333333333333
+Switzerland,zero_corrected_external,Logistic Regression,sigmoid,4,16,0.584322640818916,1.0
+Switzerland,zero_corrected_external,Logistic Regression,sigmoid,5,15,0.6980548964638734,1.0
+Switzerland,zero_corrected_external,Logistic Regression,sigmoid,6,15,0.8089923506649479,0.9333333333333333
+Switzerland,zero_corrected_external,Logistic Regression,sigmoid,7,16,0.8899481929442334,1.0
+Switzerland,zero_corrected_external,Logistic Regression,isotonic,0,16,0.06814174127374406,0.8125
+Switzerland,zero_corrected_external,Logistic Regression,isotonic,1,12,0.21446093208058914,0.8333333333333334
+Switzerland,zero_corrected_external,Logistic Regression,isotonic,2,18,0.30496342356139033,0.9444444444444444
+Switzerland,zero_corrected_external,Logistic Regression,isotonic,3,9,0.4539741842977468,1.0
+Switzerland,zero_corrected_external,Logistic Regression,isotonic,4,22,0.6209362210531958,0.9545454545454546
+Switzerland,zero_corrected_external,Logistic Regression,isotonic,5,12,0.7897166082659232,1.0
+Switzerland,zero_corrected_external,Logistic Regression,isotonic,6,15,0.8521426949884181,0.9333333333333333
+Switzerland,zero_corrected_external,Logistic Regression,isotonic,7,19,0.8947234198479987,1.0
+VA Long Beach,zero_corrected_external,Logistic Regression,uncalibrated,0,25,0.10369417893007057,0.44
+VA Long Beach,zero_corrected_external,Logistic Regression,uncalibrated,1,25,0.16969635073265507,0.6
+VA Long Beach,zero_corrected_external,Logistic Regression,uncalibrated,2,25,0.25901710592911875,0.8
+VA Long Beach,zero_corrected_external,Logistic Regression,uncalibrated,3,25,0.3218498301000172,0.72
+VA Long Beach,zero_corrected_external,Logistic Regression,uncalibrated,4,25,0.44635374745969925,0.72
+VA Long Beach,zero_corrected_external,Logistic Regression,uncalibrated,5,25,0.585352837846653,0.92
+VA Long Beach,zero_corrected_external,Logistic Regression,uncalibrated,6,25,0.6931993396274868,0.8
+VA Long Beach,zero_corrected_external,Logistic Regression,uncalibrated,7,25,0.8022960004807511,0.96
+VA Long Beach,zero_corrected_external,Logistic Regression,sigmoid,0,25,0.09870912562706559,0.44
+VA Long Beach,zero_corrected_external,Logistic Regression,sigmoid,1,25,0.16597692668812833,0.64
+VA Long Beach,zero_corrected_external,Logistic Regression,sigmoid,2,25,0.2633804574220749,0.76
+VA Long Beach,zero_corrected_external,Logistic Regression,sigmoid,3,25,0.334291569222305,0.72
+VA Long Beach,zero_corrected_external,Logistic Regression,sigmoid,4,25,0.4688783551314025,0.72
+VA Long Beach,zero_corrected_external,Logistic Regression,sigmoid,5,25,0.6215011469461762,0.88
+VA Long Beach,zero_corrected_external,Logistic Regression,sigmoid,6,25,0.7369204805466572,0.84
+VA Long Beach,zero_corrected_external,Logistic Regression,sigmoid,7,25,0.8495267718512219,0.96
+VA Long Beach,zero_corrected_external,Logistic Regression,isotonic,0,23,0.059067952523469,0.4782608695652174
+VA Long Beach,zero_corrected_external,Logistic Regression,isotonic,1,27,0.12905948850738921,0.5555555555555556
+VA Long Beach,zero_corrected_external,Logistic Regression,isotonic,2,16,0.2424754490490028,0.75
+VA Long Beach,zero_corrected_external,Logistic Regression,isotonic,3,34,0.2932296600230114,0.7647058823529411
+VA Long Beach,zero_corrected_external,Logistic Regression,isotonic,4,22,0.47376616108554137,0.6818181818181818
+VA Long Beach,zero_corrected_external,Logistic Regression,isotonic,5,24,0.7181585267287129,0.9583333333333334
+VA Long Beach,zero_corrected_external,Logistic Regression,isotonic,6,17,0.8117957905152394,0.8823529411764706
+VA Long Beach,zero_corrected_external,Logistic Regression,isotonic,7,37,0.8638769421394892,0.8648648648648649
+Hungary,zero_corrected_external,Random Forest,uncalibrated,0,37,0.055189080449987375,0.05405405405405406
+Hungary,zero_corrected_external,Random Forest,uncalibrated,1,37,0.09423355899641743,0.02702702702702703
+Hungary,zero_corrected_external,Random Forest,uncalibrated,2,36,0.13723208419246824,0.08333333333333333
+Hungary,zero_corrected_external,Random Forest,uncalibrated,3,37,0.19155128586898326,0.13513513513513514
+Hungary,zero_corrected_external,Random Forest,uncalibrated,4,37,0.2473521148737688,0.24324324324324326
+Hungary,zero_corrected_external,Random Forest,uncalibrated,5,36,0.3660823987716583,0.6111111111111112
+Hungary,zero_corrected_external,Random Forest,uncalibrated,6,37,0.5279705599047703,0.7567567567567568
+Hungary,zero_corrected_external,Random Forest,uncalibrated,7,37,0.6681192596961878,0.972972972972973
+Hungary,zero_corrected_external,Random Forest,sigmoid,0,37,0.055533043029890566,0.08108108108108109
+Hungary,zero_corrected_external,Random Forest,sigmoid,1,37,0.07303326465021596,0.0
+Hungary,zero_corrected_external,Random Forest,sigmoid,2,36,0.09442530761359921,0.08333333333333333
+Hungary,zero_corrected_external,Random Forest,sigmoid,3,37,0.13034765553109054,0.13513513513513514
+Hungary,zero_corrected_external,Random Forest,sigmoid,4,37,0.18040887137042128,0.24324324324324326
+Hungary,zero_corrected_external,Random Forest,sigmoid,5,36,0.32675448686439523,0.6111111111111112
+Hungary,zero_corrected_external,Random Forest,sigmoid,6,37,0.5767724240092906,0.7567567567567568
+Hungary,zero_corrected_external,Random Forest,sigmoid,7,37,0.773936508180709,0.972972972972973
+Hungary,zero_corrected_external,Random Forest,isotonic,0,30,0.0005130953590175657,0.1
+Hungary,zero_corrected_external,Random Forest,isotonic,1,35,0.017093387887284584,0.0
+Hungary,zero_corrected_external,Random Forest,isotonic,2,36,0.055165587321028255,0.05555555555555555
+Hungary,zero_corrected_external,Random Forest,isotonic,3,12,0.09666063076980384,0.08333333333333333
+Hungary,zero_corrected_external,Random Forest,isotonic,4,71,0.14140698156704937,0.2112676056338028
+Hungary,zero_corrected_external,Random Forest,isotonic,5,32,0.34626012821883967,0.59375
+Hungary,zero_corrected_external,Random Forest,isotonic,6,35,0.4970714334268697,0.7142857142857143
+Hungary,zero_corrected_external,Random Forest,isotonic,7,43,0.7462323071828145,0.9534883720930233
+Switzerland,zero_corrected_external,Random Forest,uncalibrated,0,16,0.18082577022940405,0.75
+Switzerland,zero_corrected_external,Random Forest,uncalibrated,1,15,0.2847248402326709,0.9333333333333333
+Switzerland,zero_corrected_external,Random Forest,uncalibrated,2,15,0.37552383532642514,1.0
+Switzerland,zero_corrected_external,Random Forest,uncalibrated,3,15,0.45278821678502873,1.0
+Switzerland,zero_corrected_external,Random Forest,uncalibrated,4,16,0.518921567208944,0.8125
+Switzerland,zero_corrected_external,Random Forest,uncalibrated,5,15,0.6029792877994694,1.0
+Switzerland,zero_corrected_external,Random Forest,uncalibrated,6,15,0.7010013575383859,1.0
+Switzerland,zero_corrected_external,Random Forest,uncalibrated,7,16,0.8446722111177356,1.0
+Switzerland,zero_corrected_external,Random Forest,sigmoid,0,16,0.11982179750742096,0.75
+Switzerland,zero_corrected_external,Random Forest,sigmoid,1,15,0.22145434033233996,0.9333333333333333
+Switzerland,zero_corrected_external,Random Forest,sigmoid,2,15,0.3226453171019686,1.0
+Switzerland,zero_corrected_external,Random Forest,sigmoid,3,15,0.44450964477616844,0.9333333333333333
+Switzerland,zero_corrected_external,Random Forest,sigmoid,4,16,0.5538774189286384,0.9375
+Switzerland,zero_corrected_external,Random Forest,sigmoid,5,15,0.6753929880060858,0.9333333333333333
+Switzerland,zero_corrected_external,Random Forest,sigmoid,6,15,0.7992004573913083,1.0
+Switzerland,zero_corrected_external,Random Forest,sigmoid,7,16,0.909793082225105,1.0
+Switzerland,zero_corrected_external,Random Forest,isotonic,0,16,0.07919944021807607,0.75
+Switzerland,zero_corrected_external,Random Forest,isotonic,1,15,0.2592271235335606,0.9333333333333333
+Switzerland,zero_corrected_external,Random Forest,isotonic,2,15,0.3570096282785867,1.0
+Switzerland,zero_corrected_external,Random Forest,isotonic,3,15,0.4338038355679216,0.9333333333333333
+Switzerland,zero_corrected_external,Random Forest,isotonic,4,16,0.48811386060664586,0.875
+Switzerland,zero_corrected_external,Random Forest,isotonic,5,15,0.6154843083757634,1.0
+Switzerland,zero_corrected_external,Random Forest,isotonic,6,15,0.8095469281449392,1.0
+Switzerland,zero_corrected_external,Random Forest,isotonic,7,16,0.9589980478388332,1.0
+VA Long Beach,zero_corrected_external,Random Forest,uncalibrated,0,25,0.1339682126654151,0.48
+VA Long Beach,zero_corrected_external,Random Forest,uncalibrated,1,25,0.21921870191856627,0.56
+VA Long Beach,zero_corrected_external,Random Forest,uncalibrated,2,25,0.2859332171677674,0.76
+VA Long Beach,zero_corrected_external,Random Forest,uncalibrated,3,25,0.3452398885299863,0.76
+VA Long Beach,zero_corrected_external,Random Forest,uncalibrated,4,25,0.42947306071636837,0.68
+VA Long Beach,zero_corrected_external,Random Forest,uncalibrated,5,25,0.5524450637903625,0.84
+VA Long Beach,zero_corrected_external,Random Forest,uncalibrated,6,25,0.6292642526131323,0.96
+VA Long Beach,zero_corrected_external,Random Forest,uncalibrated,7,25,0.7664475466036706,0.92
+VA Long Beach,zero_corrected_external,Random Forest,sigmoid,0,25,0.09930660555513748,0.52
+VA Long Beach,zero_corrected_external,Random Forest,sigmoid,1,25,0.16402755473560088,0.44
+VA Long Beach,zero_corrected_external,Random Forest,sigmoid,2,25,0.2319354875030704,0.76
+VA Long Beach,zero_corrected_external,Random Forest,sigmoid,3,25,0.3030233939098466,0.76
+VA Long Beach,zero_corrected_external,Random Forest,sigmoid,4,25,0.43551304750855435,0.76
+VA Long Beach,zero_corrected_external,Random Forest,sigmoid,5,25,0.6222817995212262,0.88
+VA Long Beach,zero_corrected_external,Random Forest,sigmoid,6,25,0.722338848670587,0.96
+VA Long Beach,zero_corrected_external,Random Forest,sigmoid,7,25,0.8597609589889017,0.88
+VA Long Beach,zero_corrected_external,Random Forest,isotonic,0,15,0.06897237655586723,0.4
+VA Long Beach,zero_corrected_external,Random Forest,isotonic,1,35,0.1132239428276927,0.5142857142857142
+VA Long Beach,zero_corrected_external,Random Forest,isotonic,2,25,0.2630059557229554,0.76
+VA Long Beach,zero_corrected_external,Random Forest,isotonic,3,25,0.3494230132063921,0.8
+VA Long Beach,zero_corrected_external,Random Forest,isotonic,4,24,0.42509526919480817,0.7083333333333334
+VA Long Beach,zero_corrected_external,Random Forest,isotonic,5,26,0.5563957013528406,0.8846153846153846
+VA Long Beach,zero_corrected_external,Random Forest,isotonic,6,24,0.7006843057305785,0.9583333333333334
+VA Long Beach,zero_corrected_external,Random Forest,isotonic,7,26,0.884622845476859,0.8846153846153846
+Hungary,zero_corrected_external,MLP Classifier,uncalibrated,0,37,1.359920968197941e-05,0.10810810810810811
+Hungary,zero_corrected_external,MLP Classifier,uncalibrated,1,37,0.0004739027471090794,0.02702702702702703
+Hungary,zero_corrected_external,MLP Classifier,uncalibrated,2,36,0.0034546093227558936,0.1388888888888889
+Hungary,zero_corrected_external,MLP Classifier,uncalibrated,3,37,0.026872961694094647,0.32432432432432434
+Hungary,zero_corrected_external,MLP Classifier,uncalibrated,4,37,0.12414482702301818,0.32432432432432434
+Hungary,zero_corrected_external,MLP Classifier,uncalibrated,5,36,0.4440559246259199,0.3611111111111111
+Hungary,zero_corrected_external,MLP Classifier,uncalibrated,6,37,0.8859663148308773,0.6756756756756757
+Hungary,zero_corrected_external,MLP Classifier,uncalibrated,7,37,0.9980005677632602,0.918918918918919
+Hungary,zero_corrected_external,MLP Classifier,sigmoid,0,37,0.05789252697094558,0.08108108108108109
+Hungary,zero_corrected_external,MLP Classifier,sigmoid,1,37,0.06785993258684016,0.0
+Hungary,zero_corrected_external,MLP Classifier,sigmoid,2,36,0.08268867586339619,0.1111111111111111
+Hungary,zero_corrected_external,MLP Classifier,sigmoid,3,37,0.10712803808840062,0.13513513513513514
+Hungary,zero_corrected_external,MLP Classifier,sigmoid,4,37,0.15676795050154385,0.32432432432432434
+Hungary,zero_corrected_external,MLP Classifier,sigmoid,5,36,0.31327618194239476,0.4722222222222222
+Hungary,zero_corrected_external,MLP Classifier,sigmoid,6,37,0.6164042307593147,0.7837837837837838
+Hungary,zero_corrected_external,MLP Classifier,sigmoid,7,37,0.8393149830125076,0.972972972972973
+Hungary,zero_corrected_external,MLP Classifier,isotonic,0,15,0.004208445670213733,0.13333333333333333
+Hungary,zero_corrected_external,MLP Classifier,isotonic,1,43,0.015609407083033553,0.023255813953488372
+Hungary,zero_corrected_external,MLP Classifier,isotonic,2,49,0.053654415175021335,0.08163265306122448
+Hungary,zero_corrected_external,MLP Classifier,isotonic,3,35,0.1008790760512878,0.14285714285714285
+Hungary,zero_corrected_external,MLP Classifier,isotonic,4,34,0.14209577777790158,0.23529411764705882
+Hungary,zero_corrected_external,MLP Classifier,isotonic,5,44,0.2878912686338849,0.5
+Hungary,zero_corrected_external,MLP Classifier,isotonic,6,37,0.606508509918623,0.7567567567567568
+Hungary,zero_corrected_external,MLP Classifier,isotonic,7,37,0.8576361691617443,0.972972972972973
+Switzerland,zero_corrected_external,MLP Classifier,uncalibrated,0,16,0.005703908590952961,0.8125
+Switzerland,zero_corrected_external,MLP Classifier,uncalibrated,1,15,0.032328365074247696,1.0
+Switzerland,zero_corrected_external,MLP Classifier,uncalibrated,2,15,0.11615533090176901,0.9333333333333333
+Switzerland,zero_corrected_external,MLP Classifier,uncalibrated,3,15,0.355275727379262,1.0
+Switzerland,zero_corrected_external,MLP Classifier,uncalibrated,4,16,0.5931722639633348,0.875
+Switzerland,zero_corrected_external,MLP Classifier,uncalibrated,5,15,0.886163796583807,0.9333333333333333
+Switzerland,zero_corrected_external,MLP Classifier,uncalibrated,6,15,0.9889150698917906,0.9333333333333333
+Switzerland,zero_corrected_external,MLP Classifier,uncalibrated,7,16,0.9993915522071666,1.0
+Switzerland,zero_corrected_external,MLP Classifier,sigmoid,0,16,0.0797647044562476,0.8125
+Switzerland,zero_corrected_external,MLP Classifier,sigmoid,1,15,0.15717004588157302,0.9333333333333333
+Switzerland,zero_corrected_external,MLP Classifier,sigmoid,2,15,0.28062023735695774,0.8666666666666667
+Switzerland,zero_corrected_external,MLP Classifier,sigmoid,3,15,0.42352366566301985,0.9333333333333333
+Switzerland,zero_corrected_external,MLP Classifier,sigmoid,4,16,0.5998931369323934,1.0
+Switzerland,zero_corrected_external,MLP Classifier,sigmoid,5,15,0.7275892811908183,1.0
+Switzerland,zero_corrected_external,MLP Classifier,sigmoid,6,15,0.8464298168159564,0.9333333333333333
+Switzerland,zero_corrected_external,MLP Classifier,sigmoid,7,16,0.8972219624985555,1.0
+Switzerland,zero_corrected_external,MLP Classifier,isotonic,0,10,0.02518146203038274,0.7
+Switzerland,zero_corrected_external,MLP Classifier,isotonic,1,21,0.13292481458617578,0.9047619047619048
+Switzerland,zero_corrected_external,MLP Classifier,isotonic,2,15,0.2738362478106971,0.9333333333333333
+Switzerland,zero_corrected_external,MLP Classifier,isotonic,3,15,0.38214367154242324,0.9333333333333333
+Switzerland,zero_corrected_external,MLP Classifier,isotonic,4,16,0.5826035297460702,1.0
+Switzerland,zero_corrected_external,MLP Classifier,isotonic,5,15,0.7753758106784717,1.0
+Switzerland,zero_corrected_external,MLP Classifier,isotonic,6,1,0.8501299415616833,1.0
+Switzerland,zero_corrected_external,MLP Classifier,isotonic,7,30,0.8847727644684018,0.9666666666666667
+VA Long Beach,zero_corrected_external,MLP Classifier,uncalibrated,0,25,0.0002285222140172617,0.56
+VA Long Beach,zero_corrected_external,MLP Classifier,uncalibrated,1,25,0.0025212379210653806,0.76
+VA Long Beach,zero_corrected_external,MLP Classifier,uncalibrated,2,25,0.017365648553079052,0.64
+VA Long Beach,zero_corrected_external,MLP Classifier,uncalibrated,3,25,0.09556491942625972,0.76
+VA Long Beach,zero_corrected_external,MLP Classifier,uncalibrated,4,25,0.34661240423027256,0.64
+VA Long Beach,zero_corrected_external,MLP Classifier,uncalibrated,5,25,0.7263688055561178,0.88
+VA Long Beach,zero_corrected_external,MLP Classifier,uncalibrated,6,25,0.9370378271849042,0.8
+VA Long Beach,zero_corrected_external,MLP Classifier,uncalibrated,7,25,0.9970971497663947,0.92
+VA Long Beach,zero_corrected_external,MLP Classifier,sigmoid,0,25,0.07476484088920285,0.4
+VA Long Beach,zero_corrected_external,MLP Classifier,sigmoid,1,25,0.11823998206510337,0.64
+VA Long Beach,zero_corrected_external,MLP Classifier,sigmoid,2,25,0.17245446369124598,0.72
+VA Long Beach,zero_corrected_external,MLP Classifier,sigmoid,3,25,0.2626856335568323,0.72
+VA Long Beach,zero_corrected_external,MLP Classifier,sigmoid,4,25,0.4167203647780917,0.84
+VA Long Beach,zero_corrected_external,MLP Classifier,sigmoid,5,25,0.6326270024390093,0.8
+VA Long Beach,zero_corrected_external,MLP Classifier,sigmoid,6,25,0.7684222452965002,0.96
+VA Long Beach,zero_corrected_external,MLP Classifier,sigmoid,7,25,0.8621003125250053,0.88
+VA Long Beach,zero_corrected_external,MLP Classifier,isotonic,0,21,0.04770962783500706,0.42857142857142855
+VA Long Beach,zero_corrected_external,MLP Classifier,isotonic,1,17,0.09530787933424849,0.5882352941176471
+VA Long Beach,zero_corrected_external,MLP Classifier,isotonic,2,37,0.14956075361388982,0.6486486486486487
+VA Long Beach,zero_corrected_external,MLP Classifier,isotonic,3,25,0.2567116151196245,0.8
+VA Long Beach,zero_corrected_external,MLP Classifier,isotonic,4,25,0.4033678216643479,0.8
+VA Long Beach,zero_corrected_external,MLP Classifier,isotonic,5,24,0.6279611434401198,0.875
+VA Long Beach,zero_corrected_external,MLP Classifier,isotonic,6,18,0.7757779877045703,0.8333333333333334
+VA Long Beach,zero_corrected_external,MLP Classifier,isotonic,7,33,0.8636619503062434,0.9090909090909091
+Hungary,zero_corrected_external,Support Vector Machine,uncalibrated,0,37,0.02892801913244821,0.08108108108108109
+Hungary,zero_corrected_external,Support Vector Machine,uncalibrated,1,37,0.048796953964431074,0.0
+Hungary,zero_corrected_external,Support Vector Machine,uncalibrated,2,36,0.07169142960721173,0.1111111111111111
+Hungary,zero_corrected_external,Support Vector Machine,uncalibrated,3,37,0.11347047703457566,0.16216216216216217
+Hungary,zero_corrected_external,Support Vector Machine,uncalibrated,4,37,0.18426120645641197,0.21621621621621623
+Hungary,zero_corrected_external,Support Vector Machine,uncalibrated,5,36,0.36360635985563566,0.5555555555555556
+Hungary,zero_corrected_external,Support Vector Machine,uncalibrated,6,37,0.6524100963818835,0.7837837837837838
+Hungary,zero_corrected_external,Support Vector Machine,uncalibrated,7,37,0.8589220385164953,0.972972972972973
+Hungary,zero_corrected_external,Support Vector Machine,sigmoid,0,37,0.05164138206090659,0.08108108108108109
+Hungary,zero_corrected_external,Support Vector Machine,sigmoid,1,37,0.07954397520052657,0.0
+Hungary,zero_corrected_external,Support Vector Machine,sigmoid,2,36,0.1089900724445743,0.1388888888888889
+Hungary,zero_corrected_external,Support Vector Machine,sigmoid,3,37,0.15974426749456813,0.13513513513513514
+Hungary,zero_corrected_external,Support Vector Machine,sigmoid,4,37,0.22837146241556014,0.24324324324324326
+Hungary,zero_corrected_external,Support Vector Machine,sigmoid,5,36,0.3910476868605345,0.5555555555555556
+Hungary,zero_corrected_external,Support Vector Machine,sigmoid,6,37,0.6232475666431108,0.7567567567567568
+Hungary,zero_corrected_external,Support Vector Machine,sigmoid,7,37,0.8271636898512572,0.972972972972973
+Hungary,zero_corrected_external,Support Vector Machine,isotonic,0,37,0.01833134647931848,0.08108108108108109
+Hungary,zero_corrected_external,Support Vector Machine,isotonic,1,24,0.04049781970284982,0.0
+Hungary,zero_corrected_external,Support Vector Machine,isotonic,2,36,0.0806254358988881,0.08333333333333333
+Hungary,zero_corrected_external,Support Vector Machine,isotonic,3,30,0.10736133772023695,0.16666666666666666
+Hungary,zero_corrected_external,Support Vector Machine,isotonic,4,47,0.15920252863056772,0.14893617021276595
+Hungary,zero_corrected_external,Support Vector Machine,isotonic,5,46,0.2971018269628046,0.5217391304347826
+Hungary,zero_corrected_external,Support Vector Machine,isotonic,6,23,0.6868568060570824,0.6956521739130435
+Hungary,zero_corrected_external,Support Vector Machine,isotonic,7,51,0.8613968117427754,0.9411764705882353
+Switzerland,zero_corrected_external,Support Vector Machine,uncalibrated,0,16,0.10522585962124403,0.8125
+Switzerland,zero_corrected_external,Support Vector Machine,uncalibrated,1,15,0.2324703885735672,0.8666666666666667
+Switzerland,zero_corrected_external,Support Vector Machine,uncalibrated,2,15,0.3980435298878896,1.0
+Switzerland,zero_corrected_external,Support Vector Machine,uncalibrated,3,15,0.5298547842369415,0.9333333333333333
+Switzerland,zero_corrected_external,Support Vector Machine,uncalibrated,4,16,0.640313176877448,0.9375
+Switzerland,zero_corrected_external,Support Vector Machine,uncalibrated,5,15,0.7627821502155262,1.0
+Switzerland,zero_corrected_external,Support Vector Machine,uncalibrated,6,15,0.8557272949617338,0.9333333333333333
+Switzerland,zero_corrected_external,Support Vector Machine,uncalibrated,7,16,0.9340865348705412,1.0
+Switzerland,zero_corrected_external,Support Vector Machine,sigmoid,0,16,0.12905848889873411,0.8125
+Switzerland,zero_corrected_external,Support Vector Machine,sigmoid,1,15,0.2653391845113041,0.8666666666666667
+Switzerland,zero_corrected_external,Support Vector Machine,sigmoid,2,15,0.4071400094023588,1.0
+Switzerland,zero_corrected_external,Support Vector Machine,sigmoid,3,15,0.5261226389066288,0.9333333333333333
+Switzerland,zero_corrected_external,Support Vector Machine,sigmoid,4,16,0.6296400973733238,0.9375
+Switzerland,zero_corrected_external,Support Vector Machine,sigmoid,5,15,0.7168946504872528,1.0
+Switzerland,zero_corrected_external,Support Vector Machine,sigmoid,6,15,0.8173316454532819,0.9333333333333333
+Switzerland,zero_corrected_external,Support Vector Machine,sigmoid,7,16,0.9078696674000329,1.0
+Switzerland,zero_corrected_external,Support Vector Machine,isotonic,0,16,0.09050069291450402,0.8125
+Switzerland,zero_corrected_external,Support Vector Machine,isotonic,1,9,0.22395507902906953,0.7777777777777778
+Switzerland,zero_corrected_external,Support Vector Machine,isotonic,2,21,0.28206973044453193,1.0
+Switzerland,zero_corrected_external,Support Vector Machine,isotonic,3,15,0.5522864749822076,0.9333333333333333
+Switzerland,zero_corrected_external,Support Vector Machine,isotonic,4,16,0.7638383084637643,0.9375
+Switzerland,zero_corrected_external,Support Vector Machine,isotonic,5,2,0.8409511148536302,1.0
+Switzerland,zero_corrected_external,Support Vector Machine,isotonic,6,44,0.878466656847671,0.9772727272727273
+VA Long Beach,zero_corrected_external,Support Vector Machine,uncalibrated,0,25,0.06458410570032652,0.56
+VA Long Beach,zero_corrected_external,Support Vector Machine,uncalibrated,1,25,0.12364479955848794,0.52
+VA Long Beach,zero_corrected_external,Support Vector Machine,uncalibrated,2,25,0.2092473342395492,0.76
+VA Long Beach,zero_corrected_external,Support Vector Machine,uncalibrated,3,25,0.3322231863946115,0.72
+VA Long Beach,zero_corrected_external,Support Vector Machine,uncalibrated,4,25,0.5027517238201722,0.76
+VA Long Beach,zero_corrected_external,Support Vector Machine,uncalibrated,5,25,0.6726645743165196,0.84
+VA Long Beach,zero_corrected_external,Support Vector Machine,uncalibrated,6,25,0.7901140898901156,0.84
+VA Long Beach,zero_corrected_external,Support Vector Machine,uncalibrated,7,25,0.8955299138874427,0.96
+VA Long Beach,zero_corrected_external,Support Vector Machine,sigmoid,0,25,0.11340045042933726,0.48
+VA Long Beach,zero_corrected_external,Support Vector Machine,sigmoid,1,25,0.176882313763221,0.56
+VA Long Beach,zero_corrected_external,Support Vector Machine,sigmoid,2,25,0.2649425095276667,0.8
+VA Long Beach,zero_corrected_external,Support Vector Machine,sigmoid,3,25,0.38104710654641233,0.68
+VA Long Beach,zero_corrected_external,Support Vector Machine,sigmoid,4,25,0.5315462812074854,0.84
+VA Long Beach,zero_corrected_external,Support Vector Machine,sigmoid,5,25,0.6595755660077094,0.8
+VA Long Beach,zero_corrected_external,Support Vector Machine,sigmoid,6,25,0.7696459255931976,0.84
+VA Long Beach,zero_corrected_external,Support Vector Machine,sigmoid,7,25,0.8748180303546674,0.96
+VA Long Beach,zero_corrected_external,Support Vector Machine,isotonic,0,7,0.07265907715780108,0.42857142857142855
+VA Long Beach,zero_corrected_external,Support Vector Machine,isotonic,1,43,0.12325938666694478,0.5116279069767442
+VA Long Beach,zero_corrected_external,Support Vector Machine,isotonic,2,23,0.21889618443472375,0.8695652173913043
+VA Long Beach,zero_corrected_external,Support Vector Machine,isotonic,3,27,0.3056135850072787,0.6666666666666666
+VA Long Beach,zero_corrected_external,Support Vector Machine,isotonic,4,25,0.5955619325873487,0.84
+VA Long Beach,zero_corrected_external,Support Vector Machine,isotonic,5,14,0.7843977034239084,0.6428571428571429
+VA Long Beach,zero_corrected_external,Support Vector Machine,isotonic,6,61,0.8682376475227991,0.9180327868852459
+Hungary,zero_corrected_external,XGBoost,uncalibrated,0,37,0.043111834675073624,0.05405405405405406
+Hungary,zero_corrected_external,XGBoost,uncalibrated,1,30,0.059004347771406174,0.03333333333333333
+Hungary,zero_corrected_external,XGBoost,uncalibrated,2,43,0.0741543099284172,0.046511627906976744
+Hungary,zero_corrected_external,XGBoost,uncalibrated,3,37,0.11579462140798569,0.13513513513513514
+Hungary,zero_corrected_external,XGBoost,uncalibrated,4,37,0.1663687825202942,0.32432432432432434
+Hungary,zero_corrected_external,XGBoost,uncalibrated,5,36,0.26636743545532227,0.6388888888888888
+Hungary,zero_corrected_external,XGBoost,uncalibrated,6,37,0.4652608036994934,0.7297297297297297
+Hungary,zero_corrected_external,XGBoost,uncalibrated,7,37,0.6616401076316833,0.918918918918919
+Hungary,zero_corrected_external,XGBoost,sigmoid,0,37,0.09267352232218821,0.05405405405405406
+Hungary,zero_corrected_external,XGBoost,sigmoid,1,37,0.10878770858471563,0.05405405405405406
+Hungary,zero_corrected_external,XGBoost,sigmoid,2,36,0.12218828591936681,0.027777777777777776
+Hungary,zero_corrected_external,XGBoost,sigmoid,3,36,0.1438128568548327,0.19444444444444445
+Hungary,zero_corrected_external,XGBoost,sigmoid,4,38,0.1908856118728719,0.3157894736842105
+Hungary,zero_corrected_external,XGBoost,sigmoid,5,36,0.31420617753235736,0.5833333333333334
+Hungary,zero_corrected_external,XGBoost,sigmoid,6,37,0.5329062322978391,0.7027027027027027
+Hungary,zero_corrected_external,XGBoost,sigmoid,7,37,0.7439221045557755,0.9459459459459459
+Hungary,zero_corrected_external,XGBoost,isotonic,0,22,0.0,0.045454545454545456
+Hungary,zero_corrected_external,XGBoost,isotonic,1,42,0.016216587955279957,0.07142857142857142
+Hungary,zero_corrected_external,XGBoost,isotonic,2,33,0.08231542364816473,0.06060606060606061
+Hungary,zero_corrected_external,XGBoost,isotonic,3,43,0.13301856815814972,0.09302325581395349
+Hungary,zero_corrected_external,XGBoost,isotonic,4,44,0.23016521173783325,0.25
+Hungary,zero_corrected_external,XGBoost,isotonic,5,33,0.3526522478069922,0.6666666666666666
+Hungary,zero_corrected_external,XGBoost,isotonic,6,39,0.4952775260322115,0.6923076923076923
+Hungary,zero_corrected_external,XGBoost,isotonic,7,38,0.7190188671413221,0.9473684210526315
+Switzerland,zero_corrected_external,XGBoost,uncalibrated,0,16,0.11848060041666031,0.75
+Switzerland,zero_corrected_external,XGBoost,uncalibrated,1,15,0.20223452150821686,1.0
+Switzerland,zero_corrected_external,XGBoost,uncalibrated,2,15,0.2772270739078522,1.0
+Switzerland,zero_corrected_external,XGBoost,uncalibrated,3,15,0.35924866795539856,0.8
+Switzerland,zero_corrected_external,XGBoost,uncalibrated,4,13,0.46342599391937256,1.0
+Switzerland,zero_corrected_external,XGBoost,uncalibrated,5,18,0.5864332914352417,0.9444444444444444
+Switzerland,zero_corrected_external,XGBoost,uncalibrated,6,15,0.7059523463249207,1.0
+Switzerland,zero_corrected_external,XGBoost,uncalibrated,7,16,0.833309531211853,1.0
+Switzerland,zero_corrected_external,XGBoost,sigmoid,0,16,0.13402319540670876,0.75
+Switzerland,zero_corrected_external,XGBoost,sigmoid,1,15,0.20484773419297778,1.0
+Switzerland,zero_corrected_external,XGBoost,sigmoid,2,15,0.2780418784612993,0.8666666666666667
+Switzerland,zero_corrected_external,XGBoost,sigmoid,3,15,0.3644834636168776,0.9333333333333333
+Switzerland,zero_corrected_external,XGBoost,sigmoid,4,16,0.46145919227667836,1.0
+Switzerland,zero_corrected_external,XGBoost,sigmoid,5,15,0.5561907793829568,0.9333333333333333
+Switzerland,zero_corrected_external,XGBoost,sigmoid,6,15,0.7188669159181115,1.0
+Switzerland,zero_corrected_external,XGBoost,sigmoid,7,16,0.8405178121842288,1.0
+Switzerland,zero_corrected_external,XGBoost,isotonic,0,15,0.12001503681143127,0.7333333333333333
+Switzerland,zero_corrected_external,XGBoost,isotonic,1,16,0.2630342892371118,1.0
+Switzerland,zero_corrected_external,XGBoost,isotonic,2,15,0.3309028085735109,0.8666666666666667
+Switzerland,zero_corrected_external,XGBoost,isotonic,3,12,0.39359011914994985,0.9166666666666666
+Switzerland,zero_corrected_external,XGBoost,isotonic,4,19,0.4335804968549494,1.0
+Switzerland,zero_corrected_external,XGBoost,isotonic,5,15,0.5469132357173496,0.9333333333333333
+Switzerland,zero_corrected_external,XGBoost,isotonic,6,15,0.7031011303265889,1.0
+Switzerland,zero_corrected_external,XGBoost,isotonic,7,16,0.8292932795981566,1.0
+VA Long Beach,zero_corrected_external,XGBoost,uncalibrated,0,25,0.1040920540690422,0.48
+VA Long Beach,zero_corrected_external,XGBoost,uncalibrated,1,25,0.16581854224205017,0.56
+VA Long Beach,zero_corrected_external,XGBoost,uncalibrated,2,25,0.23163484036922455,0.52
+VA Long Beach,zero_corrected_external,XGBoost,uncalibrated,3,25,0.3067690134048462,0.84
+VA Long Beach,zero_corrected_external,XGBoost,uncalibrated,4,24,0.40805211663246155,0.9166666666666666
+VA Long Beach,zero_corrected_external,XGBoost,uncalibrated,5,26,0.5081084966659546,0.8076923076923077
+VA Long Beach,zero_corrected_external,XGBoost,uncalibrated,6,25,0.6351064443588257,0.92
+VA Long Beach,zero_corrected_external,XGBoost,uncalibrated,7,25,0.7728371620178223,0.92
+VA Long Beach,zero_corrected_external,XGBoost,sigmoid,0,25,0.13457646762141065,0.4
+VA Long Beach,zero_corrected_external,XGBoost,sigmoid,1,25,0.1785964104736393,0.64
+VA Long Beach,zero_corrected_external,XGBoost,sigmoid,2,25,0.24851538932359357,0.64
+VA Long Beach,zero_corrected_external,XGBoost,sigmoid,3,25,0.31847645866973356,0.76
+VA Long Beach,zero_corrected_external,XGBoost,sigmoid,4,25,0.4129973155214786,0.84
+VA Long Beach,zero_corrected_external,XGBoost,sigmoid,5,25,0.5730753765065991,0.88
+VA Long Beach,zero_corrected_external,XGBoost,sigmoid,6,25,0.6944180440679341,0.88
+VA Long Beach,zero_corrected_external,XGBoost,sigmoid,7,25,0.8262119191500061,0.92
+VA Long Beach,zero_corrected_external,XGBoost,isotonic,0,21,0.1060662159016208,0.3333333333333333
+VA Long Beach,zero_corrected_external,XGBoost,isotonic,1,27,0.19487678581549797,0.6296296296296297
+VA Long Beach,zero_corrected_external,XGBoost,isotonic,2,27,0.299272429841904,0.7037037037037037
+VA Long Beach,zero_corrected_external,XGBoost,isotonic,3,25,0.3576139724254607,0.72
+VA Long Beach,zero_corrected_external,XGBoost,isotonic,4,23,0.42619598473327747,0.8260869565217391
+VA Long Beach,zero_corrected_external,XGBoost,isotonic,5,23,0.5158376650533815,0.8260869565217391
+VA Long Beach,zero_corrected_external,XGBoost,isotonic,6,28,0.6353807105194954,0.9285714285714286
+VA Long Beach,zero_corrected_external,XGBoost,isotonic,7,26,0.8362206770823553,0.9230769230769231

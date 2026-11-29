@@ -1,0 +1,36 @@
+{
+  "name": "Random Forest",
+  "slug": "random_forest",
+  "family": "bagging_tree",
+  "needs_scaling": false,
+  "description": "Bootstrap-aggregated decision tree ensemble (unscaled features).",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "selected_hyperparameters": {
+    "model__n_estimators": 200,
+    "model__min_samples_leaf": 4,
+    "model__max_depth": 7
+  },
+  "refit_time_sec": 5.355056200060062,
+  "single_sample_inference_ms": 8.09720007237047,
+  "internal_cv_roc_auc_mean": 0.9089228094436427,
+  "internal_cv_brier_mean": 0.12845927006849128,
+  "artifact_path": "artifacts/benchmark_v2/random_forest/pipeline.joblib",
+  "sha256": "218123446f1a8de2264d04f909179cb7dc550374f4ec81449a4e852db1efc525",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

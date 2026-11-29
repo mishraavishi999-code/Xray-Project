@@ -1,0 +1,3314 @@
+{
+  "generated_utc": "2026-11-29T19:38:13.984147+00:00",
+  "supported_shap_models": [
+    "logistic_regression",
+    "random_forest",
+    "xgboost",
+    "gradient_boosting"
+  ],
+  "unsupported_shap_models": [
+    "dummy_classifier",
+    "support_vector_machine",
+    "k_nearest_neighbors",
+    "mlp_classifier"
+  ],
+  "caveat": "Feature attributions measure statistical model reliance on historical cohort variables and do NOT prove causation or imply that modifying a feature will prevent disease.",
+  "global_shap": [
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "ca",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.6448121535882086,
+      "oof_std_abs_shap": 0.27901401695817657,
+      "oof_mean_signed_shap": -9.048199776379803e-05,
+      "value_shap_spearman": 0.832387523187248,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "cp",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.6219032761760831,
+      "oof_std_abs_shap": 0.23738855268819783,
+      "oof_mean_signed_shap": -0.0397018656250589,
+      "value_shap_spearman": 0.7897239421128821,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "thal",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.5510000576983307,
+      "oof_std_abs_shap": 0.20613981975934287,
+      "oof_mean_signed_shap": -0.01808406174424026,
+      "value_shap_spearman": 0.8757091441220274,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "oldpeak",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.3209563394896006,
+      "oof_std_abs_shap": 0.33714876714871256,
+      "oof_mean_signed_shap": -0.008096472242640441,
+      "value_shap_spearman": 0.8503496424489502,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "slope",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.20338193174479688,
+      "oof_std_abs_shap": 0.10465299476124505,
+      "oof_mean_signed_shap": -0.0014907718051822424,
+      "value_shap_spearman": 0.7701898703329926,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "sex",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.19997066685197376,
+      "oof_std_abs_shap": 0.23000141086222112,
+      "oof_mean_signed_shap": -0.0035308326594044076,
+      "value_shap_spearman": 0.808429889901942,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "thalach",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.1916395198876428,
+      "oof_std_abs_shap": 0.23269610607660235,
+      "oof_mean_signed_shap": 0.0030842107694530525,
+      "value_shap_spearman": -0.8451133549968183,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "exang",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.1896559092844118,
+      "oof_std_abs_shap": 0.15041332001490548,
+      "oof_mean_signed_shap": 0.0053602563009373825,
+      "value_shap_spearman": 0.812469038291316,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "age",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.15998616281942482,
+      "oof_std_abs_shap": 0.2716690631133662,
+      "oof_mean_signed_shap": 0.0274521851973564,
+      "value_shap_spearman": 0.4107052803844774,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "chol",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.1093094720301464,
+      "oof_std_abs_shap": 0.13471566551796166,
+      "oof_mean_signed_shap": -0.0011810589972981035,
+      "value_shap_spearman": 0.6572813710270079,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "trestbps",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.09038421184908035,
+      "oof_std_abs_shap": 0.1688909022345829,
+      "oof_mean_signed_shap": -0.004698549390933066,
+      "value_shap_spearman": 0.49844268602328945,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "restecg",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.027260383334937018,
+      "oof_std_abs_shap": 0.044312737442061774,
+      "oof_mean_signed_shap": 0.0011369303136310907,
+      "value_shap_spearman": 0.811548219418407,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "fbs",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.004578709941273866,
+      "oof_std_abs_shap": 0.01709319291539503,
+      "oof_mean_signed_shap": 5.897919046164974e-06,
+      "value_shap_spearman": -0.20959408528293139,
+      "max_fold_additivity_error": 3.1086244689504383e-15
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "ca",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.5509215356921946,
+      "oof_std_abs_shap": 0.37093140531848806,
+      "oof_mean_signed_shap": 0.03140768389388717,
+      "value_shap_spearman": 0.8891233324284884,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thal",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.4265932513386798,
+      "oof_std_abs_shap": 0.14681016263337746,
+      "oof_mean_signed_shap": 0.01608365814772953,
+      "value_shap_spearman": 0.8834450851214178,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "cp",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.41392943924461045,
+      "oof_std_abs_shap": 0.12188252061335954,
+      "oof_mean_signed_shap": 0.023382348816856316,
+      "value_shap_spearman": 0.7069835502235288,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "oldpeak",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.28800922280973706,
+      "oof_std_abs_shap": 0.22269154810444694,
+      "oof_mean_signed_shap": 0.008246724821421546,
+      "value_shap_spearman": 0.976267620482412,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thalach",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.27496289239687655,
+      "oof_std_abs_shap": 0.20672823426133385,
+      "oof_mean_signed_shap": 0.010068542729932475,
+      "value_shap_spearman": -0.995719329288226,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "slope",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.23705281779076245,
+      "oof_std_abs_shap": 0.06698448785488986,
+      "oof_mean_signed_shap": 0.00524061029524015,
+      "value_shap_spearman": 0.7823760477993857,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "sex",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.19153298012641942,
+      "oof_std_abs_shap": 0.07132208572544452,
+      "oof_mean_signed_shap": 0.01628816715915363,
+      "value_shap_spearman": 0.8137497613889586,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "exang",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.17362719967144818,
+      "oof_std_abs_shap": 0.07617775655674976,
+      "oof_mean_signed_shap": 0.006047086847542374,
+      "value_shap_spearman": 0.8179983970862288,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "trestbps",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.1410890789339475,
+      "oof_std_abs_shap": 0.12756690749936322,
+      "oof_mean_signed_shap": -0.005429049350666925,
+      "value_shap_spearman": 0.9711798885944292,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "restecg",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.13213479444827922,
+      "oof_std_abs_shap": 0.020116551849901358,
+      "oof_mean_signed_shap": -0.0031309652734378053,
+      "value_shap_spearman": 0.8759784627492123,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "chol",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.06931232663810871,
+      "oof_std_abs_shap": 0.05789761866362072,
+      "oof_mean_signed_shap": -0.005541589059797415,
+      "value_shap_spearman": 0.989233143555127,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "age",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.032079986877563485,
+      "oof_std_abs_shap": 0.026084135046952284,
+      "oof_mean_signed_shap": 0.001503385658928014,
+      "value_shap_spearman": -0.5068105318671001,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "fbs",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.014817418312124719,
+      "oof_std_abs_shap": 0.02286950949078293,
+      "oof_mean_signed_shap": 0.001772620928036573,
+      "value_shap_spearman": -0.44529864304805644,
+      "max_fold_additivity_error": 8.881784197001252e-16
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thal",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.11119853533014472,
+      "oof_std_abs_shap": 0.032687543780510704,
+      "oof_mean_signed_shap": -0.0027483813077351614,
+      "value_shap_spearman": 0.8793915622193205,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "cp",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.08784230860349403,
+      "oof_std_abs_shap": 0.02321140545729586,
+      "oof_mean_signed_shap": 0.0028187525638506813,
+      "value_shap_spearman": 0.7421031300393979,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "ca",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.07794712366999731,
+      "oof_std_abs_shap": 0.02357549351033574,
+      "oof_mean_signed_shap": -0.0010008025478164576,
+      "value_shap_spearman": 0.8409901798309807,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "oldpeak",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.042571526153641806,
+      "oof_std_abs_shap": 0.027076606330616242,
+      "oof_mean_signed_shap": -0.001679014158258688,
+      "value_shap_spearman": 0.8841979339703121,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "slope",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.04009817765190652,
+      "oof_std_abs_shap": 0.01399314951814003,
+      "oof_mean_signed_shap": -0.0008675388462716843,
+      "value_shap_spearman": 0.7778042491291066,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thalach",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.034025492503142185,
+      "oof_std_abs_shap": 0.018207796370014614,
+      "oof_mean_signed_shap": 0.0005937939351575155,
+      "value_shap_spearman": -0.9278305980441901,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "exang",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.032445944638751056,
+      "oof_std_abs_shap": 0.013862848722501929,
+      "oof_mean_signed_shap": -0.001309923057707251,
+      "value_shap_spearman": 0.8123684439169281,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "age",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.021402503629808174,
+      "oof_std_abs_shap": 0.01187470912557623,
+      "oof_mean_signed_shap": 0.0011367303518731962,
+      "value_shap_spearman": 0.8187028031950868,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "sex",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.018476426489038678,
+      "oof_std_abs_shap": 0.011663504709792615,
+      "oof_mean_signed_shap": 0.0017730855766694394,
+      "value_shap_spearman": 0.8080530767548243,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "restecg",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.012577540944092941,
+      "oof_std_abs_shap": 0.0069027486732782285,
+      "oof_mean_signed_shap": 9.539698606760919e-06,
+      "value_shap_spearman": 0.8706979760407826,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "chol",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.012310648359528059,
+      "oof_std_abs_shap": 0.010192184124094516,
+      "oof_mean_signed_shap": 0.000290152995441446,
+      "value_shap_spearman": 0.8548192958649653,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "trestbps",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.009151580877200126,
+      "oof_std_abs_shap": 0.01200732123974099,
+      "oof_mean_signed_shap": 0.00025231701998263637,
+      "value_shap_spearman": 0.6787116407873587,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "fbs",
+      "scale": "probability",
+      "oof_mean_abs_shap": 0.0011132389399795706,
+      "oof_std_abs_shap": 0.001706132606238522,
+      "oof_mean_signed_shap": 0.00015535336215444042,
+      "value_shap_spearman": 0.05878344959680103,
+      "max_fold_additivity_error": 1.3322676295501878e-15
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "ca",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.745794386556833,
+      "oof_std_abs_shap": 0.26499808977978784,
+      "oof_mean_signed_shap": 0.0002349325925996988,
+      "value_shap_spearman": 0.834376020623868,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "cp",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.7018808792083964,
+      "oof_std_abs_shap": 0.15705854233964742,
+      "oof_mean_signed_shap": -0.01872683543613543,
+      "value_shap_spearman": 0.7785204124068423,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thal",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.5811514270894549,
+      "oof_std_abs_shap": 0.16882836922915434,
+      "oof_mean_signed_shap": -0.01853145577517575,
+      "value_shap_spearman": 0.8793960123215095,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "oldpeak",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.3322716261323222,
+      "oof_std_abs_shap": 0.30155702395442074,
+      "oof_mean_signed_shap": 0.01617909501546459,
+      "value_shap_spearman": 0.8543038329854736,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "sex",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.25777268550503174,
+      "oof_std_abs_shap": 0.21314071520445252,
+      "oof_mean_signed_shap": -0.007534630344596633,
+      "value_shap_spearman": 0.8080829688460985,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "slope",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.24968071579287696,
+      "oof_std_abs_shap": 0.15179473725711767,
+      "oof_mean_signed_shap": 0.0013733023989687461,
+      "value_shap_spearman": 0.7602948629437527,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thalach",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.21662416508599575,
+      "oof_std_abs_shap": 0.16411662875053507,
+      "oof_mean_signed_shap": -0.0024829840828532435,
+      "value_shap_spearman": -0.9045657766539255,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "exang",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.18534721411985927,
+      "oof_std_abs_shap": 0.10509493778149596,
+      "oof_mean_signed_shap": 0.002154549823539092,
+      "value_shap_spearman": 0.8128853070993519,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "chol",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.1607838339393608,
+      "oof_std_abs_shap": 0.16768054082677405,
+      "oof_mean_signed_shap": 0.009989022466326408,
+      "value_shap_spearman": 0.8855125128019739,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "age",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.1305536654671783,
+      "oof_std_abs_shap": 0.11955337929495076,
+      "oof_mean_signed_shap": -0.005325590118169538,
+      "value_shap_spearman": 0.39079328312516465,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "trestbps",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.0776311627815081,
+      "oof_std_abs_shap": 0.13068738564480026,
+      "oof_mean_signed_shap": 0.008583545883834707,
+      "value_shap_spearman": 0.690739403468618,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "restecg",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.06680977551678423,
+      "oof_std_abs_shap": 0.03754839285069441,
+      "oof_mean_signed_shap": -0.00021281444372320333,
+      "value_shap_spearman": 0.8611525193924037,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "fbs",
+      "scale": "log_odds",
+      "oof_mean_abs_shap": 0.0028158181626272848,
+      "oof_std_abs_shap": 0.007527866199569665,
+      "oof_mean_signed_shap": 7.963175067014181e-05,
+      "value_shap_spearman": -0.4243071065712522,
+      "max_fold_additivity_error": 3.1599774956703186e-06
+    }
+  ],
+  "permutation_importance": [
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "ca",
+      "perm_auc_drop_mean": 0.056744019226658095,
+      "perm_auc_drop_fold_sd": 0.015078556192948497
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "thal",
+      "perm_auc_drop_mean": 0.045652599072737936,
+      "perm_auc_drop_fold_sd": 0.014246953409338096
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "cp",
+      "perm_auc_drop_mean": 0.03311643217893216,
+      "perm_auc_drop_fold_sd": 0.010186477762011802
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "oldpeak",
+      "perm_auc_drop_mean": 0.01212250648014535,
+      "perm_auc_drop_fold_sd": 0.015208828623082598
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "sex",
+      "perm_auc_drop_mean": 0.009909503433808956,
+      "perm_auc_drop_fold_sd": 0.007985010762256944
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "slope",
+      "perm_auc_drop_mean": 0.007528801573940444,
+      "perm_auc_drop_fold_sd": 0.01101042538862869
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "exang",
+      "perm_auc_drop_mean": 0.006969479851424279,
+      "perm_auc_drop_fold_sd": 0.0032281842155629016
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "age",
+      "perm_auc_drop_mean": 0.005469601771685069,
+      "perm_auc_drop_fold_sd": 0.010793565286670623
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "trestbps",
+      "perm_auc_drop_mean": 0.0019145656298433906,
+      "perm_auc_drop_fold_sd": 0.005365944387581397
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "thalach",
+      "perm_auc_drop_mean": 0.001377481828870697,
+      "perm_auc_drop_fold_sd": 0.0060196700838374
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "chol",
+      "perm_auc_drop_mean": 0.0011051904628293144,
+      "perm_auc_drop_fold_sd": 0.0061645621665292255
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "restecg",
+      "perm_auc_drop_mean": 0.0010969483191705432,
+      "perm_auc_drop_fold_sd": 0.0015202076989452743
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "feature": "fbs",
+      "perm_auc_drop_mean": 0.0002020202020201959,
+      "perm_auc_drop_fold_sd": 0.00045173090454539834
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "thal",
+      "perm_auc_drop_mean": 0.047086205975094844,
+      "perm_auc_drop_fold_sd": 0.024704054017797274
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "ca",
+      "perm_auc_drop_mean": 0.03641090969215968,
+      "perm_auc_drop_fold_sd": 0.009575068792477302
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "cp",
+      "perm_auc_drop_mean": 0.027451970932873698,
+      "perm_auc_drop_fold_sd": 0.008223411378645431
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "slope",
+      "perm_auc_drop_mean": 0.014032099266474252,
+      "perm_auc_drop_fold_sd": 0.008278583451174793
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "oldpeak",
+      "perm_auc_drop_mean": 0.012724412611565376,
+      "perm_auc_drop_fold_sd": 0.009803060425225319
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "exang",
+      "perm_auc_drop_mean": 0.012527231641814967,
+      "perm_auc_drop_fold_sd": 0.006553584851058513
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "sex",
+      "perm_auc_drop_mean": 0.010378767002030869,
+      "perm_auc_drop_fold_sd": 0.010472224610873299
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "age",
+      "perm_auc_drop_mean": 0.009033685900005337,
+      "perm_auc_drop_fold_sd": 0.012377327525437746
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "thalach",
+      "perm_auc_drop_mean": 0.007023813699160905,
+      "perm_auc_drop_fold_sd": 0.007213326701323291
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "chol",
+      "perm_auc_drop_mean": 0.005757534004061771,
+      "perm_auc_drop_fold_sd": 0.008322632747107867
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "trestbps",
+      "perm_auc_drop_mean": 0.005746423393992823,
+      "perm_auc_drop_fold_sd": 0.004271752164692966
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "restecg",
+      "perm_auc_drop_mean": 0.004583696588904914,
+      "perm_auc_drop_fold_sd": 0.012402173366008497
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "feature": "fbs",
+      "perm_auc_drop_mean": 0.0027227382956549555,
+      "perm_auc_drop_fold_sd": 0.0033380750650539247
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "ca",
+      "perm_auc_drop_mean": 0.05488952020202022,
+      "perm_auc_drop_fold_sd": 0.017493760151471822
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thal",
+      "perm_auc_drop_mean": 0.03164857069370959,
+      "perm_auc_drop_fold_sd": 0.013543517410282205
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "cp",
+      "perm_auc_drop_mean": 0.02296202768424991,
+      "perm_auc_drop_fold_sd": 0.014388800399904377
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thalach",
+      "perm_auc_drop_mean": 0.010628123162845386,
+      "perm_auc_drop_fold_sd": 0.008254595410505907
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "oldpeak",
+      "perm_auc_drop_mean": 0.00832499098124099,
+      "perm_auc_drop_fold_sd": 0.009301516595340002
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "sex",
+      "perm_auc_drop_mean": 0.007821126275987402,
+      "perm_auc_drop_fold_sd": 0.0036149268452758177
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "slope",
+      "perm_auc_drop_mean": 0.00653141033349368,
+      "perm_auc_drop_fold_sd": 0.00570009361091665
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "exang",
+      "perm_auc_drop_mean": 0.0049072487440543116,
+      "perm_auc_drop_fold_sd": 0.002369321912151266
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "trestbps",
+      "perm_auc_drop_mean": 0.003669549329271564,
+      "perm_auc_drop_fold_sd": 0.008824177838445888
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "restecg",
+      "perm_auc_drop_mean": 0.0016785246646357891,
+      "perm_auc_drop_fold_sd": 0.004264630214820604
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "chol",
+      "perm_auc_drop_mean": -0.000841450216450202,
+      "perm_auc_drop_fold_sd": 0.003108352290432066
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "fbs",
+      "perm_auc_drop_mean": -0.0012204635642135415,
+      "perm_auc_drop_fold_sd": 0.002380256709666836
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "age",
+      "perm_auc_drop_mean": -0.0012267182406071292,
+      "perm_auc_drop_fold_sd": 0.0026823516274063004
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "ca",
+      "perm_auc_drop_mean": 0.062148460464432675,
+      "perm_auc_drop_fold_sd": 0.02082852881603694
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "thal",
+      "perm_auc_drop_mean": 0.035156558976003394,
+      "perm_auc_drop_fold_sd": 0.0111170452255719
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "cp",
+      "perm_auc_drop_mean": 0.028288832438137974,
+      "perm_auc_drop_fold_sd": 0.01795206465743387
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "oldpeak",
+      "perm_auc_drop_mean": 0.010843053551386869,
+      "perm_auc_drop_fold_sd": 0.0067710785340398824
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "thalach",
+      "perm_auc_drop_mean": 0.010378620864731963,
+      "perm_auc_drop_fold_sd": 0.005970647150740495
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "sex",
+      "perm_auc_drop_mean": 0.009806973504890158,
+      "perm_auc_drop_fold_sd": 0.005874346338851029
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "slope",
+      "perm_auc_drop_mean": 0.008956621439260314,
+      "perm_auc_drop_fold_sd": 0.0065493774945771825
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "trestbps",
+      "perm_auc_drop_mean": 0.007418914675859109,
+      "perm_auc_drop_fold_sd": 0.013836812211699034
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "exang",
+      "perm_auc_drop_mean": 0.006004205413927611,
+      "perm_auc_drop_fold_sd": 0.0010510587244561642
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "restecg",
+      "perm_auc_drop_mean": 0.0025111732403398984,
+      "perm_auc_drop_fold_sd": 0.005283318532831593
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "chol",
+      "perm_auc_drop_mean": 0.0016672428651595202,
+      "perm_auc_drop_fold_sd": 0.005389020940023877
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "age",
+      "perm_auc_drop_mean": 0.0006027537277537102,
+      "perm_auc_drop_fold_sd": 0.0019280707422262631
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "feature": "fbs",
+      "perm_auc_drop_mean": -0.001131102693602697,
+      "perm_auc_drop_fold_sd": 0.00277266148017527
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thal",
+      "perm_auc_drop_mean": 0.055083415170220695,
+      "perm_auc_drop_fold_sd": 0.018363551910998276
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "ca",
+      "perm_auc_drop_mean": 0.04404533095505317,
+      "perm_auc_drop_fold_sd": 0.008929224562805755
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "cp",
+      "perm_auc_drop_mean": 0.03199566765538987,
+      "perm_auc_drop_fold_sd": 0.01869879593548523
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "oldpeak",
+      "perm_auc_drop_mean": 0.007743848872321088,
+      "perm_auc_drop_fold_sd": 0.004903748876161605
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "sex",
+      "perm_auc_drop_mean": 0.006009641721447266,
+      "perm_auc_drop_fold_sd": 0.003949869327942661
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "slope",
+      "perm_auc_drop_mean": 0.00543437015659237,
+      "perm_auc_drop_fold_sd": 0.004167640723815574
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "age",
+      "perm_auc_drop_mean": 0.005155748957832278,
+      "perm_auc_drop_fold_sd": 0.005749038704410762
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "exang",
+      "perm_auc_drop_mean": 0.0048172615707337855,
+      "perm_auc_drop_fold_sd": 0.004567810294320247
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thalach",
+      "perm_auc_drop_mean": 0.00295646611618832,
+      "perm_auc_drop_fold_sd": 0.0041749409104578595
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "restecg",
+      "perm_auc_drop_mean": 0.0009747441344663491,
+      "perm_auc_drop_fold_sd": 0.00290731004511631
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "chol",
+      "perm_auc_drop_mean": -0.0001282918470418571,
+      "perm_auc_drop_fold_sd": 0.0028315708246869947
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "fbs",
+      "perm_auc_drop_mean": -0.00031182359307358723,
+      "perm_auc_drop_fold_sd": 0.0009985258301207856
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "trestbps",
+      "perm_auc_drop_mean": -0.0013848304473304486,
+      "perm_auc_drop_fold_sd": 0.005692019636761275
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "ca",
+      "perm_auc_drop_mean": 0.054487467265245004,
+      "perm_auc_drop_fold_sd": 0.022542737371965372
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "thal",
+      "perm_auc_drop_mean": 0.03491861405055846,
+      "perm_auc_drop_fold_sd": 0.016919134165547453
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "cp",
+      "perm_auc_drop_mean": 0.01939330474052694,
+      "perm_auc_drop_fold_sd": 0.015016426725763655
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "thalach",
+      "perm_auc_drop_mean": 0.010709742931965117,
+      "perm_auc_drop_fold_sd": 0.008150501762124767
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "oldpeak",
+      "perm_auc_drop_mean": 0.0073010194537972,
+      "perm_auc_drop_fold_sd": 0.010024433319868282
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "slope",
+      "perm_auc_drop_mean": 0.006403844997594969,
+      "perm_auc_drop_fold_sd": 0.008997243607755818
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "sex",
+      "perm_auc_drop_mean": 0.005414821161348905,
+      "perm_auc_drop_fold_sd": 0.004488225109309424
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "exang",
+      "perm_auc_drop_mean": 0.004127234648067955,
+      "perm_auc_drop_fold_sd": 0.0028922938706397567
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "trestbps",
+      "perm_auc_drop_mean": 0.0009127234648067679,
+      "perm_auc_drop_fold_sd": 0.010381725486881157
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "restecg",
+      "perm_auc_drop_mean": -0.0007500851771685433,
+      "perm_auc_drop_fold_sd": 0.006622017483467735
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "chol",
+      "perm_auc_drop_mean": -0.0010068108331997478,
+      "perm_auc_drop_fold_sd": 0.0033065961020255583
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "fbs",
+      "perm_auc_drop_mean": -0.001256764069264079,
+      "perm_auc_drop_fold_sd": 0.003054133365845394
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "feature": "age",
+      "perm_auc_drop_mean": -0.002173504222115366,
+      "perm_auc_drop_fold_sd": 0.0031690567368539107
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "ca",
+      "perm_auc_drop_mean": 0.05360825517075515,
+      "perm_auc_drop_fold_sd": 0.01650797869640501
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "cp",
+      "perm_auc_drop_mean": 0.03637496826732937,
+      "perm_auc_drop_fold_sd": 0.010599196554296024
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thal",
+      "perm_auc_drop_mean": 0.03618965782160226,
+      "perm_auc_drop_fold_sd": 0.017030702668758634
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "sex",
+      "perm_auc_drop_mean": 0.0101495109828443,
+      "perm_auc_drop_fold_sd": 0.005698642146604552
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "oldpeak",
+      "perm_auc_drop_mean": 0.005252917735556611,
+      "perm_auc_drop_fold_sd": 0.008609895586243747
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "slope",
+      "perm_auc_drop_mean": 0.0048880254262198535,
+      "perm_auc_drop_fold_sd": 0.003400356619570135
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "exang",
+      "perm_auc_drop_mean": 0.0044468995510662185,
+      "perm_auc_drop_fold_sd": 0.005351412800333825
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thalach",
+      "perm_auc_drop_mean": 0.003460046897546889,
+      "perm_auc_drop_fold_sd": 0.004625518864338803
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "age",
+      "perm_auc_drop_mean": 0.002372267650045413,
+      "perm_auc_drop_fold_sd": 0.004259056427547404
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "chol",
+      "perm_auc_drop_mean": 0.001895108492330691,
+      "perm_auc_drop_fold_sd": 0.003259970913091248
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "restecg",
+      "perm_auc_drop_mean": 0.000653066712094484,
+      "perm_auc_drop_fold_sd": 0.001838027013062411
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "fbs",
+      "perm_auc_drop_mean": 0.00010461760461758877,
+      "perm_auc_drop_fold_sd": 0.000287017666391263
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "trestbps",
+      "perm_auc_drop_mean": -0.002643281358559151,
+      "perm_auc_drop_fold_sd": 0.004027772879799683
+    }
+  ],
+  "explanation_stability": [
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "method": "permutation_roc_auc",
+      "spearman_mean": 0.6357142857142858,
+      "spearman_min": 0.3626373626373627,
+      "kendall_mean": 0.49230769230769217,
+      "top3_jaccard_mean": 0.56
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "method": "shap_mean_abs",
+      "spearman_mean": 0.9489010989010989,
+      "spearman_min": 0.9065934065934067,
+      "kendall_mean": 0.846153846153846,
+      "top3_jaccard_mean": 0.8
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "method": "permutation_roc_auc",
+      "spearman_mean": 0.6175824175824175,
+      "spearman_min": 0.41208791208791207,
+      "kendall_mean": 0.4666666666666665,
+      "top3_jaccard_mean": 1.0
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "method": "shap_mean_abs",
+      "spearman_mean": 0.9445054945054945,
+      "spearman_min": 0.9065934065934067,
+      "kendall_mean": 0.8358974358974358,
+      "top3_jaccard_mean": 1.0
+    },
+    {
+      "model": "Support Vector Machine",
+      "slug": "support_vector_machine",
+      "method": "permutation_roc_auc",
+      "spearman_mean": 0.5648351648351648,
+      "spearman_min": 0.2967032967032967,
+      "kendall_mean": 0.41538461538461535,
+      "top3_jaccard_mean": 0.53
+    },
+    {
+      "model": "K-Nearest Neighbors",
+      "slug": "k_nearest_neighbors",
+      "method": "permutation_roc_auc",
+      "spearman_mean": 0.4230769230769231,
+      "spearman_min": 0.03296703296703297,
+      "kendall_mean": 0.32820512820512815,
+      "top3_jaccard_mean": 0.62
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "method": "permutation_roc_auc",
+      "spearman_mean": 0.6031170826796106,
+      "spearman_min": 0.4010989010989011,
+      "kendall_mean": 0.46284956974089997,
+      "top3_jaccard_mean": 0.8
+    },
+    {
+      "model": "Gradient Boosting",
+      "slug": "gradient_boosting",
+      "method": "shap_mean_abs",
+      "spearman_mean": 0.8474299102900545,
+      "spearman_min": 0.7812937239906358,
+      "kendall_mean": 0.7043067147319004,
+      "top3_jaccard_mean": 1.0
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "method": "permutation_roc_auc",
+      "spearman_mean": 0.6368131868131868,
+      "spearman_min": 0.35714285714285715,
+      "kendall_mean": 0.4923076923076922,
+      "top3_jaccard_mean": 1.0
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "method": "shap_mean_abs",
+      "spearman_mean": 0.8824175824175825,
+      "spearman_min": 0.8131868131868131,
+      "kendall_mean": 0.7589743589743588,
+      "top3_jaccard_mean": 1.0
+    },
+    {
+      "model": "MLP Classifier",
+      "slug": "mlp_classifier",
+      "method": "permutation_roc_auc",
+      "spearman_mean": 0.6505494505494506,
+      "spearman_min": 0.32967032967032966,
+      "kendall_mean": 0.48205128205128195,
+      "top3_jaccard_mean": 0.56
+    }
+  ],
+  "cohort_shap_comparison": [
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "age",
+      "mean_abs_shap": 0.032079986877563485,
+      "share_pct": 1.0889104368880163,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "sex",
+      "mean_abs_shap": 0.19153298012641934,
+      "share_pct": 6.501320024347951,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "cp",
+      "mean_abs_shap": 0.41392943924461095,
+      "share_pct": 14.050257821143301,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.14108907893394748,
+      "share_pct": 4.789072114288882,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "chol",
+      "mean_abs_shap": 0.06931232663810874,
+      "share_pct": 2.3527103103029785,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "fbs",
+      "mean_abs_shap": 0.014817418312124693,
+      "share_pct": 0.5029566099695877,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "restecg",
+      "mean_abs_shap": 0.132134794448279,
+      "share_pct": 4.48513140918441,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thalach",
+      "mean_abs_shap": 0.27496289239687643,
+      "share_pct": 9.333232099832326,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "exang",
+      "mean_abs_shap": 0.17362719967144785,
+      "share_pct": 5.89353326644,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.28800922280973695,
+      "share_pct": 9.776071599856845,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "slope",
+      "mean_abs_shap": 0.23705281779076243,
+      "share_pct": 8.046427461808227,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "ca",
+      "mean_abs_shap": 0.5509215356921946,
+      "share_pct": 18.700263575892333,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thal",
+      "mean_abs_shap": 0.42659325133867987,
+      "share_pct": 14.480113270045146,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "age",
+      "mean_abs_shap": 0.03408920487832246,
+      "share_pct": 1.111352986714114,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "sex",
+      "mean_abs_shap": 0.21912683120165286,
+      "share_pct": 7.143823365619681,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "cp",
+      "mean_abs_shap": 0.4197216166207705,
+      "share_pct": 13.683477625393184,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.15838443515799713,
+      "share_pct": 5.163541235125754,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "chol",
+      "mean_abs_shap": 0.09218687457754687,
+      "share_pct": 3.0054135543286344,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "fbs",
+      "mean_abs_shap": 0.016009682882085794,
+      "share_pct": 0.5219367524370208,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "restecg",
+      "mean_abs_shap": 0.14278096219491287,
+      "share_pct": 4.6548474611719985,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thalach",
+      "mean_abs_shap": 0.3103932682097704,
+      "share_pct": 10.119229442639284,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "exang",
+      "mean_abs_shap": 0.1989405081186925,
+      "share_pct": 6.4857226405044965,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.2788508500203538,
+      "share_pct": 9.090905057012876,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "slope",
+      "mean_abs_shap": 0.27041954201644086,
+      "share_pct": 8.816033309035737,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "ca",
+      "mean_abs_shap": 0.5521676297060389,
+      "share_pct": 18.001392130764692,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thal",
+      "mean_abs_shap": 0.37428930571493085,
+      "share_pct": 12.202324439252521,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "age",
+      "mean_abs_shap": 0.029172312217818124,
+      "share_pct": 0.8877456898277877,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "sex",
+      "mean_abs_shap": 0.18732102858092692,
+      "share_pct": 5.700385848580611,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "cp",
+      "mean_abs_shap": 0.46962861610979156,
+      "share_pct": 14.291317625368473,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.21118587225030466,
+      "share_pct": 6.426619406884706,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "chol",
+      "mean_abs_shap": 0.022609447633578153,
+      "share_pct": 0.6880304699960214,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "fbs",
+      "mean_abs_shap": 0.014564700563910559,
+      "share_pct": 0.4432199289758938,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "restecg",
+      "mean_abs_shap": 0.12983701029206737,
+      "share_pct": 3.951083664753458,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thalach",
+      "mean_abs_shap": 0.46238266443457693,
+      "share_pct": 14.070815310696162,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "exang",
+      "mean_abs_shap": 0.21739462142261076,
+      "share_pct": 6.615558503511062,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.2829488933497709,
+      "share_pct": 8.61044742142104,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "slope",
+      "mean_abs_shap": 0.2541873829622719,
+      "share_pct": 7.735202885136246,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "ca",
+      "mean_abs_shap": 0.5578581240005016,
+      "share_pct": 16.97623902483726,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thal",
+      "mean_abs_shap": 0.4470207150726699,
+      "share_pct": 13.603334220011273,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "age",
+      "mean_abs_shap": 0.02881009419522251,
+      "share_pct": 0.9682989948261065,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "sex",
+      "mean_abs_shap": 0.17891945992453862,
+      "share_pct": 6.013431682166791,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "cp",
+      "mean_abs_shap": 0.4749097413978853,
+      "share_pct": 15.961580066786272,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.12487693804866729,
+      "share_pct": 4.197078036958935,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "chol",
+      "mean_abs_shap": 0.06843265346677169,
+      "share_pct": 2.3000018367224406,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "fbs",
+      "mean_abs_shap": 0.030364750253640473,
+      "share_pct": 1.0205505386241154,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "restecg",
+      "mean_abs_shap": 0.08894768781595262,
+      "share_pct": 2.9895062515476116,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thalach",
+      "mean_abs_shap": 0.33845816664769907,
+      "share_pct": 11.375481813245862,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "exang",
+      "mean_abs_shap": 0.22226536167473793,
+      "share_pct": 7.470274995838053,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.2365147330001437,
+      "share_pct": 7.949192275240159,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "slope",
+      "mean_abs_shap": 0.2374847324230432,
+      "share_pct": 7.981793677367168,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "ca",
+      "mean_abs_shap": 0.5521676297060369,
+      "share_pct": 18.558195512895303,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "feature": "thal",
+      "mean_abs_shap": 0.39317843484613246,
+      "share_pct": 13.214614317781182,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "age",
+      "mean_abs_shap": 0.02140250362980817,
+      "share_pct": 4.270584021674692,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "sex",
+      "mean_abs_shap": 0.01847642648903867,
+      "share_pct": 3.6867243714348015,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "cp",
+      "mean_abs_shap": 0.08784230860349392,
+      "share_pct": 17.527760585290963,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.009151580877200123,
+      "share_pct": 1.8260758527709127,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "chol",
+      "mean_abs_shap": 0.012310648359528054,
+      "share_pct": 2.4564256168345984,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "fbs",
+      "mean_abs_shap": 0.0011132389399795698,
+      "share_pct": 0.22213197631521364,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "restecg",
+      "mean_abs_shap": 0.012577540944092943,
+      "share_pct": 2.509680470886292,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thalach",
+      "mean_abs_shap": 0.034025492503142164,
+      "share_pct": 6.789333020420721,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "exang",
+      "mean_abs_shap": 0.03244594463875108,
+      "share_pct": 6.474155320287355,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.0425715261536418,
+      "share_pct": 8.494580004034717,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "slope",
+      "mean_abs_shap": 0.04009817765190653,
+      "share_pct": 8.001056312870258,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "ca",
+      "mean_abs_shap": 0.07794712366999725,
+      "share_pct": 15.553308465135629,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thal",
+      "mean_abs_shap": 0.11119853533014472,
+      "share_pct": 22.188183982043842,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "age",
+      "mean_abs_shap": 0.022217812740335793,
+      "share_pct": 4.158832016387977,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "sex",
+      "mean_abs_shap": 0.021938563173878434,
+      "share_pct": 4.106560802694788,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "cp",
+      "mean_abs_shap": 0.08464882988001654,
+      "share_pct": 15.844955935544148,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.009836471709779655,
+      "share_pct": 1.8412358566988234,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "chol",
+      "mean_abs_shap": 0.01765075051810711,
+      "share_pct": 3.3039483780828314,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "fbs",
+      "mean_abs_shap": 0.0006276017616961607,
+      "share_pct": 0.11747737414965907,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "restecg",
+      "mean_abs_shap": 0.010863156821607762,
+      "share_pct": 2.0334154813865357,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thalach",
+      "mean_abs_shap": 0.04963539882985664,
+      "share_pct": 9.29098143963717,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "exang",
+      "mean_abs_shap": 0.04029675628377673,
+      "share_pct": 7.542931527427265,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.04318014946014922,
+      "share_pct": 8.082658277214936,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "slope",
+      "mean_abs_shap": 0.044181985068973854,
+      "share_pct": 8.270186458041366,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "ca",
+      "mean_abs_shap": 0.07648654735687925,
+      "share_pct": 14.317102483867501,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thal",
+      "mean_abs_shap": 0.11266800723403365,
+      "share_pct": 21.089713968867013,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "age",
+      "mean_abs_shap": 0.019493042037653487,
+      "share_pct": 3.4106778051770696,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "sex",
+      "mean_abs_shap": 0.019677336632632193,
+      "share_pct": 3.4429236436405484,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "cp",
+      "mean_abs_shap": 0.09767034821873644,
+      "share_pct": 17.089281819127514,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.010965868448861087,
+      "share_pct": 1.9186868863657482,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "chol",
+      "mean_abs_shap": 0.005422765590686855,
+      "share_pct": 0.9488157983298529,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "fbs",
+      "mean_abs_shap": 0.0007438823560064595,
+      "share_pct": 0.13015634175482813,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "restecg",
+      "mean_abs_shap": 0.010567413318096994,
+      "share_pct": 1.848969596051034,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thalach",
+      "mean_abs_shap": 0.05760605683983334,
+      "share_pct": 10.079273369844916,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "exang",
+      "mean_abs_shap": 0.04670655859613191,
+      "share_pct": 8.172199210996292,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.05158257746287131,
+      "share_pct": 9.025351289275738,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "slope",
+      "mean_abs_shap": 0.044410934636112176,
+      "share_pct": 7.770536213792059,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "ca",
+      "mean_abs_shap": 0.08498636793738247,
+      "share_pct": 14.869978647085253,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thal",
+      "mean_abs_shap": 0.12169670653740916,
+      "share_pct": 21.293149378559143,
+      "scale": "probability",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "age",
+      "mean_abs_shap": 0.024065773118139986,
+      "share_pct": 4.366162044564169,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "sex",
+      "mean_abs_shap": 0.021179308044732118,
+      "share_pct": 3.8424816215581865,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "cp",
+      "mean_abs_shap": 0.0980906125566238,
+      "share_pct": 17.79620822361852,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.008434828837623415,
+      "share_pct": 1.5302990409839383,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "chol",
+      "mean_abs_shap": 0.015368365193647837,
+      "share_pct": 2.788224274620453,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "fbs",
+      "mean_abs_shap": 0.0010474554570223723,
+      "share_pct": 0.19003587532267766,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "restecg",
+      "mean_abs_shap": 0.00734253404223866,
+      "share_pct": 1.3321281343742901,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thalach",
+      "mean_abs_shap": 0.04838812096065997,
+      "share_pct": 8.778873469349083,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "exang",
+      "mean_abs_shap": 0.04667732951491188,
+      "share_pct": 8.468491058614893,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.03994694528109367,
+      "share_pct": 7.247422944876214,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "slope",
+      "mean_abs_shap": 0.04207384224274804,
+      "share_pct": 7.633297802961467,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "ca",
+      "mean_abs_shap": 0.0840009490174969,
+      "share_pct": 15.239973945865545,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "feature": "thal",
+      "mean_abs_shap": 0.1145722075495334,
+      "share_pct": 20.786401563290568,
+      "scale": "probability",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "age",
+      "mean_abs_shap": 0.1305536654671783,
+      "share_pct": 3.5198041193972776,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "sex",
+      "mean_abs_shap": 0.25777268550503174,
+      "share_pct": 6.9497042236382915,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "cp",
+      "mean_abs_shap": 0.7018808792083964,
+      "share_pct": 18.923124074099515,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.0776311627815081,
+      "share_pct": 2.0929821125600494,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "chol",
+      "mean_abs_shap": 0.1607838339393608,
+      "share_pct": 4.334827360128975,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "fbs",
+      "mean_abs_shap": 0.0028158181626272848,
+      "share_pct": 0.07591612485810202,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "restecg",
+      "mean_abs_shap": 0.06680977551678423,
+      "share_pct": 1.8012311047605474,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thalach",
+      "mean_abs_shap": 0.21662416508599575,
+      "share_pct": 5.840315749865888,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "exang",
+      "mean_abs_shap": 0.18534721411985927,
+      "share_pct": 4.997070633316705,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.3322716261323222,
+      "share_pct": 8.958239772390032,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "slope",
+      "mean_abs_shap": 0.24968071579287696,
+      "share_pct": 6.7315399290935245,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "ca",
+      "mean_abs_shap": 0.745794386556833,
+      "share_pct": 20.107058232586002,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Cleveland OOF",
+      "n": 303,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thal",
+      "mean_abs_shap": 0.5811514270894549,
+      "share_pct": 15.668186563305083,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "age",
+      "mean_abs_shap": 0.10506123129981665,
+      "share_pct": 3.116608474063394,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "sex",
+      "mean_abs_shap": 0.16828306769432666,
+      "share_pct": 4.992064421183283,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "cp",
+      "mean_abs_shap": 0.6271515684186475,
+      "share_pct": 18.604254571106633,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.048703958061808834,
+      "share_pct": 1.444787639911531,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "chol",
+      "mean_abs_shap": 0.19784213952264007,
+      "share_pct": 5.868925015770003,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "fbs",
+      "mean_abs_shap": 0.0053922808150995245,
+      "share_pct": 0.15996031909153888,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "restecg",
+      "mean_abs_shap": 0.06985491977966561,
+      "share_pct": 2.072224285274528,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thalach",
+      "mean_abs_shap": 0.16980865027606615,
+      "share_pct": 5.037320349971747,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "exang",
+      "mean_abs_shap": 0.2387619908062779,
+      "share_pct": 7.082799569591477,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.28862472504874703,
+      "share_pct": 8.56196194145225,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "slope",
+      "mean_abs_shap": 0.23838646581307762,
+      "share_pct": 7.0716597384515705,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "ca",
+      "mean_abs_shap": 0.6441025258529753,
+      "share_pct": 19.107099406729706,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Hungary",
+      "n": 294,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thal",
+      "mean_abs_shap": 0.5690380160500403,
+      "share_pct": 16.88033426740233,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "age",
+      "mean_abs_shap": 0.1086418700548328,
+      "share_pct": 3.2522199529525206,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "sex",
+      "mean_abs_shap": 0.12641721866964326,
+      "share_pct": 3.784329197819131,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "cp",
+      "mean_abs_shap": 0.6408253732341819,
+      "share_pct": 19.18325838959308,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.08477159773900621,
+      "share_pct": 2.5376577324314638,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "chol",
+      "mean_abs_shap": 0.05000688237842263,
+      "share_pct": 1.4969677949576248,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "fbs",
+      "mean_abs_shap": 0.00527459172516819,
+      "share_pct": 0.15789614486212689,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "restecg",
+      "mean_abs_shap": 0.06297258614766889,
+      "share_pct": 1.8850991892454079,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thalach",
+      "mean_abs_shap": 0.18194987337157978,
+      "share_pct": 5.4467122879749565,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "exang",
+      "mean_abs_shap": 0.27308451111723736,
+      "share_pct": 8.174849120781095,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.3273242881930456,
+      "share_pct": 9.798529614872454,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "slope",
+      "mean_abs_shap": 0.1946078189232243,
+      "share_pct": 5.825630867576613,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "ca",
+      "mean_abs_shap": 0.6803184573243304,
+      "share_pct": 20.365493157981984,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "Switzerland",
+      "n": 123,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thal",
+      "mean_abs_shap": 0.6043499012182398,
+      "share_pct": 18.091356548951566,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": true
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "age",
+      "mean_abs_shap": 0.1250798294087872,
+      "share_pct": 3.7266051844561248,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "sex",
+      "mean_abs_shap": 0.1260389891266823,
+      "share_pct": 3.7551822107786297,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "cp",
+      "mean_abs_shap": 0.6709257194201927,
+      "share_pct": 19.98943615604735,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "trestbps",
+      "mean_abs_shap": 0.04975557911442593,
+      "share_pct": 1.4824084743307966,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "chol",
+      "mean_abs_shap": 0.1614183926861733,
+      "share_pct": 4.809269583226726,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "fbs",
+      "mean_abs_shap": 0.011230278678704053,
+      "share_pct": 0.3345928351898237,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "restecg",
+      "mean_abs_shap": 0.0678249683137983,
+      "share_pct": 2.020764496949468,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thalach",
+      "mean_abs_shap": 0.15074927276582456,
+      "share_pct": 4.491395807761195,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "exang",
+      "mean_abs_shap": 0.27334276143461467,
+      "share_pct": 8.143923418432696,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "oldpeak",
+      "mean_abs_shap": 0.27770129878481387,
+      "share_pct": 8.273780869971215,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "slope",
+      "mean_abs_shap": 0.20712331527844072,
+      "share_pct": 6.170993550173101,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "ca",
+      "mean_abs_shap": 0.6757413236796856,
+      "share_pct": 20.1329113741104,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    },
+    {
+      "cohort": "VA Long Beach",
+      "n": 200,
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "feature": "thal",
+      "mean_abs_shap": 0.5594696934521198,
+      "share_pct": 16.668736038572476,
+      "scale": "log_odds",
+      "heavily_imputed_cohort": false
+    }
+  ],
+  "cohort_rank_correlations": [
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "reference_cohort": "Cleveland OOF",
+      "comparison_cohort": "Hungary",
+      "n": 294,
+      "spearman_rho": 0.989010989010989,
+      "spearman_p": 1.7507283021964818e-10,
+      "kendall_tau": 0.9487179487179485,
+      "kendall_p": 2.8906278906278905e-08,
+      "heavily_imputed_note": false
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "reference_cohort": "Cleveland OOF",
+      "comparison_cohort": "Switzerland",
+      "n": 123,
+      "spearman_rho": 0.9505494505494506,
+      "spearman_p": 6.363704773478599e-07,
+      "kendall_tau": 0.846153846153846,
+      "kendall_p": 5.202487841376731e-06,
+      "heavily_imputed_note": true
+    },
+    {
+      "model": "Logistic Regression",
+      "slug": "logistic_regression",
+      "reference_cohort": "Cleveland OOF",
+      "comparison_cohort": "VA Long Beach",
+      "n": 200,
+      "spearman_rho": 0.967032967032967,
+      "spearman_p": 7.064113887175165e-08,
+      "kendall_tau": 0.8717948717948716,
+      "kendall_p": 1.8079271551493775e-06,
+      "heavily_imputed_note": false
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "reference_cohort": "Cleveland OOF",
+      "comparison_cohort": "Hungary",
+      "n": 294,
+      "spearman_rho": 0.9725274725274725,
+      "spearman_p": 2.6191330438273973e-08,
+      "kendall_tau": 0.8974358974358972,
+      "kendall_p": 5.508252036029814e-07,
+      "heavily_imputed_note": false
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "reference_cohort": "Cleveland OOF",
+      "comparison_cohort": "Switzerland",
+      "n": 123,
+      "spearman_rho": 0.9505494505494506,
+      "spearman_p": 6.363704773478599e-07,
+      "kendall_tau": 0.846153846153846,
+      "kendall_p": 5.202487841376731e-06,
+      "heavily_imputed_note": true
+    },
+    {
+      "model": "Random Forest",
+      "slug": "random_forest",
+      "reference_cohort": "Cleveland OOF",
+      "comparison_cohort": "VA Long Beach",
+      "n": 200,
+      "spearman_rho": 0.9340659340659341,
+      "spearman_p": 2.9987037500995785e-06,
+      "kendall_tau": 0.8205128205128204,
+      "kendall_p": 1.346582943805166e-05,
+      "heavily_imputed_note": false
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "reference_cohort": "Cleveland OOF",
+      "comparison_cohort": "Hungary",
+      "n": 294,
+      "spearman_rho": 0.9120879120879121,
+      "spearman_p": 1.3975552674444559e-05,
+      "kendall_tau": 0.7948717948717947,
+      "kendall_p": 3.1929233318122206e-05,
+      "heavily_imputed_note": false
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "reference_cohort": "Cleveland OOF",
+      "comparison_cohort": "Switzerland",
+      "n": 123,
+      "spearman_rho": 0.9175824175824175,
+      "spearman_p": 9.906225317564685e-06,
+      "kendall_tau": 0.7948717948717947,
+      "kendall_p": 3.1929233318122206e-05,
+      "heavily_imputed_note": true
+    },
+    {
+      "model": "XGBoost",
+      "slug": "xgboost",
+      "reference_cohort": "Cleveland OOF",
+      "comparison_cohort": "VA Long Beach",
+      "n": 200,
+      "spearman_rho": 0.9120879120879121,
+      "spearman_p": 1.3975552674444559e-05,
+      "kendall_tau": 0.7948717948717947,
+      "kendall_p": 3.1929233318122206e-05,
+      "heavily_imputed_note": false
+    }
+  ],
+  "logistic_regression_coefficients": [
+    {
+      "transformed_feature": "num__ca",
+      "clinical_feature": "ca",
+      "log_odds_coef": 0.725464518136509,
+      "odds_ratio": 2.065690427804775,
+      "abs_coef": 0.725464518136509
+    },
+    {
+      "transformed_feature": "nom__cp_4.0",
+      "clinical_feature": "cp",
+      "log_odds_coef": 0.6657185074651861,
+      "odds_ratio": 1.9458881543371396,
+      "abs_coef": 0.6657185074651861
+    },
+    {
+      "transformed_feature": "nom__thal_7.0",
+      "clinical_feature": "thal",
+      "log_odds_coef": 0.5342218146834375,
+      "odds_ratio": 1.7061200479609737,
+      "abs_coef": 0.5342218146834375
+    },
+    {
+      "transformed_feature": "bin__sex",
+      "clinical_feature": "sex",
+      "log_odds_coef": 0.5117833521868941,
+      "odds_ratio": 1.6682636453153572,
+      "abs_coef": 0.5117833521868941
+    },
+    {
+      "transformed_feature": "nom__thal_3.0",
+      "clinical_feature": "thal",
+      "log_odds_coef": -0.49665703267466654,
+      "odds_ratio": 0.6085616647902257,
+      "abs_coef": 0.49665703267466654
+    },
+    {
+      "transformed_feature": "bin__exang",
+      "clinical_feature": "exang",
+      "log_odds_coef": 0.45130022675073694,
+      "odds_ratio": 1.5703526732081385,
+      "abs_coef": 0.45130022675073694
+    },
+    {
+      "transformed_feature": "nom__cp_3.0",
+      "clinical_feature": "cp",
+      "log_odds_coef": -0.3772725845901401,
+      "odds_ratio": 0.6857291292244225,
+      "abs_coef": 0.3772725845901401
+    },
+    {
+      "transformed_feature": "num__oldpeak",
+      "clinical_feature": "oldpeak",
+      "log_odds_coef": 0.37186547343368587,
+      "odds_ratio": 1.4504378457449554,
+      "abs_coef": 0.37186547343368587
+    },
+    {
+      "transformed_feature": "num__thalach",
+      "clinical_feature": "thalach",
+      "log_odds_coef": -0.35001630897300345,
+      "odds_ratio": 0.7046765970733992,
+      "abs_coef": 0.35001630897300345
+    },
+    {
+      "transformed_feature": "nom__slope_2.0",
+      "clinical_feature": "slope",
+      "log_odds_coef": 0.2934639142744635,
+      "odds_ratio": 1.3410647852412445,
+      "abs_coef": 0.2934639142744635
+    },
+    {
+      "transformed_feature": "nom__slope_1.0",
+      "clinical_feature": "slope",
+      "log_odds_coef": -0.25889812210081425,
+      "odds_ratio": 0.771901658757387,
+      "abs_coef": 0.25889812210081425
+    },
+    {
+      "transformed_feature": "num__trestbps",
+      "clinical_feature": "trestbps",
+      "log_odds_coef": 0.20676336907458306,
+      "odds_ratio": 1.2296915542997715,
+      "abs_coef": 0.20676336907458306
+    },
+    {
+      "transformed_feature": "nom__cp_1.0",
+      "clinical_feature": "cp",
+      "log_odds_coef": -0.20340896598775923,
+      "odds_ratio": 0.8159444796415797,
+      "abs_coef": 0.20340896598775923
+    },
+    {
+      "transformed_feature": "nom__restecg_0.0",
+      "clinical_feature": "restecg",
+      "log_odds_coef": -0.15819731990307637,
+      "odds_ratio": 0.8536813170335509,
+      "abs_coef": 0.15819731990307637
+    },
+    {
+      "transformed_feature": "nom__restecg_2.0",
+      "clinical_feature": "restecg",
+      "log_odds_coef": 0.14653365884633357,
+      "odds_ratio": 1.157813900842781,
+      "abs_coef": 0.14653365884633357
+    },
+    {
+      "transformed_feature": "num__chol",
+      "clinical_feature": "chol",
+      "log_odds_coef": 0.10278928300346143,
+      "odds_ratio": 1.1082578557032947,
+      "abs_coef": 0.10278928300346143
+    },
+    {
+      "transformed_feature": "nom__cp_2.0",
+      "clinical_feature": "cp",
+      "log_odds_coef": -0.08502792801302604,
+      "odds_ratio": 0.9184866325366184,
+      "abs_coef": 0.08502792801302604
+    },
+    {
+      "transformed_feature": "bin__fbs",
+      "clinical_feature": "fbs",
+      "log_odds_coef": -0.07761950473834478,
+      "odds_ratio": 0.9253164380901546,
+      "abs_coef": 0.07761950473834478
+    },
+    {
+      "transformed_feature": "nom__thal_6.0",
+      "clinical_feature": "thal",
+      "log_odds_coef": -0.037555753134510796,
+      "odds_ratio": 0.9631407181098652,
+      "abs_coef": 0.037555753134510796
+    },
+    {
+      "transformed_feature": "num__age",
+      "clinical_feature": "age",
+      "log_odds_coef": -0.036734111015590286,
+      "odds_ratio": 0.9639324002854833,
+      "abs_coef": 0.036734111015590286
+    },
+    {
+      "transformed_feature": "nom__slope_3.0",
+      "clinical_feature": "slope",
+      "log_odds_coef": -0.03455676329938884,
+      "odds_ratio": 0.9660335028812036,
+      "abs_coef": 0.03455676329938884
+    },
+    {
+      "transformed_feature": "nom__restecg_1.0",
+      "clinical_feature": "restecg",
+      "log_odds_coef": 0.011672689931003118,
+      "odds_ratio": 1.011741081622069,
+      "abs_coef": 0.011672689931003118
+    }
+  ]
+}

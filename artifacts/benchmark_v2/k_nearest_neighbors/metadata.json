@@ -1,0 +1,36 @@
+{
+  "name": "K-Nearest Neighbors",
+  "slug": "k_nearest_neighbors",
+  "family": "distance",
+  "needs_scaling": true,
+  "description": "Distance-weighted/uniform k-NN classifier on standardized clinical space.",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "selected_hyperparameters": {
+    "model__weights": "distance",
+    "model__n_neighbors": 15,
+    "model__metric": "manhattan"
+  },
+  "refit_time_sec": 0.8112587999785319,
+  "single_sample_inference_ms": 9.130200021900237,
+  "internal_cv_roc_auc_mean": 0.9166250801667466,
+  "internal_cv_brier_mean": 0.11553026085039612,
+  "artifact_path": "artifacts/benchmark_v2/k_nearest_neighbors/pipeline.joblib",
+  "sha256": "24a68336e95e096b9c9b96748533d59a4754e6a02cab9067e452f209f3214e19",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

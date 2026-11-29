@@ -1,0 +1,34 @@
+{
+  "name": "Logistic Regression",
+  "slug": "logistic_regression",
+  "family": "linear",
+  "needs_scaling": true,
+  "description": "L2-regularized logistic regression with standardized numeric features.",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "selected_hyperparameters": {
+    "model__C": 0.1
+  },
+  "refit_time_sec": 0.39658900001086295,
+  "single_sample_inference_ms": 2.8898000018671155,
+  "internal_cv_roc_auc_mean": 0.917047959756293,
+  "internal_cv_brier_mean": 0.11699067160791947,
+  "artifact_path": "artifacts/benchmark_v2/logistic_regression/pipeline.joblib",
+  "sha256": "98af6df62ccad65cf16342f98a9553de0b3adb7e13f6dfe83e276551fb2d8ef2",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}

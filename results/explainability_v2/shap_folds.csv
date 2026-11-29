@@ -1,0 +1,261 @@
+model,slug,fold,feature,mean_abs_shap,mean_signed_shap,scale,method
+Logistic Regression,logistic_regression,1,age,0.03256425646295544,-0.006985975563562518,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,sex,0.2300205799159,0.028806315615636055,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,cp,0.4159618046207122,0.0012058737523836366,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,trestbps,0.16784810592642774,0.018194079704442503,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,chol,0.05467316516840001,-0.022562927909173608,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,fbs,0.030044892585056503,-0.00278688330204463,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,restecg,0.11517497968691089,-0.010611215863321609,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,thalach,0.284766275523817,0.010673419091545113,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,exang,0.21061758608570208,0.001994194187264444,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,oldpeak,0.3064185053826021,0.13165705995059104,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,slope,0.2177193987288623,0.054449471834822565,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,ca,0.5033001294633271,0.039795824190123515,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,1,thal,0.40553012522861587,0.05009561025552826,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,age,0.03215051166476433,-0.0014720681701081773,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,sex,0.2393740335448361,0.05939865398758581,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,cp,0.4062561421990527,0.018305940239790385,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,trestbps,0.21529799054900528,-0.013582138913910346,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,chol,0.07794751737637669,0.005258296099811881,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,fbs,0.004882982907375827,-0.0003581077252153615,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,restecg,0.1515962652030595,-0.01168007391311719,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,thalach,0.35124644459415705,-0.010219694150114627,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,exang,0.17248178513073145,-0.004702893183372954,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,oldpeak,0.2615545446769729,-0.06872554264856487,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,slope,0.2901623432211778,-0.016957545042340347,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,ca,0.6369543158948291,-0.0005384229212974801,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,2,thal,0.4479382780018084,0.04563121214690086,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,age,0.01235686373442173,0.0013152673186293852,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,sex,0.15474619681493873,-0.013985807875402649,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,cp,0.5084404041625565,0.09675295575776226,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,trestbps,0.11357614287324005,-0.03221104356171165,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,chol,0.08725257473109116,-0.02114676637669997,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,fbs,0.03118610910921757,0.011280082018227638,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,restecg,0.1419319566089396,0.013699080544592138,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,thalach,0.24901021332368423,0.07003070745689387,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,exang,0.1851764450733592,0.030111173707922496,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,oldpeak,0.20741766067971248,-0.00887221967744722,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,slope,0.270977607204165,0.038575840939778554,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,ca,0.49407951760995017,-0.0963472202972909,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,3,thal,0.44073219866305197,0.00907630267368014,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,age,0.04128432843951419,-0.0007229562491009639,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,sex,0.14343730916373473,0.016912284057625335,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,cp,0.2898455588201718,0.02109951132591389,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,trestbps,0.07648086824262483,0.013234889061163208,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,chol,0.054187929436597254,0.0015076588101328363,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,fbs,0.006043614594815742,7.19477927954251e-05,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,restecg,0.12347857254685375,0.016067248796352174,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,thalach,0.29511908277414806,0.05338529435240264,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,exang,0.14447924137215623,0.011651551723560964,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,oldpeak,0.3672739937620213,-0.027054748643301988,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,slope,0.18055927530176294,-0.029026555093842818,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,ca,0.46101463366339157,0.08348353527103684,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,4,thal,0.36893879015071457,0.05984478444880625,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,age,0.042363446232337565,0.015576876515312766,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,sex,0.1892610833610809,-0.010113187660515758,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,cp,0.4476621191997501,-0.021221165713224632,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,trestbps,0.1310180370359924,-0.012592500464665344,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,chol,0.07230150852205287,0.009599571260386262,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,fbs,0.0015684635364033596,0.0006091120529721792,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,restecg,0.12828721789306502,-0.023143210708168997,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,thalach,0.1936702081643925,-0.07419832650454003,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,exang,0.15459103707403415,-0.008972945767149559,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,oldpeak,0.29885869217554123,0.013740423073158793,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,slope,0.2247171162348125,-0.021843926776326187,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,ca,0.6595662592312826,0.13316658440536586,log_odds,exact_linear_shap
+Logistic Regression,logistic_regression,5,thal,0.4695865171845842,-0.08517215463014972,log_odds,exact_linear_shap
+Random Forest,random_forest,1,age,0.022237007162573538,0.008615173946633603,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,sex,0.023983258365113485,0.003495774263396139,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,cp,0.09021196819555877,-0.005048919209332558,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,trestbps,0.011426074883455276,-0.001313104807348955,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,chol,0.01239407147409322,-0.0016886234007800565,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,fbs,0.0007668530049029346,-8.003215868073383e-05,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,restecg,0.012585693497611633,-0.0005503668292067563,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,thalach,0.04035370968025274,-0.0007298194148195738,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,exang,0.042644385478826326,-0.001662333673385008,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,oldpeak,0.04622352783430561,0.005812011291932028,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,slope,0.03821684581101619,0.004725284631950138,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,ca,0.07813172567004553,0.0028952508732608354,probability,tree_shap_path_dependent
+Random Forest,random_forest,1,thal,0.10457303629230594,0.00184524539653268,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,age,0.02765735171490425,-0.0008046771793767969,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,sex,0.027816309879158986,0.005334228957971488,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,cp,0.09404539857594722,0.01030203986858703,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,trestbps,0.018678875430516016,0.004203555369159972,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,chol,0.017883436948441953,0.004862362094029183,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,fbs,0.002191314501709216,0.00047371806520637413,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,restecg,0.01969972669276338,0.0009094699402272918,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,thalach,0.044949085284625656,-0.0011459528076481207,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,exang,0.032888316695288335,0.0006427978222235825,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,oldpeak,0.03933185155152222,-0.013860897236852849,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,slope,0.052893001406951835,-0.006108316448515148,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,ca,0.09560419048607169,-0.000952697977497765,probability,tree_shap_path_dependent
+Random Forest,random_forest,2,thal,0.11644605642777364,0.006561318757495287,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,age,0.019768542454773476,-0.0010602161056313428,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,sex,0.006347878379560286,-0.0009850252450490508,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,cp,0.09837074070363061,0.01725719435865387,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,trestbps,0.00444550558321657,-0.0006752892526773775,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,chol,0.01389053976228819,-0.003252262696389809,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,fbs,0.0007935161473793112,0.0003327333378529386,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,restecg,0.009244394389298694,0.0020097992595410506,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,thalach,0.0307520363258053,0.0035729500834756765,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,exang,0.0332811362207507,-0.0012508200186107938,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,oldpeak,0.02714543996519555,0.0006211870084370903,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,slope,0.03439247046685624,0.005112725586415081,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,ca,0.06733543067677333,-0.014677834660894269,probability,tree_shap_path_dependent
+Random Forest,random_forest,3,thal,0.09831319252360671,0.0037818269118262116,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,age,0.021466958408512912,0.0018133650714385375,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,sex,0.011286305133893088,0.0013945853781332303,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,cp,0.06396986802312202,-0.003551655307184471,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,trestbps,0.0033749816342080142,-0.00036751627659253807,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,chol,0.002967312219754442,9.829806786058134e-05,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,fbs,0.0007146461824455568,-7.817394242286601e-05,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,restecg,0.007580314066790677,0.0011859536384774484,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,thalach,0.023749456904144896,0.005329290152680212,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,exang,0.025261363054754873,0.0015795232576454295,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,oldpeak,0.055117814462312655,0.0033337498268893057,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,slope,0.04024192184604655,-0.00472113443018315,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,ca,0.0596190713878613,-0.0035201710228356725,probability,tree_shap_path_dependent
+Random Forest,random_forest,4,thal,0.12290986102035961,-0.007887736309364134,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,age,0.015791735234229578,-0.0029356621337981244,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,sex,0.022903077901522278,-0.0004162308252097773,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,cp,0.09229521449146726,-0.005099131180243079,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,trestbps,0.007714204966844955,-0.0006103634367810154,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,chol,0.014297279674625173,0.0014468072956450833,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,fbs,0.0010929987495599555,0.0001241821895179014,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,restecg,0.013714289544877072,-0.0035461622372509167,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,thalach,0.030090201757861406,-0.004056094938826207,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,exang,0.02796325500282484,-0.005886439564798623,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,oldpeak,0.04528922627337132,-0.004261277407337215,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,slope,0.034659852316510024,-0.0034517920761697623,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,ca,0.08892470053218628,0.011413654617579278,probability,tree_shap_path_dependent
+Random Forest,random_forest,5,thal,0.1139882523991234,-0.01838312021165017,probability,tree_shap_path_dependent
+Gradient Boosting,gradient_boosting,1,age,0.5405299962548065,0.12284518807246778,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,sex,0.5242105086236097,0.022665204254796692,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,cp,0.7957273312446403,-0.16572966555080612,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,trestbps,0.2606251704891163,-0.03575468711595948,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,chol,0.2628989836783756,-0.01309965673647755,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,fbs,0.02274342806895051,2.9296220835867742e-05,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,restecg,0.08978589657839477,0.0037270807814645227,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,thalach,0.5160604868877771,0.003487749555125641,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,exang,0.41115759601392726,0.032762584786227664,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,oldpeak,0.6224360175831309,-0.0014115154565491489,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,slope,0.34585891847872274,0.021302816910799258,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,ca,0.9468461187330923,0.05015522727259635,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,1,thal,0.743223225566552,0.010141258503610851,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,age,0.05707131142001922,-0.0006422003787276044,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,sex,0.1512442644619555,0.024691023404163147,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,cp,0.5467398551563712,0.01223496221679146,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,trestbps,0.06143989848258739,0.021129358662527496,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,chol,0.09670228618922953,0.027056240714350897,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,fbs,0.0,0.0,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,restecg,0.017252948348734285,5.551382439411154e-05,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,thalach,0.15588989598877082,-0.005257310760671777,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,exang,0.13124258201255243,0.0018776221616790168,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,oldpeak,0.19183866826144153,-0.05312369376665352,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,slope,0.2360662519557711,-0.022685815977017666,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,ca,0.6675916880608345,-0.0018634231382087094,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,2,thal,0.5183311614381779,0.014448100852132209,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,age,0.04037082462279952,-0.0026119342529374286,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,sex,0.005700601724042208,0.00019349437989311106,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,cp,0.5368616261820758,0.08396338033186491,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,trestbps,0.020586115964045013,0.0062841375398721856,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,chol,0.028593089155258856,-0.005468915907402128,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,fbs,0.0,0.0,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,restecg,0.00563860060938129,0.0004416002870460651,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,thalach,0.06902935447023101,0.008671069585973508,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,exang,0.12269116452889105,-0.006045150800400841,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,oldpeak,0.07485490595831736,0.010769876845879867,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,slope,0.1246604098598663,0.014517095574401504,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,ca,0.39488852140378683,-0.10714768099258715,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,3,thal,0.36255463340839494,0.0070803690661027565,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,age,0.10664605348270245,0.0041985581075642915,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,sex,0.08918645177589432,-0.007520722986176643,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,cp,0.4335390250051581,-0.04818649835815305,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,trestbps,0.013312947683937376,-0.0024115977879570288,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,chol,0.023211154208952704,-0.00046377466879682464,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,fbs,0.0,0.0,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,restecg,0.023109532879313076,0.0014468999427172233,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,thalach,0.14621257902583382,0.026503768083866168,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,exang,0.1508390878963575,0.019466083257387325,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,oldpeak,0.3502171699300926,0.0390407568702035,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,slope,0.13832766304809233,-0.018217771526668647,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,ca,0.4613616307113875,-0.034141863187040135,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,4,thal,0.5626252006450322,-0.02851533238722026,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,age,0.052679067586140646,0.012850739474269434,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,sex,0.2281574514368056,-0.058652199349982795,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,cp,0.7964215602245895,-0.08161774466287547,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,trestbps,0.09476528413590718,-0.012835865874135833,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,chol,0.1341374145367083,-0.014129702472537689,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,fbs,0.0,0.0,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,restecg,0.0,0.0,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,thalach,0.06823759677087034,-0.017945037218229418,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,exang,0.13074705572529516,-0.02146842935428449,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,oldpeak,0.36666392615945226,-0.035433187111926195,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,slope,0.17038908563053246,-0.0026636242061545182,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,ca,0.7521246445747239,0.09352173723750241,log_odds,tree_shap
+Gradient Boosting,gradient_boosting,5,thal,0.5687475866448608,-0.0950067366500696,log_odds,tree_shap
+XGBoost,xgboost,1,age,0.17673486866988242,0.0354609891779904,log_odds,tree_shap
+XGBoost,xgboost,1,sex,0.29500946036127745,-0.0026866629964015522,log_odds,tree_shap
+XGBoost,xgboost,1,cp,0.5583932396085536,-0.0729410744837073,log_odds,tree_shap
+XGBoost,xgboost,1,trestbps,0.09367488832289322,-0.009208944496378059,log_odds,tree_shap
+XGBoost,xgboost,1,chol,0.12937363678375718,0.002949176310393654,log_odds,tree_shap
+XGBoost,xgboost,1,fbs,0.011915160159839958,-0.0007184991216073271,log_odds,tree_shap
+XGBoost,xgboost,1,restecg,0.06162806643081493,-0.003907583714997182,log_odds,tree_shap
+XGBoost,xgboost,1,thalach,0.23570727175254313,-0.029466161504387856,log_odds,tree_shap
+XGBoost,xgboost,1,exang,0.28950462355965473,0.01178004629299289,log_odds,tree_shap
+XGBoost,xgboost,1,oldpeak,0.35863787320549373,0.06495605854958784,log_odds,tree_shap
+XGBoost,xgboost,1,slope,0.14642948574829298,0.015649913367433627,log_odds,tree_shap
+XGBoost,xgboost,1,ca,0.6598659191952377,0.04682807990762054,log_odds,tree_shap
+XGBoost,xgboost,1,thal,0.5473484919696557,0.001452368790986108,log_odds,tree_shap
+XGBoost,xgboost,2,age,0.218424020380881,-0.04565655011072999,log_odds,tree_shap
+XGBoost,xgboost,2,sex,0.49592635524077494,0.029491403552352406,log_odds,tree_shap
+XGBoost,xgboost,2,cp,0.8430852042205754,0.04415876429039435,log_odds,tree_shap
+XGBoost,xgboost,2,trestbps,0.15095475911483414,0.034967617940951566,log_odds,tree_shap
+XGBoost,xgboost,2,chol,0.31344404260505787,0.08086644134056739,log_odds,tree_shap
+XGBoost,xgboost,2,fbs,0.0,0.0,log_odds,tree_shap
+XGBoost,xgboost,2,restecg,0.0892227301221402,0.003582727774733403,log_odds,tree_shap
+XGBoost,xgboost,2,thalach,0.38977489486092426,0.016441107651249308,log_odds,tree_shap
+XGBoost,xgboost,2,exang,0.11218970452175765,-0.0027704612642038065,log_odds,tree_shap
+XGBoost,xgboost,2,oldpeak,0.33796375089508224,-0.04847999799187432,log_odds,tree_shap
+XGBoost,xgboost,2,slope,0.5125715764865402,-0.01910721450341774,log_odds,tree_shap
+XGBoost,xgboost,2,ca,1.0676483990716152,0.04687711254495089,log_odds,tree_shap
+XGBoost,xgboost,2,thal,0.6212234563026272,0.016952675141271998,log_odds,tree_shap
+XGBoost,xgboost,3,age,0.09162882854398645,-0.006097436913090651,log_odds,tree_shap
+XGBoost,xgboost,3,sex,0.033630476165257515,-0.0013115896736500693,log_odds,tree_shap
+XGBoost,xgboost,3,cp,0.733003717862436,0.08253142251404094,log_odds,tree_shap
+XGBoost,xgboost,3,trestbps,0.0286307188979976,0.00039012770962397583,log_odds,tree_shap
+XGBoost,xgboost,3,chol,0.0832408217743772,-0.02349582505336062,log_odds,tree_shap
+XGBoost,xgboost,3,fbs,0.002071608746325078,0.0011140469978868838,log_odds,tree_shap
+XGBoost,xgboost,3,restecg,0.027041923682220647,0.0030605014963228194,log_odds,tree_shap
+XGBoost,xgboost,3,thalach,0.1176774320268973,-0.004508136160915993,log_odds,tree_shap
+XGBoost,xgboost,3,exang,0.14583030269771327,0.00044867518495340816,log_odds,tree_shap
+XGBoost,xgboost,3,oldpeak,0.16829289208151033,0.02807844205011354,log_odds,tree_shap
+XGBoost,xgboost,3,slope,0.21757278261614627,0.030582427734234294,log_odds,tree_shap
+XGBoost,xgboost,3,ca,0.5702008844399061,-0.134699994911913,log_odds,tree_shap
+XGBoost,xgboost,3,thal,0.5086252330268015,0.011793415321678411,log_odds,tree_shap
+XGBoost,xgboost,4,age,0.1054173950261126,-0.002618848765268922,log_odds,tree_shap
+XGBoost,xgboost,4,sex,0.2075579434633255,-0.01833974520365397,log_odds,tree_shap
+XGBoost,xgboost,4,cp,0.598637317866087,-0.04924212954938412,log_odds,tree_shap
+XGBoost,xgboost,4,trestbps,0.031845119688659905,0.001662695873528719,log_odds,tree_shap
+XGBoost,xgboost,4,chol,0.1254779898134681,-0.019042099185753614,log_odds,tree_shap
+XGBoost,xgboost,4,fbs,0.0,0.0,log_odds,tree_shap
+XGBoost,xgboost,4,restecg,0.09760027329126994,0.010307927678028742,log_odds,tree_shap
+XGBoost,xgboost,4,thalach,0.17845646406834323,0.018100880179554225,log_odds,tree_shap
+XGBoost,xgboost,4,exang,0.22711314720412096,0.02093168335656325,log_odds,tree_shap
+XGBoost,xgboost,4,oldpeak,0.4372111049170295,0.07264898338665565,log_odds,tree_shap
+XGBoost,xgboost,4,slope,0.2053616100922227,-0.008612628343204658,log_odds,tree_shap
+XGBoost,xgboost,4,ca,0.6759497339526812,-0.06171175986528397,log_odds,tree_shap
+XGBoost,xgboost,4,thal,0.6218053924540679,-0.021620679646730423,log_odds,tree_shap
+XGBoost,xgboost,5,age,0.058977769361808895,-0.007710833521559835,log_odds,tree_shap
+XGBoost,xgboost,5,sex,0.2558850550403198,-0.04562817476689816,log_odds,tree_shap
+XGBoost,xgboost,5,cp,0.7758042577498903,-0.0999733202625066,log_odds,tree_shap
+XGBoost,xgboost,5,trestbps,0.08237754658330232,0.015099596333069105,log_odds,tree_shap
+XGBoost,xgboost,5,chol,0.15165422873105855,0.00816154016647488,log_odds,tree_shap
+XGBoost,xgboost,5,fbs,0.0,0.0,log_odds,tree_shap
+XGBoost,xgboost,5,restecg,0.05893149416272839,-0.014163880267490943,log_odds,tree_shap
+XGBoost,xgboost,5,thalach,0.15994997766489785,-0.012814539950340986,log_odds,tree_shap
+XGBoost,xgboost,5,exang,0.15224024280905724,-0.01966710463166237,log_odds,tree_shap
+XGBoost,xgboost,5,oldpeak,0.3614511822660764,-0.036241631209850314,log_odds,tree_shap
+XGBoost,xgboost,5,slope,0.1643425957299769,-0.012029406583557526,log_odds,tree_shap
+XGBoost,xgboost,5,ca,0.7543014620741209,0.10457621862490972,log_odds,tree_shap
+XGBoost,xgboost,5,thal,0.6078588466936101,-0.1026649389260759,log_odds,tree_shap

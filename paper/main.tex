@@ -1,0 +1,56 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+
+\graphicspath{{figures/}{../results/benchmark_v2/figures/}{../results/cross_cohort_v2/figures/}{../results/explainability_v2/figures/}}
+
+% Align References cleanly as numbered Section 21 matching the requested structure.
+\renewcommand{\bibsection}{\section{References}}
+
+\title{\textbf{Cross-Cohort Generalization and Feature Robustness of Explainable Machine Learning Models for Heart Disease Classification}}
+
+\author{CardioLens AI Research Group\\
+\small Reproducible Open Research Prototype Manuscript (Aligned with TRIPOD+AI Guidance)}
+
+\date{November 2026}
+
+\begin{document}
+\maketitle
+
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\small\textbf{Clinical Safety Notice:} CardioLens AI is an educational research prototype developed on historical 1988--1989 angiographic referral cohorts ($n=920$ across four centers). It is not clinically validated and must never be used for medical diagnosis, clinical triage, or patient care.}}
+
+\input{sections/01_abstract_keywords}
+\input{sections/02_introduction}
+\input{sections/03_related_work}
+\input{sections/04_questions_contributions}
+\input{sections/05_dataset_description}
+\input{sections/06_preprocessing}
+\input{sections/07_methodology}
+\input{sections/08_experimental_design}
+\input{sections/09_evaluation_metrics}
+\input{sections/10_internal_results}
+\input{sections/11_external_results}
+\input{sections/12_ablation_missingness}
+\input{sections/13_calibration}
+\input{sections/14_explainability}
+\input{sections/15_discussion}
+\input{sections/16_limitations}
+\input{sections/17_ethics}
+\input{sections/18_conclusion_future}
+\input{sections/19_availability}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

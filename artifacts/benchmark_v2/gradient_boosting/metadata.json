@@ -1,0 +1,37 @@
+{
+  "name": "Gradient Boosting",
+  "slug": "gradient_boosting",
+  "family": "boosting_tree",
+  "needs_scaling": false,
+  "description": "Scikit-learn shallow-tree gradient boosting classifier.",
+  "training_cohort": "UCI Cleveland",
+  "training_samples": 303,
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "selected_hyperparameters": {
+    "model__subsample": 0.8,
+    "model__n_estimators": 50,
+    "model__max_depth": 2,
+    "model__learning_rate": 0.05
+  },
+  "refit_time_sec": 2.7633202000288293,
+  "single_sample_inference_ms": 2.945499960333109,
+  "internal_cv_roc_auc_mean": 0.8966395101811768,
+  "internal_cv_brier_mean": 0.13429490001838498,
+  "artifact_path": "artifacts/benchmark_v2/gradient_boosting/pipeline.joblib",
+  "sha256": "3fdaa5376c28e3429c05090a35cacaf2d5b6e96cac1a49d58ae04013b7e5c2da",
+  "disclaimer": "Educational research prototype only; not clinically validated."
+}
